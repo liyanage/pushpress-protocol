@@ -1,0 +1,6 @@
+query GetLoggedInProfileLogin {
+  getLoggedInProfile {
+    userUuid
+    __typename
+  }
+}

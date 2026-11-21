@@ -1,0 +1,523 @@
+{
+  "operation": "rest-get-v2-user-me",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "df21a2e9-b3d8-400f-b255-69087e134e36",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:42.897293-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "include": [
+            "subscriptions",
+            "linkedAccounts"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "clientUserUuid": "client_user_member",
+            "userUuid": "usr_member",
+            "clientUuid": "client_example",
+            "email": "[REDACTED_PERSONAL_DATA]",
+            "username": "[REDACTED_PERSONAL_DATA]",
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "gender": "M",
+            "phone": "[REDACTED_PERSONAL_DATA]",
+            "address1": "",
+            "address2": "",
+            "city": "",
+            "state": "",
+            "postalCode": "",
+            "country": "",
+            "emergencyName": "[REDACTED_PERSONAL_DATA]",
+            "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+            "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+            "birthday": "[REDACTED_PERSONAL_DATA]",
+            "parentUserId": null,
+            "activateTimestamp": 0,
+            "primaryImage": "[REDACTED_PERSONAL_DATA]",
+            "membershipStatus": {
+              "code": "member",
+              "display": "Member",
+              "paused": false
+            },
+            "subscriptions": [
+              {
+                "subscriptionUuid": "sub_old_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-10-20T00:00:00-07:00",
+                "endDate": "2027-04-20T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-10-20",
+                  "periodEnd": "2027-04-20",
+                  "checkins": 7,
+                  "reservations": 1,
+                  "lateCancels": 2,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 0
+                },
+                "planEntitlements": []
+              }
+            ],
+            "linkedAccounts": []
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "42efea55-eae1-455c-9899-784b9f7fe28a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:40:05.044566-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "include": [
+            "subscriptions",
+            "linkedAccounts"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "clientUserUuid": "client_user_member",
+            "userUuid": "usr_member",
+            "clientUuid": "client_example",
+            "email": "[REDACTED_PERSONAL_DATA]",
+            "username": "[REDACTED_PERSONAL_DATA]",
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "gender": "M",
+            "phone": "[REDACTED_PERSONAL_DATA]",
+            "address1": "",
+            "address2": "",
+            "city": "",
+            "state": "",
+            "postalCode": "",
+            "country": "",
+            "emergencyName": "[REDACTED_PERSONAL_DATA]",
+            "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+            "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+            "birthday": "[REDACTED_PERSONAL_DATA]",
+            "parentUserId": null,
+            "activateTimestamp": 0,
+            "primaryImage": "[REDACTED_PERSONAL_DATA]",
+            "membershipStatus": {
+              "code": "member",
+              "display": "Member",
+              "paused": false
+            },
+            "subscriptions": [
+              {
+                "subscriptionUuid": "sub_old_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-10-20T00:00:00-07:00",
+                "endDate": "2027-04-20T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-10-20",
+                  "periodEnd": "2027-04-20",
+                  "checkins": 7,
+                  "reservations": 1,
+                  "lateCancels": 2,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 0
+                },
+                "planEntitlements": []
+              }
+            ],
+            "linkedAccounts": []
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "f97947a0-e4f4-4025-b6bf-70f3befee658",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:10.657848-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "include": [
+            "subscriptions",
+            "linkedAccounts"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "clientUserUuid": "client_user_member",
+            "userUuid": "usr_member",
+            "clientUuid": "client_example",
+            "email": "[REDACTED_PERSONAL_DATA]",
+            "username": "[REDACTED_PERSONAL_DATA]",
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "gender": "M",
+            "phone": "[REDACTED_PERSONAL_DATA]",
+            "address1": "",
+            "address2": "",
+            "city": "",
+            "state": "",
+            "postalCode": "",
+            "country": "",
+            "emergencyName": "[REDACTED_PERSONAL_DATA]",
+            "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+            "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+            "birthday": "[REDACTED_PERSONAL_DATA]",
+            "parentUserId": null,
+            "activateTimestamp": 0,
+            "primaryImage": "[REDACTED_PERSONAL_DATA]",
+            "membershipStatus": {
+              "code": "member",
+              "display": "Member",
+              "paused": false
+            },
+            "subscriptions": [
+              {
+                "subscriptionUuid": "sub_old_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-10-20T00:00:00-07:00",
+                "endDate": "2027-04-20T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-10-20",
+                  "periodEnd": "2027-04-20",
+                  "checkins": 7,
+                  "reservations": 1,
+                  "lateCancels": 2,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 0
+                },
+                "planEntitlements": []
+              }
+            ],
+            "linkedAccounts": []
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "bf6e24be-4e5f-413d-9fd7-f20aadc24996",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:20.028456-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "include": [
+            "subscriptions",
+            "linkedAccounts"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "clientUserUuid": "client_user_member",
+            "userUuid": "usr_member",
+            "clientUuid": "client_example",
+            "email": "[REDACTED_PERSONAL_DATA]",
+            "username": "[REDACTED_PERSONAL_DATA]",
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "gender": "M",
+            "phone": "[REDACTED_PERSONAL_DATA]",
+            "address1": "",
+            "address2": "",
+            "city": "",
+            "state": "",
+            "postalCode": "",
+            "country": "",
+            "emergencyName": "[REDACTED_PERSONAL_DATA]",
+            "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+            "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+            "birthday": "[REDACTED_PERSONAL_DATA]",
+            "parentUserId": null,
+            "activateTimestamp": 0,
+            "primaryImage": "[REDACTED_PERSONAL_DATA]",
+            "membershipStatus": {
+              "code": "member",
+              "display": "Member",
+              "paused": false
+            },
+            "subscriptions": [
+              {
+                "subscriptionUuid": "sub_old_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-10-20T00:00:00-07:00",
+                "endDate": "2027-04-20T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-10-20",
+                  "periodEnd": "2027-04-20",
+                  "checkins": 7,
+                  "reservations": 1,
+                  "lateCancels": 2,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 0
+                },
+                "planEntitlements": []
+              },
+              {
+                "subscriptionUuid": "sub_new_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-11-21T00:00:00-08:00",
+                "endDate": "2027-05-21T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-11-21",
+                  "periodEnd": "2027-05-21",
+                  "checkins": 0,
+                  "reservations": 0,
+                  "lateCancels": 0,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 10
+                },
+                "planEntitlements": []
+              }
+            ],
+            "linkedAccounts": []
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8b255b12-db02-4e27-b60f-ab947cbb7b50",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:16.712253-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "include": [
+            "subscriptions",
+            "linkedAccounts"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "clientUserUuid": "client_user_member",
+            "userUuid": "usr_member",
+            "clientUuid": "client_example",
+            "email": "[REDACTED_PERSONAL_DATA]",
+            "username": "[REDACTED_PERSONAL_DATA]",
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "gender": "M",
+            "phone": "[REDACTED_PERSONAL_DATA]",
+            "address1": "",
+            "address2": "",
+            "city": "",
+            "state": "",
+            "postalCode": "",
+            "country": "",
+            "emergencyName": "[REDACTED_PERSONAL_DATA]",
+            "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+            "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+            "birthday": "[REDACTED_PERSONAL_DATA]",
+            "parentUserId": null,
+            "activateTimestamp": 0,
+            "primaryImage": "[REDACTED_PERSONAL_DATA]",
+            "membershipStatus": {
+              "code": "member",
+              "display": "Member",
+              "paused": false
+            },
+            "subscriptions": [
+              {
+                "subscriptionUuid": "sub_old_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-10-20T00:00:00-07:00",
+                "endDate": "2027-04-20T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-10-20",
+                  "periodEnd": "2027-04-20",
+                  "checkins": 7,
+                  "reservations": 1,
+                  "lateCancels": 2,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 0
+                },
+                "planEntitlements": []
+              },
+              {
+                "subscriptionUuid": "sub_new_10pack",
+                "status": "active",
+                "active": true,
+                "startDate": "2026-11-21T00:00:00-08:00",
+                "endDate": "2027-05-21T23:59:59-07:00",
+                "totalOccurrences": 1,
+                "plan": "plan_existing_clients_10pack",
+                "planObject": {
+                  "uuid": "plan_existing_clients_10pack",
+                  "name": "Current Clients Only 10 pack",
+                  "allowCheckins": true,
+                  "planCalendarItemTypes": [],
+                  "type": "P",
+                  "interval": 0,
+                  "intervalType": ""
+                },
+                "currentPeriodUsage": {
+                  "limit": 10,
+                  "period": "A",
+                  "periodStart": "2026-11-21",
+                  "periodEnd": "2027-05-21",
+                  "checkins": 0,
+                  "reservations": 1,
+                  "lateCancels": 0,
+                  "waitlists": 0,
+                  "noShows": 0,
+                  "available": 9
+                },
+                "planEntitlements": []
+              }
+            ],
+            "linkedAccounts": []
+          }
+        }
+      }
+    }
+  ]
+}

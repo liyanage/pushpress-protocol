@@ -1,0 +1,137 @@
+{
+  "operation": "rest-post-v2-billing-invoice-preview",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "9c742c80-a312-4742-b9a2-6ece7cde4976",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:36.958205-08:00",
+        "authRole": "public"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "clientUuid": "client_example",
+          "products": [
+            {
+              "type": "PLAN",
+              "productUuid": "plan_existing_clients_10pack",
+              "planPriceUuid": "planprc_10pack"
+            }
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "status": 200,
+          "data": {
+            "subtotal": 520,
+            "total": 520,
+            "fees": [],
+            "totalLessTxFeesAndTaxes": 520,
+            "currency": "USD"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "52b5b062-b375-444c-a0f2-3468617e8744",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:53.410841-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "clientUuid": "client_example",
+          "billingUuid": "bil_example_e0bf9523",
+          "products": [
+            {
+              "type": "PLAN",
+              "productUuid": "plan_existing_clients_10pack",
+              "planPriceUuid": "planprc_10pack"
+            }
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "status": 200,
+          "data": {
+            "subtotal": 520,
+            "total": 520,
+            "fees": [],
+            "totalLessTxFeesAndTaxes": 520,
+            "currency": "USD"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "d95c21ac-9157-4985-8d68-d02536e7c7bc",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:56.255795-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "clientUuid": "client_example",
+          "billingUuid": "bil_example_e0bf9523",
+          "products": [
+            {
+              "type": "PLAN",
+              "productUuid": "plan_existing_clients_10pack",
+              "planPriceUuid": "planprc_10pack"
+            }
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "status": 200,
+          "data": {
+            "subtotal": 520,
+            "total": 520,
+            "fees": [],
+            "totalLessTxFeesAndTaxes": 520,
+            "currency": "USD"
+          }
+        }
+      }
+    }
+  ]
+}

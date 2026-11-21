@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "web-get-landing-api-public-config response body",
+  "$comment": "Only null was observed; the non-null type and contract nullability are unknown.",
+  "type": "null"
+}

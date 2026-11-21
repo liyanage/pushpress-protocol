@@ -1,0 +1,113 @@
+{
+  "operation": "rest-post-v2-subscription-clientUuid-subscription-purchase",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "1569a061-7c2d-4305-888c-1ebaf32ee599",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:56.346747-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {
+          "userUuid": "usr_member",
+          "billing": "bil_example_e0bf9523",
+          "planUuid": "plan_existing_clients_10pack",
+          "planPriceUuid": "planprc_10pack",
+          "subscriptionStart": null,
+          "onSession": true,
+          "calendarItemId": null,
+          "discount": null,
+          "acknowledgeDuplicatePlan": false
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "tag": "SubscriptionPurchaseRequiresDuplicateConfirm",
+          "message": "You already have Current Clients Only 10 pack on your account.",
+          "planUuid": "plan_existing_clients_10pack",
+          "subscriptionUuid": "sub_old_10pack",
+          "planName": "Current Clients Only 10 pack"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "44ed60f2-1324-4945-a73c-2d76177f9269",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:43:00.341313-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {
+          "userUuid": "usr_member",
+          "billing": "bil_example_e0bf9523",
+          "planUuid": "plan_existing_clients_10pack",
+          "planPriceUuid": "planprc_10pack",
+          "subscriptionStart": null,
+          "onSession": true,
+          "calendarItemId": null,
+          "discount": null,
+          "acknowledgeDuplicatePlan": true
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "tag": "SubscriptionPurchaseResult",
+          "uuid": "sub_new_10pack",
+          "active": true,
+          "client": "client_example",
+          "plan": "plan_existing_clients_10pack",
+          "gatewayId": 7237,
+          "startDate": "2026-11-21",
+          "endDate": "2027-05-21",
+          "lastCharge": "2026-11-21",
+          "numberOccurrences": 1,
+          "totalOccurrences": 1,
+          "chargeInterval": 0,
+          "intervalType": "",
+          "amount": 520,
+          "setupFee": "0.0000",
+          "cardLastFour": "[REDACTED_PERSONAL_DATA]",
+          "limitCheckins": 10,
+          "limitCheckinsType": "",
+          "isCheckinWindowTiedToBillingWindow": false,
+          "user": "usr_member",
+          "customerBillingId": 2302753,
+          "planEntitlements": [],
+          "status": "active",
+          "discountId": 0,
+          "discountAmount": 0,
+          "discountOccurrences": 0,
+          "discountOccurrencesLeft": 0,
+          "invoiceUuid": "inv_example_4b2d594c"
+        }
+      }
+    }
+  ]
+}

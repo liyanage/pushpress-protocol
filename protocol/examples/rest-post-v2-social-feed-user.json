@@ -1,0 +1,206 @@
+{
+  "operation": "rest-post-v2-social-feed-user",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "1d681041-c478-48f5-9f0b-21d293a2c69f",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.083054-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "gymId": "client_example",
+          "name": "[REDACTED_NAME]",
+          "avatar": "[REDACTED_PERSONAL_DATA]"
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": "usr_member",
+          "data": {
+            "name": "[REDACTED_NAME]",
+            "avatar": "[REDACTED_PERSONAL_DATA]",
+            "gymId": "client_example"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "44bb5e99-08e0-424b-891a-41c2aa452b26",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:40:05.421231-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "gymId": "client_example",
+          "name": "[REDACTED_NAME]",
+          "avatar": "[REDACTED_PERSONAL_DATA]"
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": "usr_member",
+          "data": {
+            "name": "[REDACTED_NAME]",
+            "avatar": "[REDACTED_PERSONAL_DATA]",
+            "gymId": "client_example"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "26ba1ad0-19a4-446d-b8d4-afc3aeef57d7",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:10.812603-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "gymId": "client_example",
+          "name": "[REDACTED_NAME]",
+          "avatar": "[REDACTED_PERSONAL_DATA]"
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": "usr_member",
+          "data": {
+            "name": "[REDACTED_NAME]",
+            "avatar": "[REDACTED_PERSONAL_DATA]",
+            "gymId": "client_example"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "83a04371-f42c-446f-9a13-cd48264e3d9e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:20.452090-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "gymId": "client_example",
+          "name": "[REDACTED_NAME]",
+          "avatar": "[REDACTED_PERSONAL_DATA]"
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": "usr_member",
+          "data": {
+            "name": "[REDACTED_NAME]",
+            "avatar": "[REDACTED_PERSONAL_DATA]",
+            "gymId": "client_example"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "ab0c0732-fa57-4e51-a66c-aebec0f6e5cd",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:16.868768-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "gymId": "client_example",
+          "name": "[REDACTED_NAME]",
+          "avatar": "[REDACTED_PERSONAL_DATA]"
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": "usr_member",
+          "data": {
+            "name": "[REDACTED_NAME]",
+            "avatar": "[REDACTED_PERSONAL_DATA]",
+            "gymId": "client_example"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetUpcomingReservations request envelope",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "body": {
+      "type": "object",
+      "properties": {
+        "operationName": {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        "query": {
+          "type": "string"
+        },
+        "variables": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": true,
+          "x-observed-always-present": []
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "operationName",
+        "query",
+        "variables"
+      ]
+    },
+    "pathParameters": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": true,
+      "x-observed-always-present": []
+    },
+    "query": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": true,
+      "x-observed-always-present": []
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "body",
+    "pathParameters",
+    "query"
+  ]
+}

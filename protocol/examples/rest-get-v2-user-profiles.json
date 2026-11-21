@@ -1,0 +1,215 @@
+{
+  "operation": "rest-get-v2-user-profiles",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "7f7065fc-66ca-4aba-9c26-d1cf61c18fd0",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:47.150972-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "user_uuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": [
+            {
+              "clientUserId": 3061519,
+              "userId": 2536938,
+              "assignedToUserId": 0,
+              "parentUserId": 0,
+              "externalProfileUrl": null,
+              "objective": null,
+              "createdAt": "1970-01-01T00:00:00+00:00",
+              "updatedAt": "1970-01-01T00:00:00+00:00",
+              "leadCreatedTimestamp": "2024-04-25T21:43:17+00:00",
+              "consentIp": "17.194.40.142",
+              "marketingConsent": "2024-04-25T21:43:21.000Z",
+              "privacyConsent": "2024-04-25T21:43:21.000Z",
+              "collectPayment": 0,
+              "externalId": null,
+              "code": "member",
+              "uuid": "client_user_member",
+              "userUuid": "usr_member",
+              "clientUuid": "client_example",
+              "role": "member",
+              "membershipRole": "member",
+              "blockedAt": null,
+              "firstName": "[REDACTED_PERSONAL_DATA]",
+              "username": "[REDACTED_PERSONAL_DATA]",
+              "lastName": "[REDACTED_PERSONAL_DATA]",
+              "email": "[REDACTED_PERSONAL_DATA]",
+              "primaryImage": "[REDACTED_PERSONAL_DATA]",
+              "city": "",
+              "state": "",
+              "country": "",
+              "postalCode": "",
+              "phone": "[REDACTED_PERSONAL_DATA]",
+              "status": "active",
+              "address1": "",
+              "address2": "",
+              "active": true,
+              "nickname": "",
+              "dob": "1973-10-01",
+              "gender": "M",
+              "memberSince": "2024-04-25T00:00:00+00:00",
+              "emergencyName": "[REDACTED_PERSONAL_DATA]",
+              "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+              "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+              "isLead": false,
+              "isMember": true,
+              "isStaff": false,
+              "isAdmin": false,
+              "archived": false,
+              "deleted": false,
+              "cpAccess": false,
+              "firstCheckinTimestamp": 1716564195,
+              "guardianName": null,
+              "guardianPhone": null,
+              "guardianEmail": null,
+              "referredById": 0,
+              "referredByOther": null,
+              "referredByUserId": 0,
+              "allowSms": true,
+              "birthday": "[REDACTED_PERSONAL_DATA]",
+              "leadType": null,
+              "joinedAt": "2024-04-25T21:43:46+00:00",
+              "lastCheckedInAt": "2026-11-20T16:38:00+00:00",
+              "activatedAt": "1970-01-01T00:00:00+00:00",
+              "membershipStatus": "{\"member_since\":\"2024-04-25\",\"paused\":false,\"code\":\"member\",\"display\":\"Member\",\"isLead\":false}",
+              "membershipPaused": 0,
+              "excludeFromRiskReport": false,
+              "paused": false,
+              "display": "Member"
+            }
+          ],
+          "page": 1,
+          "limit": 100,
+          "hasMore": false,
+          "total": 1
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "bac6212d-bc38-41e4-b2a4-5e26037929cc",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:47.443421-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "user_uuid": [
+            "usr_member"
+          ],
+          "linkedAccounts": [
+            "1"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": [
+            {
+              "clientUserId": 3061519,
+              "userId": 2536938,
+              "assignedToUserId": 0,
+              "parentUserId": 0,
+              "externalProfileUrl": null,
+              "objective": null,
+              "createdAt": "1970-01-01T00:00:00+00:00",
+              "updatedAt": "1970-01-01T00:00:00+00:00",
+              "leadCreatedTimestamp": "2024-04-25T21:43:17+00:00",
+              "consentIp": "17.194.40.142",
+              "marketingConsent": "2024-04-25T21:43:21.000Z",
+              "privacyConsent": "2024-04-25T21:43:21.000Z",
+              "collectPayment": 0,
+              "externalId": null,
+              "code": "member",
+              "uuid": "client_user_member",
+              "userUuid": "usr_member",
+              "clientUuid": "client_example",
+              "role": "member",
+              "membershipRole": "member",
+              "blockedAt": null,
+              "firstName": "[REDACTED_PERSONAL_DATA]",
+              "username": "[REDACTED_PERSONAL_DATA]",
+              "lastName": "[REDACTED_PERSONAL_DATA]",
+              "email": "[REDACTED_PERSONAL_DATA]",
+              "primaryImage": "[REDACTED_PERSONAL_DATA]",
+              "city": "",
+              "state": "",
+              "country": "",
+              "postalCode": "",
+              "phone": "[REDACTED_PERSONAL_DATA]",
+              "status": "active",
+              "address1": "",
+              "address2": "",
+              "active": true,
+              "nickname": "",
+              "dob": "1973-10-01",
+              "gender": "M",
+              "memberSince": "2024-04-25T00:00:00+00:00",
+              "emergencyName": "[REDACTED_PERSONAL_DATA]",
+              "emergencyPhone": "[REDACTED_PERSONAL_DATA]",
+              "emergencyRelationship": "[REDACTED_PERSONAL_DATA]",
+              "isLead": false,
+              "isMember": true,
+              "isStaff": false,
+              "isAdmin": false,
+              "archived": false,
+              "deleted": false,
+              "cpAccess": false,
+              "firstCheckinTimestamp": 1716564195,
+              "guardianName": null,
+              "guardianPhone": null,
+              "guardianEmail": null,
+              "referredById": 0,
+              "referredByOther": null,
+              "referredByUserId": 0,
+              "allowSms": true,
+              "birthday": "[REDACTED_PERSONAL_DATA]",
+              "leadType": null,
+              "joinedAt": "2024-04-25T21:43:46+00:00",
+              "lastCheckedInAt": "2026-11-20T16:38:00+00:00",
+              "activatedAt": "1970-01-01T00:00:00+00:00",
+              "membershipStatus": "{\"member_since\":\"2024-04-25\",\"paused\":false,\"code\":\"member\",\"display\":\"Member\",\"isLead\":false}",
+              "membershipPaused": 0,
+              "excludeFromRiskReport": false,
+              "paused": false,
+              "display": "Member"
+            }
+          ],
+          "page": 1,
+          "limit": 100,
+          "hasMore": false,
+          "total": 1
+        }
+      }
+    }
+  ]
+}

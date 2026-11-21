@@ -1,0 +1,10 @@
+query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {
+  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {
+    week
+    month
+    year
+    allTime
+    __typename
+  }
+  __typename
+}

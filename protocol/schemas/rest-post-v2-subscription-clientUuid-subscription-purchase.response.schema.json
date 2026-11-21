@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-post-v2-subscription-clientUuid-subscription-purchase response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "active": {
+      "type": "boolean"
+    },
+    "amount": {
+      "type": "integer"
+    },
+    "cardLastFour": {
+      "type": "string"
+    },
+    "chargeInterval": {
+      "type": "integer"
+    },
+    "client": {
+      "type": "string"
+    },
+    "customerBillingId": {
+      "type": "integer"
+    },
+    "discountAmount": {
+      "type": "integer"
+    },
+    "discountId": {
+      "type": "integer"
+    },
+    "discountOccurrences": {
+      "type": "integer"
+    },
+    "discountOccurrencesLeft": {
+      "type": "integer"
+    },
+    "endDate": {
+      "type": "string"
+    },
+    "gatewayId": {
+      "type": "integer"
+    },
+    "intervalType": {
+      "type": "string"
+    },
+    "invoiceUuid": {
+      "type": "string"
+    },
+    "isCheckinWindowTiedToBillingWindow": {
+      "type": "boolean"
+    },
+    "lastCharge": {
+      "type": "string"
+    },
+    "limitCheckins": {
+      "type": "integer"
+    },
+    "limitCheckinsType": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "numberOccurrences": {
+      "type": "integer"
+    },
+    "plan": {
+      "type": "string"
+    },
+    "planEntitlements": {
+      "type": "array",
+      "items": {
+        "$comment": "No values observed; element type is unknown."
+      }
+    },
+    "planName": {
+      "type": "string"
+    },
+    "planUuid": {
+      "type": "string"
+    },
+    "setupFee": {
+      "type": "string"
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "subscriptionUuid": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string"
+    },
+    "totalOccurrences": {
+      "type": "integer"
+    },
+    "user": {
+      "type": "string"
+    },
+    "uuid": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "tag"
+  ]
+}

@@ -1,0 +1,2967 @@
+{
+  "schemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "captureDate": "2026-11-21",
+  "operations": [
+    {
+      "id": "rest-get-v2-client-client-clientUuid",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/client/client/{clientUuid}",
+      "operation": null,
+      "operationKind": null,
+      "count": 28,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "93803e7b-42c3-4f69-87c0-ed0f45d8ea1a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.806355-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c4abb229-88e9-4ccd-bdaf-f2e451bd7ef2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.264720-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8b7a3a48-b4b8-49fc-8c41-ccd1d415a95e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.266228-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "279ab144-de53-49de-a9cc-6b48cf6164ee",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.504375-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4885a3f9-c2b4-40f7-a62b-c48ce4fcaa47",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:44.729794-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9caaa5a1-f23f-4df7-a1fa-aa62b1e07086",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.773638-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "68b7af14-8fa0-4a20-a476-c1be523d1f77",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.790248-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "65f99018-c495-489f-b89d-fec2ef3e0d80",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.806613-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "68de6f6d-4efa-4e79-907c-5ddde6a2cb0c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.004980-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "bbc807cc-c7bc-4314-a26c-686594c7b7d0",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.019260-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7732abac-097d-4336-82e2-f5ed7f4c9138",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.950082-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6cb80876-8a5c-4649-888e-b014925c086c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.956455-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "dc948826-c37d-4c53-b6fd-3edb8100de0d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.909255-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8785af73-c34e-4db4-bc6e-3c5e0c6a52d7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.095356-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a6776ed2-6696-4d7c-b224-0501446661af",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.173070-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d8758161-0821-4d42-958d-c36777f6d463",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.177677-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8108697b-2d58-42c8-afb6-aa4f036ecff8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.588458-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "88351b1b-b8c3-4df6-a096-80d29bc353df",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.589647-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b34716be-4a61-4785-a76f-ca32f61de5ce",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.713698-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "1883ef4d-ee1c-40d3-a021-3670f690b63c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.579930-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d3c32f11-62c0-4792-8228-fc6301d7bb25",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.591509-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7cd0a258-dc97-4127-8dbd-ee774ea5b159",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.593515-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8783f98b-b327-408d-b4e8-942c7c3fc015",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.969090-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7b075d62-ba58-43db-9006-a77f0f1f3a40",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.021266-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "32546db6-91d0-4ef0-95cd-9988b9db2093",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.054140-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "554ce887-3347-4389-a222-aeac725e0102",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.654853-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a00f1def-9bd1-4ad0-aa21-cb0e2c9a2d82",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.278314-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cc586e06-2dc3-498a-b3c3-94067f1e06be",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.443421-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-client-client-clientUuid.json",
+      "requestSchema": "schemas/rest-get-v2-client-client-clientUuid.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-client-client-clientUuid.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-client-client-clientUuid-features",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/client/client/{clientUuid}/features",
+      "operation": null,
+      "operationKind": null,
+      "count": 28,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "e0500a0e-8ecf-4b5a-a81e-344985ca116a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.814182-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a13d80c3-2b00-4893-a8dd-0f7c2296e9ca",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.199578-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d442ffb9-a1c0-49dd-a3d4-e41bd6331fef",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.250845-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "bd157406-e2d6-4cfa-8c7f-8e2ee028ed74",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.506678-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fc75c09d-864b-4da8-b36e-72c6d4a6ca64",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.737808-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4de8db14-8016-4779-9816-44d699c47d49",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.792420-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "111d9b6c-7789-4121-82bd-d6008f7c5b9f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.801760-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "425d0099-ed88-45e0-80dd-5aeaecc5a452",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.824209-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e104bd6d-32ce-4f70-b778-c4987443b8b3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.994168-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "31e25aa9-37c5-4519-b01c-d218024871df",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.009947-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e9b19b31-9990-427c-a305-9ed159387308",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.945419-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6edfc305-72f7-49bb-8e21-fb84f51ed0ae",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.952881-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8a570f8a-5733-41fe-a9e2-e7b12f3b6d69",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.911190-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3e7e54ee-3c24-4d3c-bb6c-c6519696ed58",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.098779-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "feb8bcac-b06a-4bcb-9b7b-3ff06b3d4130",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.145276-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a7d0748e-2783-42cc-9960-ddb6cc573e76",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.201969-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2131b3b1-b44a-4ef6-a336-fe5f227bcf61",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.592394-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3688bcd7-fba2-4c01-92bc-a6958690ca7a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.673952-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "efd3d485-2236-4ca6-a392-9f1ff284233e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.710616-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4a262030-30ee-4e50-a14c-2d9280e4ec6b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.581236-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5a487736-a6a9-4549-bd9c-bf9774470e83",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.585629-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ad8b6ac0-93ae-47b9-9a0f-7c2e6da778e6",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.612709-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fa8e298a-0045-4ed4-809e-fa75009687a2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.991342-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "95718ed1-5a35-4fe3-ace8-2a09a8952b89",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.048752-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5dc1a92d-dd3d-4fce-ac6f-4d1ccbc60a33",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.053082-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "088bbb0f-0c21-43ce-a5b4-58ec3a4156fe",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.650459-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6b9275df-e728-4f7e-af3d-c8e58ff165f7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.278662-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "83a264db-c874-453d-8561-10bfdbec1a78",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.409102-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-client-client-clientUuid-features.json",
+      "requestSchema": "schemas/rest-get-v2-client-client-clientUuid-features.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-client-client-clientUuid-features.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-client-client-clientUuid-setting",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/client/client/{clientUuid}/setting",
+      "operation": null,
+      "operationKind": null,
+      "count": 84,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "name",
+        "type"
+      ],
+      "evidence": [
+        {
+          "flowId": "49fb3c17-dd72-495f-bf24-503be8dc88b2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.816803-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a8ae4906-35df-4840-85b2-982db7c21bb1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.818230-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "33bedd81-5da2-4a81-af3f-bd707736dea2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.819333-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f894c926-812b-4f8f-9aa3-6d490dd6208f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.201709-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c8551bf2-31cd-45d2-b2c7-988d63effbc2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.262338-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cdd991fd-bdcc-49e3-aef3-b3a493d6b8e1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.263275-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "87447507-477a-40f5-a813-5ad91f25b3a4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.263901-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "86ea615e-5aa5-4f8a-afe9-368857cd8590",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.264124-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "dccc386e-fb4c-49f7-af1f-2e4112312acc",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.265617-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9c1b2096-2dfd-4301-8a68-68f0cd2b3089",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.463367-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3d2ea388-7cb7-41d8-9f4f-703e16dcc23a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.465481-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0eaed2a1-dd76-421a-a1be-37965fc37dd9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.507356-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ae727de7-acff-4f0e-93ae-e9d39f2ccd2c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.684022-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "74c39a67-4a6e-4499-b9b6-0cad115d7bcd",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.691710-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0ba7da8f-6985-4385-b63b-a27cdb1ac140",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.731593-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d41ad1ca-0273-410b-88a2-61a547ac88e5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.751924-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "591188df-ad64-4771-8983-e28de70512d4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.759544-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "118c6fe5-ed7d-4843-849d-4e7227675d68",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.761141-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ded6049d-e648-4300-a724-18c385e0a14f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.766381-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b339e3fc-d237-4cb3-84a5-969249af0d96",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.772402-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c0941744-49f7-4a1e-97c7-45cc0abeb6e9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.796852-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "857bbe95-8210-4ac6-8dff-af98b63270d9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.797301-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d64f8035-116c-424d-a5f5-3be8acfa353f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.809711-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "1d26df9a-f429-4e05-a53f-be7cc111a5b5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.826352-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f3a05596-af59-4e32-ae61-7e035fbad3d8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.988106-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a154d618-e725-4e9d-96d0-64b45a65f67d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.004491-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e43fd64e-65fd-420b-9b4c-6376f0b93746",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.006970-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "39a74162-87b3-4f01-aac5-690fe6d4dad8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.007542-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e17f3918-c711-4d50-84a7-00a53b2a750e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.014952-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "aad00ce6-d463-4c08-9008-00fdd2ecb408",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.016914-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f8303e56-7049-4503-aea4-47f9ecc8e4ec",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.944292-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "548f6b78-8b17-4499-9baf-22e879f34434",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.947183-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "42d0c285-82f4-47a5-82ec-0f97e880bf49",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.958737-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "562f171b-8f5c-4b4d-8580-52940ff5a04f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.961467-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6d4374b9-2855-4cd4-a449-3973a47f6c3c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.963798-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f1ad5352-e1d5-4daa-8ac7-fb4d0c9d8664",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.965514-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "52bde76e-c45b-4259-ac1a-fb5855e65b78",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.910063-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d8c33684-7e83-4b8f-a3ce-6a5331afd14a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.910626-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c4478d58-3b31-4434-9b9b-6dcf7774f747",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.911592-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d6d399dd-da01-4626-a85d-156c2ab22770",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.097058-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "111d7de6-ca51-47f1-9c6b-d9330f53ffbc",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.098342-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4bf9baaf-ec7e-4ede-9581-bb126a9ef4e7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.162850-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5b52197e-9393-4acf-9563-1afe895b042b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.169480-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b216208a-6b8e-4b7d-b315-b9616fb5c49d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.171667-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f0572a1c-1fa4-46f8-960e-6b3dfdc09690",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.173515-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "77647383-bb9d-4cb6-8cfa-f797318eebf9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.173850-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2b2346b9-45e7-46e5-87dd-185bab5d6c6c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.175921-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a6760af1-e20b-4bf6-a71d-19bf198a46a6",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.178932-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9ffb42e7-0f05-43a0-81a9-28e1be635eb1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.534842-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "01c9b91b-73f0-4959-8ebf-eb3177a253ba",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.585402-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f8070d12-c3e5-4f85-b86d-529e923deab5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.585962-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f2ac90d4-c9c4-45d0-9b89-124b33cc2b9c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.591133-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c87c1789-314d-4665-9842-48f4eaca8436",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.670932-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fd6be3c0-a793-44a1-9ff3-ea3af5c510b9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.676017-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7b646765-b1ac-4544-af61-b75bf68c1f09",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.677105-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "05c80109-470b-45a7-b4b1-bba3673222b1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.708862-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "08466873-7b6c-48f5-8191-a9a78a01bf07",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.709291-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3facfdb2-adc6-490d-9d99-14c00e255385",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.558585-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "de62861a-246d-44ac-b70b-fd7b48ba77b1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.564213-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "908fa1b4-5b00-488a-a84e-14a4f973af4a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.568143-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2754b7db-77bc-4d43-b6d5-b23eb713e0f5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.572229-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4104f73a-2aa0-46bf-8522-c5c818776442",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.577047-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2d614092-701c-4027-9d6a-858846c97c15",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.578568-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e244aabb-76af-44ce-9865-c4877244f5c2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.583741-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fc179565-43a6-4be0-8678-618e685b364b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.591806-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "420e7c2f-7227-42a7-838a-5ca73e4154b8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.613073-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6e24f651-ac42-4906-a8a2-ad6b731cc166",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.978682-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "47ceba07-c963-4b50-98f6-50a76bbd5f8e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.980979-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "69a2c4a9-7b95-4cbb-9da1-1be328233e26",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.990057-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "048dfc31-1337-44f9-a550-747393629cd3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.024535-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cd475d0b-d592-437d-b325-99e092f2fee8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.027145-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e281b7bb-1539-43bf-b787-e96964fb74bf",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.028161-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "42c5cce5-e3b0-4579-83d9-5f326d4f331a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.041080-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5d4168fa-32c2-489e-a6a2-582911193e2d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.051185-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "625cab23-7ad4-40bf-a8bb-ef8800a6e2af",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.055920-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f7a79c0d-0a60-4108-a9dc-4097eff887d6",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.646487-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4a9570fa-541e-4d61-92f8-2cfb5bf792b6",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.648928-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b708cabf-a237-4d43-8c18-90bdef96e39f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.653458-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "93294d88-209c-4510-acd2-b25c2ed2f3b4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.196599-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a4f0cbd4-36f7-4d1d-8466-151290a43489",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.272527-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "551e2ed9-89cd-4c0b-aa83-705cb1e9f343",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.279335-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "25cb5187-13f5-45b5-bc8b-4736eb893952",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.363292-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0c6c0fd5-f991-43b2-ab67-d58d2d4e6471",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.369827-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "add5cf0f-ebaf-44b1-aa2c-1ace68c44668",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.445145-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-client-client-clientUuid-setting.json",
+      "requestSchema": "schemas/rest-get-v2-client-client-clientUuid-setting.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-client-client-clientUuid-setting.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-auth-verify-token",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/auth/verify/{token}",
+      "operation": null,
+      "operationKind": null,
+      "count": 10,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "none"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "3e0d0895-9a63-4dae-b225-ce81d0601156",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.863167-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "8bdea289-05f7-4178-8245-b53bba9b9364",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.098478-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "2f08cc6e-e477-4c42-b7ef-b98fac60a85e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.428729-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "b1c0f5fd-2c59-4a1d-b0d5-6d08b64a0ce5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.665872-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "207180a8-9575-465e-9c42-47f5ff5ecdec",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.610567-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "06dd6047-73ac-4afe-b0bf-b95fa784dbe7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:28.687386-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "aa2a0d69-0730-4874-acc9-b6557205b847",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.201048-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "d61011c1-559c-4f06-bdfb-cc57174307ab",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.180891-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "220bfab2-78bf-42b1-8529-b09951e0db70",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.586899-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "072c8ea4-ad1a-4650-addb-5e40d4514be8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.829452-08:00",
+          "authRole": "none"
+        }
+      ],
+      "examples": "examples/rest-get-v2-auth-verify-token.json",
+      "requestSchema": "schemas/rest-get-v2-auth-verify-token.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-auth-verify-token.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-user-me",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/user/me",
+      "operation": null,
+      "operationKind": null,
+      "count": 5,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "include"
+      ],
+      "evidence": [
+        {
+          "flowId": "df21a2e9-b3d8-400f-b255-69087e134e36",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:42.897293-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "42efea55-eae1-455c-9899-784b9f7fe28a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:40:05.044566-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f97947a0-e4f4-4025-b6bf-70f3befee658",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.657848-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "bf6e24be-4e5f-413d-9fd7-f20aadc24996",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.028456-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8b255b12-db02-4e27-b60f-ab947cbb7b50",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.712253-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-user-me.json",
+      "requestSchema": "schemas/rest-get-v2-user-me.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-user-me.response.schema.json"
+    },
+    {
+      "id": "rest-post-v2-social-feed-user",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/social-feed/user",
+      "operation": null,
+      "operationKind": null,
+      "count": 5,
+      "statuses": [
+        201
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "1d681041-c478-48f5-9f0b-21d293a2c69f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.083054-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "44bb5e99-08e0-424b-891a-41c2aa452b26",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:40:05.421231-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "26ba1ad0-19a4-446d-b8d4-afc3aeef57d7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.812603-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "83a04371-f42c-446f-9a13-cd48264e3d9e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.452090-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ab0c0732-fa57-4e51-a66c-aebec0f6e5cd",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:16.868768-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-post-v2-social-feed-user.json",
+      "requestSchema": "schemas/rest-post-v2-social-feed-user.request.schema.json",
+      "responseSchema": "schemas/rest-post-v2-social-feed-user.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-subscription-subscription-cancel-requests",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/subscription/subscription-cancel-requests",
+      "operation": null,
+      "operationKind": null,
+      "count": 5,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "userUuid"
+      ],
+      "evidence": [
+        {
+          "flowId": "ed383259-047a-49c8-b5dd-8461abb73223",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.680805-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f9437b95-89d1-4301-a837-3d22929afb8e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:40:05.041553-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9d2787e5-8c50-463d-87f7-0a23bb374c2d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.012359-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a4a6e392-535d-4e0e-a7f1-63801425dcbf",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.044338-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "90398bb6-3ff8-46ba-aa4c-5d3771a225c3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.346170-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-subscription-subscription-cancel-requests.json",
+      "requestSchema": "schemas/rest-get-v2-subscription-subscription-cancel-requests.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-subscription-subscription-cancel-requests.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-social-feed-feedActivity",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/social-feed/feedActivity",
+      "operation": null,
+      "operationKind": null,
+      "count": 57,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "gymId",
+        "limit",
+        "offset"
+      ],
+      "evidence": [
+        {
+          "flowId": "d78edb6c-9b85-45e1-93d6-7cd65c920c95",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.684886-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2cfe2ca2-5b08-499b-be03-32c9510df699",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.695932-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "82c2b5a2-339d-4fdf-b3a7-d9c1ec76937f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.735947-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "056d42a7-d84e-4257-8195-a99dadc93e1c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.936576-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "810ef59f-8a70-41ec-b259-ac6f1f4ce992",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.937088-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "75dec062-3113-4eb4-a211-332ef50c7bad",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.945727-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9d3e2abd-dc7e-4788-8552-6c206bbfddf1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.438233-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5306fd20-150c-4c71-ac78-5aa92a440b80",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.804758-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "20620f6a-8e16-4c90-8893-08c68b618050",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.310078-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "51ab03ba-344c-43e5-a3f0-ccd2569f4624",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.312711-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "69cf4345-3104-48a4-91e2-17d6c40b67bc",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.337581-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "55804990-4510-44f9-b7ff-0449c9711994",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:40:01.814101-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "97207568-e2ba-4225-8e10-ece86c6e7552",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:40:05.425436-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a21dd794-d449-4dd0-ade0-35acd7305f66",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.660679-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "aeec7138-7436-433d-877d-83a20a31866c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:10.990282-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d433c323-6c73-4f42-8b52-7827566504e7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.612692-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "49092587-6c46-40c6-96b0-36ce0c23dc2b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.617726-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "dae1b8d3-e963-4950-aa11-2e28cd9674ec",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.619101-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "429f7424-da7f-4da4-97e6-9eab98fd893d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.615610-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "401ae290-77f5-40de-9479-d0d23a87f6aa",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.966725-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e5c3d7d9-e9f7-4fa8-8ba7-4cbe12e1d0a3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.485930-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ab52f1dc-ad01-45f9-87fb-147d4b3b7a43",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.487096-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a7bdd2e6-2df7-44f3-bfbd-911122a29103",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.496639-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3b027a1a-52b4-487c-b9a1-47fa9aa8bcf7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:14.883696-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7d8f9517-7094-4b54-9299-6ae773d80c0d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.466490-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "92d65cb9-f764-481e-9e00-278f35ef295b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:37.372375-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "256f7318-6456-45de-add5-9c937d06c050",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:55.625890-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3202386c-31a8-4c16-8d43-3cb2b8b5bb79",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:28.683454-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b6b314e1-18d3-400c-90b1-ba22a09260a2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.170019-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "50d63a2a-cf9d-4fc8-b053-ff3c13a4d466",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.734944-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "63f7782c-d362-4bc4-b792-fa65c220dada",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.737267-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "1b27ef52-12dc-47bc-8632-fcfdfc0e90ea",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:07.968396-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "bd385c9a-0a04-4993-8194-d50c16ef1c2d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.033608-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2d03e995-c447-4637-8a0d-60f7c9e7f476",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.587309-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b5711b22-9b2e-4812-9922-16c91b0b3738",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.230719-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a88330e6-fff7-4706-89ae-e2b4eb0a7296",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.232207-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "64b93279-1e45-45a5-9b0a-6b82e277ff09",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.238738-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5dc5b9b1-22ee-40e2-bcd7-6e5a324038e2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:42.814175-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "55088a4b-d44e-416d-8265-dbbeff987166",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:52:01.177295-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a5d6db12-59aa-4729-8cbd-8b099fc9c1c3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:52:04.863047-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8080a6b4-ae11-4aea-a5ce-4e963bac882b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:52:14.381901-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "34cbfb38-889d-46ee-88ce-bc95ef91a246",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:45.276959-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0636e3dd-5727-48a3-b99e-907dbce7579b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.185389-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "266dd7a5-744a-4b17-b593-20f93380ef8b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.571136-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "879757cf-eed6-4683-9a9b-3ddce8daf2c4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.006942-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b8f28b97-ad45-48c3-a1d9-188b94c37cd9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.010119-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b312be0a-e549-4495-a522-05b9f2e4ff1d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.023149-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "57d11359-8613-4421-8ec6-6fc9118f1d73",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:08.579152-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d504f53d-4ca2-4d6c-af9d-2896f29349a9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.051632-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cb0aed95-a6c6-448c-af37-46a54fa51540",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.573795-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "78d58aaf-b2d4-4b9f-8bc7-1c45d66f1e9a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.598343-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "80ec9c31-8d07-46fc-973c-fad5231cacc1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.346989-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6cc565b3-1756-439d-b480-07ea19281d64",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.373802-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "51e5f43e-c939-4769-b044-d53e96891e7e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.722326-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "06d9fc9e-410f-4a13-aa9a-31520facae5d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.726870-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5a198d6f-0f2f-453a-b3c0-4a10a190d02a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:29.886019-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "10fce653-6d71-41bc-a4f9-a33dea3228b2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:58:24.166947-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-social-feed-feedActivity.json",
+      "requestSchema": "schemas/rest-get-v2-social-feed-feedActivity.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-social-feed-feedActivity.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-calendar-items-range",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/calendar/items/range",
+      "operation": null,
+      "operationKind": null,
+      "count": 25,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member",
+        "public"
+      ],
+      "queryParameters": [
+        "date",
+        "end",
+        "expand",
+        "limit",
+        "page",
+        "start",
+        "type"
+      ],
+      "evidence": [
+        {
+          "flowId": "66589f14-304d-45a9-a96d-40799545d23f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.693160-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5c83286c-6b82-489d-ba00-a0b4e37542d1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.851630-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c28e188f-abd4-461c-b6e3-d7ecbccb2320",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.935816-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ff03f19d-99e6-470f-9c6b-5f2730d32123",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:44.152058-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8c45e8b4-88ea-4c0e-9cc2-756709c1d58d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:00.461726-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "98d5aa35-d093-4794-bd3c-f3b10990aa8b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:01.768194-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8b941ae9-8fb4-4109-a141-cf764846f2e1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.487907-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0bc61461-9a39-46e7-8b20-119e17339bb6",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.528348-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9d9bce1d-4764-44cc-afe0-ef7c4de2fa5b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.846265-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d9c692aa-2efc-4282-8eec-2bd9e8a63ebb",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.853695-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "93d62388-e10c-4d83-b759-76f6122180bd",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.717683-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "884481d6-e292-4409-a42f-9eff41b46777",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.722964-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e1423f30-631f-4573-a332-ff7b6dcddb39",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:43.353568-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "29fff4ba-384f-47ed-ac1c-1a756ffe477b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:55.634071-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "166feec1-46bb-4a1f-a3f1-e458e7c8d3bf",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:07.972867-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5bfe8c1d-9ec2-452d-92ed-b55f1f80f97a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.421845-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4c7597b3-0c03-43ea-a09b-26fef5c23252",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.429515-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "2e31fd29-f49b-44ab-8303-c83a0f6c0883",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.178998-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e3cdb502-916d-4de1-9e27-f412f2069eb2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.196728-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0143301c-e448-4865-8662-a330a0951fa1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.822510-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "aa4709d4-45b4-4540-a462-9b44ec2d264a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.840368-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "99651842-c52c-4884-bbac-7705ca85b8c4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.389813-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "670ac49d-5411-4140-9946-fb408c527bfb",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.724100-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "c992adb1-9a6b-4ab0-9843-153f5bc71520",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:36.949518-08:00",
+          "authRole": "public"
+        },
+        {
+          "flowId": "d17167cf-6ac6-4100-aff1-d14a61d2d957",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:43:09.080419-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-calendar-items-range.json",
+      "requestSchema": "schemas/rest-get-v2-calendar-items-range.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-calendar-items-range.response.schema.json"
+    },
+    {
+      "id": "graphql-GetUpcomingReservations",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetUpcomingReservations",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetUpcomingReservations.graphql"
+      ],
+      "count": 10,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "a590bd68-fcdf-482e-909e-7284858bd5cf",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.732607-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "927ced93-3f79-4e19-8e14-9c79f7d16695",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.825276-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "dab6d035-de4a-4a4f-b308-3f6448379e81",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.857963-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "edd26da9-9f02-473a-8338-c3bf9c71f892",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.721518-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e1f416e7-ca82-4d43-b03a-fe5849042d82",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:55.629248-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d166ae3f-849a-4462-8c83-8da949ddeab0",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.178587-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "aabff9cc-a52a-4d11-a4d0-53f6a9129df5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.680199-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "be074a98-76fe-4e5a-a68f-a8891cbbbd77",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.590803-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8a239a57-efd4-4762-b233-5b605e388098",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.025919-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8c1a5e50-a5ff-46fc-b282-0a1fc1aee69b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.407507-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetUpcomingReservations.json",
+      "requestSchema": "schemas/graphql-GetUpcomingReservations.request.schema.json",
+      "responseSchema": "schemas/graphql-GetUpcomingReservations.response.schema.json"
+    },
+    {
+      "id": "graphql-GetPreorders",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetPreorders",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetPreorders.graphql"
+      ],
+      "count": 21,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "e32b3aa4-bdf4-4d9e-ac23-1de215eb931e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.735112-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d1b88de9-6050-4d18-903d-7038abb70882",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.853135-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "70c68e0f-c1d8-4c15-9a9b-574e7c457988",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.936896-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e6d65528-2534-4d29-9214-7185643c45f8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.946623-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ff2dc061-a650-4b11-8fce-f29f228b752c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.320075-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b73688b1-a30f-4c51-8940-2ac523b5844e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.520208-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4d66e3bd-dfff-4043-91b7-2a19a3bc1c4e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.616438-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "82a77b04-a8b7-4fd3-ba5c-5529aa52daa5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.851260-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a16e5cf5-d03a-498b-9d19-ceea201a18c7",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.489323-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "260461c7-cbac-405f-8f44-2acd806989e2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.724287-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "86c8fa9e-73e3-4a5c-9243-278559fadbe1",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.468925-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "47f4c1ff-92d5-4d56-a21d-7cff80219a0f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.738209-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e80d875d-96e4-43c5-9012-facbb16de914",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:07.970595-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cebc55a7-c336-4836-9460-e1a72ccd1e65",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.232633-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "04579794-aa60-4b73-9398-394373aaef2a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.426919-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "55a48af6-27c8-4d5a-8997-592162038b8e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.011886-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "de95ccfe-282e-4849-8bdc-0803b59eefe5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.201781-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4471913c-2fcd-4571-984a-fe51b61d710f",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.572535-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fc1df0cb-2e21-42c1-bc08-94f23489e6e8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.838470-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "21ef615a-e688-4cf6-87b4-9c22d3774654",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.457560-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "613127a4-5252-4998-8e2c-7121fd64d9e8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.727417-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetPreorders.json",
+      "requestSchema": "schemas/graphql-GetPreorders.request.schema.json",
+      "responseSchema": "schemas/graphql-GetPreorders.response.schema.json"
+    },
+    {
+      "id": "graphql-GetAttendanceStats",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetAttendanceStats",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetAttendanceStats.graphql"
+      ],
+      "count": 10,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "e911dc2a-ddeb-4e5e-9ee2-d47bb6b00174",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.737028-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "168a63d9-3259-4ffc-baf9-bd11ddbc6ffb",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:48.803826-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "eb8fa2d1-51f4-41ef-a72a-60f16d3d4eee",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.011170-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a867951e-9f24-4522-aad3-d0efafedc4c4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:12.967668-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "f2249124-bb10-47fd-bc13-6e3d2a16d46e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.394664-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8774baec-cf3d-4361-9b72-983b127afef4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.175229-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a9b02394-ae19-4ade-9d58-bed8f0e6df12",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:08.717746-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "3d9464d9-9b56-4d41-bfc9-c76aeae13b0b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:51.584188-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "dbed3608-d732-4ad5-b0cc-7af3a53553a8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.042520-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "e4f9ca53-0ce8-48ed-8666-27e432e236fc",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.470532-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetAttendanceStats.json",
+      "requestSchema": "schemas/graphql-GetAttendanceStats.request.schema.json",
+      "responseSchema": "schemas/graphql-GetAttendanceStats.response.schema.json"
+    },
+    {
+      "id": "graphql-GetUserSubscriptions",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetUserSubscriptions",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetUserSubscriptions.graphql"
+      ],
+      "count": 3,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "87e29f1a-9bf4-47b6-ab61-735cfa6ed2f9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:43.738385-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "478daefa-d049-47b0-be62-dea3ce4fb2e9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:20.210009-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "caccf872-acf8-40b4-acf6-109dd559df8d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.469916-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetUserSubscriptions.json",
+      "requestSchema": "schemas/graphql-GetUserSubscriptions.request.schema.json",
+      "responseSchema": "schemas/graphql-GetUserSubscriptions.response.schema.json"
+    },
+    {
+      "id": "graphql-GetClassFilters",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetClassFilters",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetClassFilters.graphql"
+      ],
+      "count": 17,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "993c0e42-cadb-4512-b348-822657955895",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:44.305611-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "1b72306b-b9a9-4de8-b9c3-b6e2548e3161",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.318825-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6ed3444d-3e21-4df9-9a97-8429430ac858",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.525288-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "66efa0b3-b0d3-4057-8d70-35d8d5b67413",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.849272-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "deb9d9dc-0cd6-4272-b47b-d4ec902466d5",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:42:11.855735-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4b307ed9-f1ab-4cda-92bb-df44787b47b8",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.716363-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "53a87fa3-9033-4776-bb4a-f979792f1845",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:13.719603-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "4a2c06da-3111-482e-9a03-2d92b090a4b4",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:44:29.740309-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "9bfb3fa9-951b-42bd-965d-76a888e5cf92",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:07.966241-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "32a17e75-d849-4032-8360-d9d06f076390",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.408376-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "96c0f7dc-c7ad-4dec-85d5-8bc536ae2555",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.417959-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "aacb5b63-cce0-449d-9f41-72ecda34c43c",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.011146-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7766b697-f658-41a9-a251-1fe83220fa9b",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.197941-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "660ec23f-aebc-4320-98d1-c7d20e26e9c2",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.575621-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "ecaad117-86b8-4f7b-a1c9-a82ddd8693b9",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.841539-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "00950158-cfe7-4418-8b10-e793cf5cabbb",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.725083-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "0b8baf79-7f48-463d-b917-f15ac167d8c3",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.747532-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetClassFilters.json",
+      "requestSchema": "schemas/graphql-GetClassFilters.request.schema.json",
+      "responseSchema": "schemas/graphql-GetClassFilters.response.schema.json"
+    },
+    {
+      "id": "graphql-AppointmentHistory",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "AppointmentHistory",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/AppointmentHistory.graphql"
+      ],
+      "count": 8,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "f128fc14-eeb1-4c9c-b789-577e814d6466",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:38:45.168725-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "fe533cb2-4acd-4968-96f9-dd04a94e244d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:49.522391-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "17a97a21-83c7-43fb-b0a3-b46899f3c622",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:15.375416-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "5d1360d9-6de6-4ee3-a9fb-68cab044b09d",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:07.787350-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b0de627d-c02f-4d9b-9641-1c3ea33c02ff",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:51:09.214409-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "b1c082da-b6cb-4763-b38c-d8927592852e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:54:52.210347-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "cc50800d-9f4e-4368-98f5-b45cb5092dac",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:09.843711-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8314714a-66f4-4173-8a8b-30d86dee316e",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:57:17.874118-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-AppointmentHistory.json",
+      "requestSchema": "schemas/graphql-AppointmentHistory.request.schema.json",
+      "responseSchema": "schemas/graphql-AppointmentHistory.response.schema.json"
+    },
+    {
+      "id": "graphql-GetClass",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetClass",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetClass.graphql"
+      ],
+      "count": 3,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "c2eeaa70-2a44-44f7-ac36-c3c1ad5006fa",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:55.514201-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8fe49c75-59d6-4c3b-bd8a-52a8218d96bb",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:45.256143-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "91cb69d4-8b83-4990-bc76-df71bd8a9e56",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:55.346025-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetClass.json",
+      "requestSchema": "schemas/graphql-GetClass.request.schema.json",
+      "responseSchema": "schemas/graphql-GetClass.response.schema.json"
+    },
+    {
+      "id": "graphql-GetDocuments",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetDocuments",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetDocuments.graphql"
+      ],
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "79e995ad-7ac7-4060-85a8-f6abc5463b49",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:57.407364-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetDocuments.json",
+      "requestSchema": "schemas/graphql-GetDocuments.request.schema.json",
+      "responseSchema": "schemas/graphql-GetDocuments.response.schema.json"
+    },
+    {
+      "id": "graphql-CreateReservation",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "CreateReservation",
+      "operationKind": "mutation",
+      "queryFiles": [
+        "graphql/CreateReservation.graphql"
+      ],
+      "count": 2,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "e5e59a4b-dd9a-4f6c-acb3-13e0555ee734",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:39:57.635276-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "db44a568-6230-40dd-a770-db9b518c9e8a",
+          "viewerPort": 8083,
+          "time": "2026-11-21T07:43:54.990031-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-CreateReservation.json",
+      "requestSchema": "schemas/graphql-CreateReservation.request.schema.json",
+      "responseSchema": "schemas/graphql-CreateReservation.response.schema.json"
+    },
+    {
+      "id": "web-get-landing-plans",
+      "host": "strongfriends.pushpress.com",
+      "method": "GET",
+      "path": "/landing/plans",
+      "operation": null,
+      "operationKind": null,
+      "count": 4,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "none"
+      ],
+      "queryParameters": [
+        "JWT",
+        "userUuid"
+      ],
+      "evidence": [
+        {
+          "flowId": "b755689b-331d-480e-829f-b6303d87c444",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:25.553268-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "ebb34431-6110-4c4f-bfea-3fc204d00cad",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:33.640588-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "e60c3b5a-a81b-4782-8d43-0641565eebb2",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:41:13.495387-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "0a7074db-815d-49ac-8765-0954fd575bfe",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:21.539494-08:00",
+          "authRole": "none"
+        }
+      ],
+      "examples": "examples/web-get-landing-plans.json",
+      "requestSchema": "schemas/web-get-landing-plans.request.schema.json",
+      "responseSchema": "schemas/web-get-landing-plans.response.schema.json"
+    },
+    {
+      "id": "web-get-landing-api-public-config",
+      "host": "strongfriends.pushpress.com",
+      "method": "GET",
+      "path": "/landing/api/public-config",
+      "operation": null,
+      "operationKind": null,
+      "count": 5,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "none"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "09fad068-2c1a-447c-90f9-a09a9b12589c",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:25.977065-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "e7e28ec5-c3ab-482c-85a5-9826d98fd84f",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:34.164086-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "0f9189d4-bd59-4463-8769-64a9fa93203b",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:41:13.895598-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "b86b2686-99f3-4c12-95ae-6cfe4c5c77df",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:21.900252-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "79ceb200-b203-489c-b044-49bf6424d90c",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:35.976415-08:00",
+          "authRole": "none"
+        }
+      ],
+      "examples": "examples/web-get-landing-api-public-config.json",
+      "requestSchema": "schemas/web-get-landing-api-public-config.request.schema.json",
+      "responseSchema": "schemas/web-get-landing-api-public-config.response.schema.json"
+    },
+    {
+      "id": "graphql-GetLoggedInProfile",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetLoggedInProfile",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetLoggedInProfile.graphql"
+      ],
+      "count": 2,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "59148d51-58e8-4c31-9e84-5cdcb2837e68",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:27.449846-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "6c3127c6-71f9-47a4-bace-46904e0d7c5b",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:27.740465-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetLoggedInProfile.json",
+      "requestSchema": "schemas/graphql-GetLoggedInProfile.request.schema.json",
+      "responseSchema": "schemas/graphql-GetLoggedInProfile.response.schema.json"
+    },
+    {
+      "id": "graphql-GetUserHasPassword",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetUserHasPassword",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetUserHasPassword.graphql"
+      ],
+      "count": 3,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "338e2959-4e1e-4978-b8d8-9736b6c6ff3d",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:27.625606-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "7dad50c8-3749-466c-b437-da7da8f9a815",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:34.435306-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "57d0ddbf-a9e3-44df-b423-b135166075c5",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:47.053530-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetUserHasPassword.json",
+      "requestSchema": "schemas/graphql-GetUserHasPassword.request.schema.json",
+      "responseSchema": "schemas/graphql-GetUserHasPassword.response.schema.json"
+    },
+    {
+      "id": "rest-post-v2-billing-billing-secret",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/billing/billing/secret",
+      "operation": null,
+      "operationKind": null,
+      "count": 3,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "ca51fc3d-d248-4cbc-aa05-5285b907323a",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:27.709639-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "db64e519-f862-4926-adab-32d1179db26a",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:40:34.434530-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "8c1ce87a-06c6-4450-afe6-0eafb034fe85",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:47.432379-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-post-v2-billing-billing-secret.json",
+      "requestSchema": "schemas/rest-post-v2-billing-billing-secret.request.schema.json",
+      "responseSchema": "schemas/rest-post-v2-billing-billing-secret.response.schema.json"
+    },
+    {
+      "id": "web-get-landing-plans-planUuid",
+      "host": "strongfriends.pushpress.com",
+      "method": "GET",
+      "path": "/landing/plans/{planUuid}",
+      "operation": null,
+      "operationKind": null,
+      "count": 2,
+      "statuses": [
+        200,
+        307
+      ],
+      "authRoles": [
+        "none"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "9459cf53-660c-424b-82ee-4deda81d63d3",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:21.237486-08:00",
+          "authRole": "none"
+        },
+        {
+          "flowId": "777b6a82-ea1c-4a38-a916-153428d6ddc4",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:35.636416-08:00",
+          "authRole": "none"
+        }
+      ],
+      "examples": "examples/web-get-landing-plans-planUuid.json",
+      "requestSchema": "schemas/web-get-landing-plans-planUuid.request.schema.json",
+      "responseSchema": "schemas/web-get-landing-plans-planUuid.response.schema.json"
+    },
+    {
+      "id": "rest-post-v2-billing-invoice-preview",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/billing/invoice/preview",
+      "operation": null,
+      "operationKind": null,
+      "count": 3,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member",
+        "public"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "9c742c80-a312-4742-b9a2-6ece7cde4976",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:36.958205-08:00",
+          "authRole": "public"
+        },
+        {
+          "flowId": "52b5b062-b375-444c-a0f2-3468617e8744",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:53.410841-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "d95c21ac-9157-4985-8d68-d02536e7c7bc",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:56.255795-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-post-v2-billing-invoice-preview.json",
+      "requestSchema": "schemas/rest-post-v2-billing-invoice-preview.request.schema.json",
+      "responseSchema": "schemas/rest-post-v2-billing-invoice-preview.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-user-user-profile-status",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/user/user/profile-status",
+      "operation": null,
+      "operationKind": null,
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "public"
+      ],
+      "queryParameters": [
+        "clientUuid",
+        "email"
+      ],
+      "evidence": [
+        {
+          "flowId": "e6a9b706-1df1-496f-8a2a-790bf5cbc225",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:41.275676-08:00",
+          "authRole": "public"
+        }
+      ],
+      "examples": "examples/rest-get-v2-user-user-profile-status.json",
+      "requestSchema": "schemas/rest-get-v2-user-user-profile-status.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-user-user-profile-status.response.schema.json"
+    },
+    {
+      "id": "graphql-Login",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "Login",
+      "operationKind": "mutation",
+      "queryFiles": [
+        "graphql/Login.graphql"
+      ],
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "public"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "ddcc21d5-6258-4dc8-ab1e-425828d62f8b",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:46.687875-08:00",
+          "authRole": "public"
+        }
+      ],
+      "examples": "examples/graphql-Login.json",
+      "requestSchema": "schemas/graphql-Login.request.schema.json",
+      "responseSchema": "schemas/graphql-Login.response.schema.json"
+    },
+    {
+      "id": "graphql-GetLoggedInProfileLogin",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/graph/graphql",
+      "operation": "GetLoggedInProfileLogin",
+      "operationKind": "query",
+      "queryFiles": [
+        "graphql/GetLoggedInProfileLogin.graphql"
+      ],
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "36f322df-824e-47a1-9c17-d762353f5c66",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:46.897860-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/graphql-GetLoggedInProfileLogin.json",
+      "requestSchema": "schemas/graphql-GetLoggedInProfileLogin.request.schema.json",
+      "responseSchema": "schemas/graphql-GetLoggedInProfileLogin.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-user-profiles",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/user/profiles",
+      "operation": null,
+      "operationKind": null,
+      "count": 2,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "linkedAccounts",
+        "user_uuid"
+      ],
+      "evidence": [
+        {
+          "flowId": "7f7065fc-66ca-4aba-9c26-d1cf61c18fd0",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:47.150972-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "bac6212d-bc38-41e4-b2a4-5e26037929cc",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:47.443421-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-user-profiles.json",
+      "requestSchema": "schemas/rest-get-v2-user-profiles.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-user-profiles.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-billing-billing",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/billing/billing",
+      "operation": null,
+      "operationKind": null,
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "user_uuid"
+      ],
+      "evidence": [
+        {
+          "flowId": "c5aed95b-2a7f-48d0-8be1-344448a51aa1",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:53.198962-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-billing-billing.json",
+      "requestSchema": "schemas/rest-get-v2-billing-billing.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-billing-billing.response.schema.json"
+    },
+    {
+      "id": "rest-post-v2-subscription-clientUuid-subscription-purchase",
+      "host": "api.pushpress.com",
+      "method": "POST",
+      "path": "/v2/subscription/{clientUuid}/subscription/purchase",
+      "operation": null,
+      "operationKind": null,
+      "count": 2,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "1569a061-7c2d-4305-888c-1ebaf32ee599",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:42:56.346747-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "44ed60f2-1324-4945-a73c-2d76177f9269",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:43:00.341313-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-post-v2-subscription-clientUuid-subscription-purchase.json",
+      "requestSchema": "schemas/rest-post-v2-subscription-clientUuid-subscription-purchase.request.schema.json",
+      "responseSchema": "schemas/rest-post-v2-subscription-clientUuid-subscription-purchase.response.schema.json"
+    },
+    {
+      "id": "rest-get-v2-document-user-documents",
+      "host": "api.pushpress.com",
+      "method": "GET",
+      "path": "/v2/document/user-documents",
+      "operation": null,
+      "operationKind": null,
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "active",
+        "isSigned",
+        "userUuid"
+      ],
+      "evidence": [
+        {
+          "flowId": "da1724f3-8735-4a61-a3d8-6adb5974c589",
+          "viewerPort": 8081,
+          "time": "2026-11-21T07:43:06.636471-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/rest-get-v2-document-user-documents.json",
+      "requestSchema": "schemas/rest-get-v2-document-user-documents.request.schema.json",
+      "responseSchema": "schemas/rest-get-v2-document-user-documents.response.schema.json"
+    },
+    {
+      "id": "train-get-organization-configurations-v3",
+      "host": "trainapi.pushpress.com",
+      "method": "GET",
+      "path": "/organization/configurations/v3",
+      "operation": null,
+      "operationKind": null,
+      "count": 2,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [],
+      "evidence": [
+        {
+          "flowId": "ad598455-e7fb-44cf-8c00-472e69f08084",
+          "viewerPort": 8085,
+          "time": "2026-11-21T07:57:09.434580-08:00",
+          "authRole": "member"
+        },
+        {
+          "flowId": "a19a7d4e-f818-4a7b-be50-b61ca3706069",
+          "viewerPort": 8085,
+          "time": "2026-11-21T07:57:09.437233-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/train-get-organization-configurations-v3.json",
+      "requestSchema": "schemas/train-get-organization-configurations-v3.request.schema.json",
+      "responseSchema": "schemas/train-get-organization-configurations-v3.response.schema.json"
+    },
+    {
+      "id": "train-get-workout-classType-date-v1",
+      "host": "trainapi.pushpress.com",
+      "method": "GET",
+      "path": "/workout/classType/date/v1",
+      "operation": null,
+      "operationKind": null,
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "clientUid",
+        "date",
+        "userUid"
+      ],
+      "evidence": [
+        {
+          "flowId": "d998dd25-35e6-49ee-a30f-cf11e0bb354b",
+          "viewerPort": 8085,
+          "time": "2026-11-21T07:57:17.471706-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/train-get-workout-classType-date-v1.json",
+      "requestSchema": "schemas/train-get-workout-classType-date-v1.request.schema.json",
+      "responseSchema": "schemas/train-get-workout-classType-date-v1.response.schema.json"
+    },
+    {
+      "id": "train-get-workout-workoutOfDay-v4",
+      "host": "trainapi.pushpress.com",
+      "method": "GET",
+      "path": "/workout/workoutOfDay/v4",
+      "operation": null,
+      "operationKind": null,
+      "count": 1,
+      "statuses": [
+        200
+      ],
+      "authRoles": [
+        "member"
+      ],
+      "queryParameters": [
+        "classTypeUid",
+        "date",
+        "includeScore"
+      ],
+      "evidence": [
+        {
+          "flowId": "6b388dea-221f-4563-a14c-622aefeeeedc",
+          "viewerPort": 8085,
+          "time": "2026-11-21T07:57:18.506247-08:00",
+          "authRole": "member"
+        }
+      ],
+      "examples": "examples/train-get-workout-workoutOfDay-v4.json",
+      "requestSchema": "schemas/train-get-workout-workoutOfDay-v4.request.schema.json",
+      "responseSchema": "schemas/train-get-workout-workoutOfDay-v4.response.schema.json"
+    }
+  ]
+}

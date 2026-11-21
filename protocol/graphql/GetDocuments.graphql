@@ -1,0 +1,10 @@
+query GetDocuments($userUuid: String!) {
+  documents: getDocuments(getDocumentsInput: {userUuid: $userUuid}) {
+    uuid
+    title
+    signed
+    createdAt
+    __typename
+  }
+  __typename
+}

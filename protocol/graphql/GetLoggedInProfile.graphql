@@ -1,0 +1,19 @@
+query GetLoggedInProfile {
+  getLoggedInProfile {
+    ...ProfileFields
+    __typename
+  }
+}
+
+fragment ProfileFields on Profile {
+  userUuid
+  clientUserUuid
+  firstName
+  lastName
+  birthday
+  parentUserId
+  email
+  isLead
+  isMember
+  __typename
+}

@@ -1,0 +1,62 @@
+{
+  "operation": "graphql-GetDocuments",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "79e995ad-7ac7-4060-85a8-f6abc5463b49",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:57.407364-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetDocuments($userUuid: String!) {\n  documents: getDocuments(getDocumentsInput: {userUuid: $userUuid}) {\n    uuid\n    title\n    signed\n    createdAt\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "documents": [
+              {
+                "uuid": "usrdoc_9002fe189020a0",
+                "title": "Liability Waiver",
+                "signed": true,
+                "createdAt": 1717365171,
+                "__typename": "Document"
+              },
+              {
+                "uuid": "usrdoc_d8fdada735152f",
+                "title": "Liability Waiver",
+                "signed": true,
+                "createdAt": 1717365171,
+                "__typename": "Document"
+              }
+            ],
+            "__typename": "Query"
+          }
+        }
+      }
+    }
+  ]
+}

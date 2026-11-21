@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "train-get-organization-configurations-v3 response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "billing.forceRequestMembershipCancel": {
+      "type": "string"
+    },
+    "feature.benchmark2_0Enabled": {
+      "type": "string"
+    },
+    "feature.freeTier": {
+      "type": "string"
+    },
+    "organization.hasPhysicalLocation": {
+      "type": "string"
+    },
+    "organization.supportEmailAddress": {
+      "type": "string"
+    },
+    "organization.supportEmailName": {
+      "type": "string"
+    },
+    "organization.whiteLabelUrl": {
+      "type": "string"
+    },
+    "timezone.default": {
+      "type": "string"
+    },
+    "workout.defaultImg": {
+      "type": "string"
+    },
+    "workout.publishDate": {
+      "type": "string"
+    },
+    "workout.publishDaysBefore": {
+      "type": "string"
+    },
+    "workout.publishTime": {
+      "type": "string"
+    },
+    "workout.useCoreSubscriptions": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "billing.forceRequestMembershipCancel",
+    "feature.benchmark2_0Enabled",
+    "feature.freeTier",
+    "organization.hasPhysicalLocation",
+    "organization.supportEmailAddress",
+    "organization.supportEmailName",
+    "organization.whiteLabelUrl",
+    "timezone.default",
+    "workout.defaultImg",
+    "workout.publishDate",
+    "workout.publishDaysBefore",
+    "workout.publishTime",
+    "workout.useCoreSubscriptions"
+  ]
+}

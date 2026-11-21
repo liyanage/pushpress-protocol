@@ -1,0 +1,141 @@
+{
+  "operation": "rest-get-v2-subscription-subscription-cancel-requests",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "ed383259-047a-49c8-b5dd-8461abb73223",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.680805-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": []
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "f9437b95-89d1-4301-a837-3d22929afb8e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:40:05.041553-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": []
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "9d2787e5-8c50-463d-87f7-0a23bb374c2d",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.012359-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": []
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a4a6e392-535d-4e0e-a7f1-63801425dcbf",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:13.044338-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": []
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "90398bb6-3ff8-46ba-aa4c-5d3771a225c3",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.346170-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": []
+        }
+      }
+    }
+  ]
+}

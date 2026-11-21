@@ -1,0 +1,1630 @@
+{
+  "operation": "rest-get-v2-client-client-clientUuid-features",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "e0500a0e-8ecf-4b5a-a81e-344985ca116a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:42.814182-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a13d80c3-2b00-4893-a8dd-0f7c2296e9ca",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.199578-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "d442ffb9-a1c0-49dd-a3d4-e41bd6331fef",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.250845-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "bd157406-e2d6-4cfa-8c7f-8e2ee028ed74",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.506678-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "fc75c09d-864b-4da8-b36e-72c6d4a6ca64",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.737808-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4de8db14-8016-4779-9816-44d699c47d49",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.792420-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "111d9b6c-7789-4121-82bd-d6008f7c5b9f",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.801760-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "425d0099-ed88-45e0-80dd-5aeaecc5a452",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.824209-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e104bd6d-32ce-4f70-b778-c4987443b8b3",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:10.994168-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "31e25aa9-37c5-4519-b01c-d218024871df",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.009947-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e9b19b31-9990-427c-a305-9ed159387308",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:12.945419-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "6edfc305-72f7-49bb-8e21-fb84f51ed0ae",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:12.952881-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8a570f8a-5733-41fe-a9e2-e7b12f3b6d69",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:14.911190-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "3e7e54ee-3c24-4d3c-bb6c-c6519696ed58",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.098779-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "feb8bcac-b06a-4bcb-9b7b-3ff06b3d4130",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.145276-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a7d0748e-2783-42cc-9960-ddb6cc573e76",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.201969-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "2131b3b1-b44a-4ef6-a336-fe5f227bcf61",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.592394-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "3688bcd7-fba2-4c01-92bc-a6958690ca7a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.673952-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "efd3d485-2236-4ca6-a392-9f1ff284233e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.710616-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4a262030-30ee-4e50-a14c-2d9280e4ec6b",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.581236-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "5a487736-a6a9-4549-bd9c-bf9774470e83",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.585629-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "ad8b6ac0-93ae-47b9-9a0f-7c2e6da778e6",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.612709-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "fa8e298a-0045-4ed4-809e-fa75009687a2",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:08.991342-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "95718ed1-5a35-4fe3-ace8-2a09a8952b89",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.048752-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "5dc1a92d-dd3d-4fce-ac6f-4d1ccbc60a33",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.053082-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "088bbb0f-0c21-43ce-a5b4-58ec3a4156fe",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:16.650459-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "6b9275df-e728-4f7e-af3d-c8e58ff165f7",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.278662-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "83a264db-c874-453d-8561-10bfdbec1a78",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.409102-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "appointments": true,
+          "churnReport": true,
+          "welcomeEmail": false,
+          "workSheet": false,
+          "feature_flag_grogan_replacement": false,
+          "get_started_feature_flag": false,
+          "plan_create_react_feature_flag": true,
+          "show_migration_assistant_2024_feature_flag": false,
+          "annual_revenue_feature_flag": true,
+          "appointments_recurring_booking_feature_flag": true,
+          "appt_member_status_feature_flag": true,
+          "bhotd_reports_feature_flag": false,
+          "calendarV2": true,
+          "check_in_metrics_feature_flag": true,
+          "churn_report_fix_feature_flag": true,
+          "grow_event_sync_feature_flag": true,
+          "high_priority_notes_feature_flag": false,
+          "hybrid_plans_feature_flag": true,
+          "insights_feature_flag": true,
+          "migration_assistant_async_activation_feature_": false,
+          "new_login_feature_flag": true,
+          "new_plans_list_feature_flag": true,
+          "priority_booking_feature_flag": true,
+          "public_cal_v2_enabled": true,
+          "short_lived_token_feature_flag": false,
+          "switch_plan_feature_flag": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "operation": "graphql-Login",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "ddcc21d5-6258-4dc8-ab1e-425828d62f8b",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:46.687875-08:00",
+        "authRole": "public"
+      },
+      "request": {
+        "headers": {
+          "accept": "*/*",
+          "content-type": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": "Login",
+          "variables": {
+            "input": {
+              "clientUuid": "client_example",
+              "email": "[REDACTED_PERSONAL_DATA]",
+              "password": "[REDACTED_CREDENTIAL]"
+            }
+          },
+          "query": "mutation Login($input: LoginInput!) {\n  login(loginInput: $input) {\n    accessToken\n    refreshToken\n    clientUserUuid\n    __typename\n  }\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "login": {
+              "accessToken": "[REDACTED_CREDENTIAL]",
+              "refreshToken": "[REDACTED_CREDENTIAL]",
+              "clientUserUuid": "client_user_member",
+              "__typename": "AuthSuccess"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

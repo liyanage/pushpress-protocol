@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetPreorders response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "preorders": {
+          "type": "array",
+          "items": {
+            "$comment": "No values observed; element type is unknown."
+          }
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "preorders"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

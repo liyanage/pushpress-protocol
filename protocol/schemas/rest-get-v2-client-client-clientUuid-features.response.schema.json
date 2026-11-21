@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-client-client-clientUuid-features response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "annual_revenue_feature_flag": {
+      "type": "boolean"
+    },
+    "appointments": {
+      "type": "boolean"
+    },
+    "appointments_recurring_booking_feature_flag": {
+      "type": "boolean"
+    },
+    "appt_member_status_feature_flag": {
+      "type": "boolean"
+    },
+    "bhotd_reports_feature_flag": {
+      "type": "boolean"
+    },
+    "calendarV2": {
+      "type": "boolean"
+    },
+    "check_in_metrics_feature_flag": {
+      "type": "boolean"
+    },
+    "churnReport": {
+      "type": "boolean"
+    },
+    "churn_report_fix_feature_flag": {
+      "type": "boolean"
+    },
+    "feature_flag_grogan_replacement": {
+      "type": "boolean"
+    },
+    "get_started_feature_flag": {
+      "type": "boolean"
+    },
+    "grow_event_sync_feature_flag": {
+      "type": "boolean"
+    },
+    "high_priority_notes_feature_flag": {
+      "type": "boolean"
+    },
+    "hybrid_plans_feature_flag": {
+      "type": "boolean"
+    },
+    "insights_feature_flag": {
+      "type": "boolean"
+    },
+    "migration_assistant_async_activation_feature_": {
+      "type": "boolean"
+    },
+    "new_login_feature_flag": {
+      "type": "boolean"
+    },
+    "new_plans_list_feature_flag": {
+      "type": "boolean"
+    },
+    "plan_create_react_feature_flag": {
+      "type": "boolean"
+    },
+    "priority_booking_feature_flag": {
+      "type": "boolean"
+    },
+    "public_cal_v2_enabled": {
+      "type": "boolean"
+    },
+    "short_lived_token_feature_flag": {
+      "type": "boolean"
+    },
+    "show_migration_assistant_2024_feature_flag": {
+      "type": "boolean"
+    },
+    "switch_plan_feature_flag": {
+      "type": "boolean"
+    },
+    "welcomeEmail": {
+      "type": "boolean"
+    },
+    "workSheet": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "annual_revenue_feature_flag",
+    "appointments",
+    "appointments_recurring_booking_feature_flag",
+    "appt_member_status_feature_flag",
+    "bhotd_reports_feature_flag",
+    "calendarV2",
+    "check_in_metrics_feature_flag",
+    "churnReport",
+    "churn_report_fix_feature_flag",
+    "feature_flag_grogan_replacement",
+    "get_started_feature_flag",
+    "grow_event_sync_feature_flag",
+    "high_priority_notes_feature_flag",
+    "hybrid_plans_feature_flag",
+    "insights_feature_flag",
+    "migration_assistant_async_activation_feature_",
+    "new_login_feature_flag",
+    "new_plans_list_feature_flag",
+    "plan_create_react_feature_flag",
+    "priority_booking_feature_flag",
+    "public_cal_v2_enabled",
+    "short_lived_token_feature_flag",
+    "show_migration_assistant_2024_feature_flag",
+    "switch_plan_feature_flag",
+    "welcomeEmail",
+    "workSheet"
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "train-get-workout-workoutOfDay-v4 response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "classTypeDto": {
+      "type": "object",
+      "properties": {
+        "athletes": {
+          "type": "array",
+          "items": {
+            "$comment": "No values observed; element type is unknown."
+          }
+        },
+        "coachesUserUid": {
+          "type": "string"
+        },
+        "enforceSignup": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "personalTraining": {
+          "type": "boolean"
+        },
+        "programmableEntityType": {
+          "type": "string"
+        },
+        "progressiveProgram": {
+          "type": "boolean"
+        },
+        "screensEnabled": {
+          "type": "boolean"
+        },
+        "sortOrder": {
+          "type": "integer"
+        },
+        "static": {
+          "type": "boolean"
+        },
+        "uid": {
+          "type": "string"
+        },
+        "visibility": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "athletes",
+        "coachesUserUid",
+        "enforceSignup",
+        "id",
+        "name",
+        "personalTraining",
+        "programmableEntityType",
+        "progressiveProgram",
+        "screensEnabled",
+        "sortOrder",
+        "static",
+        "uid",
+        "visibility"
+      ]
+    },
+    "id": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "string"
+    },
+    "likes": {
+      "type": "array",
+      "items": {
+        "$comment": "No values observed; element type is unknown."
+      }
+    },
+    "partDtos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "benchmarkTypes": {
+            "type": "array",
+            "items": {
+              "$comment": "No values observed; element type is unknown."
+            }
+          },
+          "description": {
+            "type": "string"
+          },
+          "divisions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "draft": {
+            "type": "boolean"
+          },
+          "score": {
+            "type": "object",
+            "properties": {
+              "athleteComment": {
+                "type": "string"
+              },
+              "athleteDisplayName": {
+                "type": "string"
+              },
+              "athleteImageUri": {
+                "type": "string"
+              },
+              "athleteUid": {
+                "type": "string"
+              },
+              "classType": {
+                "type": "string"
+              },
+              "classTypeId": {
+                "type": "integer"
+              },
+              "comments": {
+                "type": "array",
+                "items": {
+                  "$comment": "No values observed; element type is unknown."
+                }
+              },
+              "date": {
+                "type": "string"
+              },
+              "division": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "likes": {
+                "type": "array",
+                "items": {
+                  "$comment": "No values observed; element type is unknown."
+                }
+              },
+              "personalBest": {
+                "type": "boolean"
+              },
+              "primaryScore": {
+                "type": "integer"
+              },
+              "scoreType": {
+                "type": "string"
+              },
+              "secondaryScore": {
+                "type": "integer"
+              },
+              "sets": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "completed": {
+                      "type": "boolean"
+                    },
+                    "primaryScore": {
+                      "type": "integer"
+                    },
+                    "reps": {
+                      "type": "integer"
+                    },
+                    "secondaryScore": {
+                      "type": "integer"
+                    },
+                    "weight": {
+                      "type": "integer"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "completed",
+                    "primaryScore",
+                    "reps",
+                    "secondaryScore",
+                    "weight"
+                  ]
+                }
+              },
+              "unit": {
+                "type": "string"
+              },
+              "workingMax": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "athleteComment",
+              "athleteDisplayName",
+              "athleteImageUri",
+              "athleteUid",
+              "classType",
+              "classTypeId",
+              "comments",
+              "date",
+              "id",
+              "likes",
+              "personalBest",
+              "scoreType",
+              "sets",
+              "unit",
+              "workingMax"
+            ]
+          },
+          "scoreCount": {
+            "type": "integer"
+          },
+          "scoreType": {
+            "type": "string"
+          },
+          "sets": {
+            "type": "integer"
+          },
+          "sortOrder": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "$comment": "No values observed; element type is unknown."
+            }
+          },
+          "title": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "workoutPartUid": {
+            "type": "string"
+          },
+          "workoutTitle": {
+            "type": "string"
+          },
+          "workoutType": {
+            "type": "string"
+          },
+          "workoutUid": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "benchmarkTypes",
+          "description",
+          "divisions",
+          "draft",
+          "score",
+          "scoreCount",
+          "scoreType",
+          "sets",
+          "sortOrder",
+          "tags",
+          "title",
+          "workoutPartUid",
+          "workoutTitle",
+          "workoutType",
+          "workoutUid"
+        ]
+      }
+    },
+    "publishedOn": {
+      "type": "string"
+    },
+    "publishingDate": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "updateDate": {
+      "type": "string"
+    },
+    "workoutState": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "classTypeDto",
+    "id",
+    "imageUrl",
+    "likes",
+    "partDtos",
+    "publishedOn",
+    "publishingDate",
+    "title",
+    "updateDate",
+    "workoutState"
+  ]
+}

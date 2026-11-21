@@ -1,0 +1,41 @@
+{
+  "operation": "rest-get-v2-user-user-profile-status",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "e6a9b706-1df1-496f-8a2a-790bf5cbc225",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:41.275676-08:00",
+        "authRole": "public"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "email": [
+            "[REDACTED_PERSONAL_DATA]"
+          ],
+          "clientUuid": [
+            "client_example"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "exists": true,
+          "hasProfileWithThisClient": true,
+          "hasPassword": true,
+          "collectPayment": false
+        }
+      }
+    }
+  ]
+}

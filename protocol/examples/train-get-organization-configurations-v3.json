@@ -1,0 +1,90 @@
+{
+  "operation": "train-get-organization-configurations-v3",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "ad598455-e7fb-44cf-8c00-472e69f08084",
+        "viewerPort": 8085,
+        "time": "2026-11-21T07:57:09.434580-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "app-version": "3.46.0",
+          "branded-app": "0",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "workout.useCoreSubscriptions": "true",
+          "organization.supportEmailAddress": "member@example.invalid",
+          "feature.benchmark2_0Enabled": "true",
+          "organization.whiteLabelUrl": "https://train.pushpress.com",
+          "workout.defaultImg": "DSC01173.jpg",
+          "workout.publishDaysBefore": "1",
+          "timezone.default": "America/Los_Angeles",
+          "organization.hasPhysicalLocation": "false",
+          "workout.publishTime": "20:00",
+          "feature.freeTier": "false",
+          "organization.supportEmailName": "Example Gym",
+          "workout.publishDate": "NIGHT_BEFORE",
+          "billing.forceRequestMembershipCancel": "false"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a19a7d4e-f818-4a7b-be50-b61ca3706069",
+        "viewerPort": 8085,
+        "time": "2026-11-21T07:57:09.437233-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "app-version": "3.46.0",
+          "branded-app": "0",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "workout.useCoreSubscriptions": "true",
+          "organization.supportEmailAddress": "member@example.invalid",
+          "feature.benchmark2_0Enabled": "true",
+          "organization.whiteLabelUrl": "https://train.pushpress.com",
+          "workout.defaultImg": "DSC01173.jpg",
+          "workout.publishDaysBefore": "1",
+          "timezone.default": "America/Los_Angeles",
+          "organization.hasPhysicalLocation": "false",
+          "workout.publishTime": "20:00",
+          "feature.freeTier": "false",
+          "organization.supportEmailName": "Example Gym",
+          "workout.publishDate": "NIGHT_BEFORE",
+          "billing.forceRequestMembershipCancel": "false"
+        }
+      }
+    }
+  ]
+}

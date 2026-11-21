@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "train-get-workout-classType-date-v1 response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "athletes": {
+        "type": "array",
+        "items": {
+          "$comment": "No values observed; element type is unknown."
+        }
+      },
+      "coachesUserUid": {
+        "type": "string"
+      },
+      "enforceSignup": {
+        "type": "boolean"
+      },
+      "id": {
+        "type": "integer"
+      },
+      "name": {
+        "type": "string"
+      },
+      "personalTraining": {
+        "type": "boolean"
+      },
+      "programmableEntityType": {
+        "type": "string"
+      },
+      "progressiveProgram": {
+        "type": "boolean"
+      },
+      "screensEnabled": {
+        "type": "boolean"
+      },
+      "sortOrder": {
+        "type": "integer"
+      },
+      "static": {
+        "type": "boolean"
+      },
+      "uid": {
+        "type": "string"
+      },
+      "visibility": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": true,
+    "x-observed-always-present": [
+      "athletes",
+      "enforceSignup",
+      "id",
+      "name",
+      "personalTraining",
+      "programmableEntityType",
+      "progressiveProgram",
+      "screensEnabled",
+      "sortOrder",
+      "static",
+      "uid",
+      "visibility"
+    ]
+  }
+}

@@ -1,0 +1,1094 @@
+{
+  "operation": "graphql-GetClassFilters",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "993c0e42-cadb-4512-b348-822657955895",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:44.305611-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "1b72306b-b9a9-4de8-b9c3-b6e2548e3161",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:49.318825-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "6ed3444d-3e21-4df9-9a97-8429430ac858",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:49.525288-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "66efa0b3-b0d3-4057-8d70-35d8d5b67413",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.849272-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "deb9d9dc-0cd6-4272-b47b-d4ec902466d5",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.855735-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4b307ed9-f1ab-4cda-92bb-df44787b47b8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:13.716363-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "53a87fa3-9033-4776-bb4a-f979792f1845",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:13.719603-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4a2c06da-3111-482e-9a03-2d92b090a4b4",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.740309-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "9bfb3fa9-951b-42bd-965d-76a888e5cf92",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:07.966241-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "32a17e75-d849-4032-8360-d9d06f076390",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:09.408376-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "96c0f7dc-c7ad-4dec-85d5-8bc536ae2555",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:09.417959-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "aacb5b63-cce0-449d-9f41-72ecda34c43c",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:52.011146-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "7766b697-f658-41a9-a251-1fe83220fa9b",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:52.197941-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "660ec23f-aebc-4320-98d1-c7d20e26e9c2",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.575621-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "ecaad117-86b8-4f7b-a1c9-a82ddd8693b9",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.841539-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "00950158-cfe7-4418-8b10-e793cf5cabbb",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.725083-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "0b8baf79-7f48-463d-b917-f15ac167d8c3",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.747532-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {},
+          "query": "query GetClassFilters {\n  filters: getClassFilters {\n    types {\n      name: type_name\n      __typename\n    }\n    locations {\n      name\n      __typename\n    }\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "filters": {
+              "types": [
+                {
+                  "name": "StrongFit",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Community Class",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Open Gym",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "HYROX",
+                  "__typename": "CalendarItemTypes"
+                },
+                {
+                  "name": "Corporate Class",
+                  "__typename": "CalendarItemTypes"
+                }
+              ],
+              "locations": [],
+              "__typename": "ClassFilters"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    }
+  ]
+}

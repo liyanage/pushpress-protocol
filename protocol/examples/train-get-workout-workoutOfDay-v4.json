@@ -1,0 +1,375 @@
+{
+  "operation": "train-get-workout-workoutOfDay-v4",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "6b388dea-221f-4563-a14c-622aefeeeedc",
+        "viewerPort": 8085,
+        "time": "2026-11-21T07:57:18.506247-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "app-version": "3.46.0",
+          "branded-app": "0",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "date": [
+            "11/20/2026"
+          ],
+          "classTypeUid": [
+            "ce8d6395-c996-5bf2-801b-580184708c96"
+          ],
+          "includeScore": [
+            "true"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "id": "3acbe75b-7b62-5573-991b-564b04ad9ed1",
+          "partDtos": [
+            {
+              "workoutUid": "e058ba74-570e-5e28-96ec-5ed74b59bdd3",
+              "workoutPartUid": "e058ba74-570e-5e28-96ec-5ed74b59bdd3",
+              "title": "Romanian Deadlift",
+              "sets": 3,
+              "sortOrder": "DESC",
+              "workoutTitle": "3 x 6",
+              "description": "a. Romanian Deadlifts\t\t\t\n3 x6\t\t\t\nb. Tempo Bulgarian Spli Squat\t\t\t\nx6/side - :03 down\teach rep \t\t\n\t\t\t\n",
+              "tags": [],
+              "benchmarkTypes": [],
+              "scoreType": "FOR_WEIGHT",
+              "divisions": [],
+              "workoutType": "STRENGTH",
+              "draft": false,
+              "score": {
+                "id": 36570442,
+                "date": "11/20/2026",
+                "classType": "StrongFit",
+                "classTypeId": 33941,
+                "athleteUid": "e8984c1b-63b3-578c-b577-b891477220c8",
+                "athleteDisplayName": "[REDACTED_PERSONAL_DATA]",
+                "athleteImageUri": "[REDACTED_PERSONAL_DATA]",
+                "personalBest": false,
+                "workingMax": false,
+                "unit": "IMPERIAL",
+                "sets": [
+                  {
+                    "reps": 6,
+                    "weight": 185,
+                    "primaryScore": 6,
+                    "secondaryScore": 185,
+                    "completed": true
+                  },
+                  {
+                    "reps": 6,
+                    "weight": 205,
+                    "primaryScore": 6,
+                    "secondaryScore": 205,
+                    "completed": true
+                  },
+                  {
+                    "reps": 6,
+                    "weight": 215,
+                    "primaryScore": 6,
+                    "secondaryScore": 215,
+                    "completed": true
+                  }
+                ],
+                "primaryScore": 6,
+                "secondaryScore": 215,
+                "athleteComment": "",
+                "scoreType": "FOR_WEIGHT",
+                "likes": [],
+                "comments": []
+              },
+              "scoreCount": 10,
+              "unit": "IMPERIAL"
+            },
+            {
+              "workoutUid": "931141ff-c44d-5f2c-a61c-df4c0ab0ea44",
+              "workoutPartUid": "931141ff-c44d-5f2c-a61c-df4c0ab0ea44",
+              "title": "Tempo DB Bulgarian Split Squat",
+              "sets": 3,
+              "sortOrder": "DESC",
+              "workoutTitle": "3 sets",
+              "description": "a. Romanian Deadlifts\t\t\t\n3 x6\t\t\t\nb. Tempo Bulgarian Spli Squat\t\t\t\nx6/side - :03 down\teach rep \t\t\n\t\t\t\n",
+              "tags": [],
+              "benchmarkTypes": [],
+              "scoreType": "FOR_WEIGHT",
+              "divisions": [],
+              "workoutType": "STRENGTH",
+              "draft": false,
+              "score": {
+                "id": 36570479,
+                "date": "11/20/2026",
+                "classType": "StrongFit",
+                "classTypeId": 33941,
+                "athleteUid": "e8984c1b-63b3-578c-b577-b891477220c8",
+                "athleteDisplayName": "[REDACTED_PERSONAL_DATA]",
+                "athleteImageUri": "[REDACTED_PERSONAL_DATA]",
+                "personalBest": false,
+                "workingMax": false,
+                "unit": "IMPERIAL",
+                "sets": [
+                  {
+                    "reps": 6,
+                    "weight": 35,
+                    "primaryScore": 6,
+                    "secondaryScore": 35,
+                    "completed": true
+                  },
+                  {
+                    "reps": 6,
+                    "weight": 35,
+                    "primaryScore": 6,
+                    "secondaryScore": 35,
+                    "completed": true
+                  },
+                  {
+                    "reps": 6,
+                    "weight": 35,
+                    "primaryScore": 6,
+                    "secondaryScore": 35,
+                    "completed": true
+                  }
+                ],
+                "primaryScore": 6,
+                "secondaryScore": 35,
+                "athleteComment": "",
+                "scoreType": "FOR_WEIGHT",
+                "likes": [],
+                "comments": []
+              },
+              "scoreCount": 6,
+              "unit": "IMPERIAL"
+            },
+            {
+              "workoutUid": "c5e4ecf3-6f64-5d85-97b4-a9534c725f8b",
+              "workoutPartUid": "c5e4ecf3-6f64-5d85-97b4-a9534c725f8b",
+              "title": "Dumbbell Chest Press",
+              "sets": 5,
+              "sortOrder": "DESC",
+              "workoutTitle": "Every 3:30 x 4-5 rounds",
+              "description": "Every 3:30 x 4-5 Rounds\t\t\t\n\t\t\t\na. 5 Dumbbell Bench Press \nbuild to 5 Rep Max over 4-5 sets \n\t\t\nb. 5/side Single Arm DB Row \nBuild to 5 rep max \n\t\t\n",
+              "tags": [],
+              "benchmarkTypes": [],
+              "scoreType": "FOR_WEIGHT",
+              "divisions": [],
+              "workoutType": "STRENGTH",
+              "draft": false,
+              "score": {
+                "id": 36570589,
+                "date": "11/20/2026",
+                "classType": "StrongFit",
+                "classTypeId": 33941,
+                "athleteUid": "e8984c1b-63b3-578c-b577-b891477220c8",
+                "athleteDisplayName": "[REDACTED_PERSONAL_DATA]",
+                "athleteImageUri": "[REDACTED_PERSONAL_DATA]",
+                "personalBest": false,
+                "workingMax": false,
+                "unit": "IMPERIAL",
+                "sets": [
+                  {
+                    "reps": 5,
+                    "weight": 45,
+                    "primaryScore": 5,
+                    "secondaryScore": 45,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 45,
+                    "primaryScore": 5,
+                    "secondaryScore": 45,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 50,
+                    "primaryScore": 5,
+                    "secondaryScore": 50,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 55,
+                    "primaryScore": 5,
+                    "secondaryScore": 55,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 60,
+                    "primaryScore": 5,
+                    "secondaryScore": 60,
+                    "completed": true
+                  }
+                ],
+                "primaryScore": 5,
+                "secondaryScore": 60,
+                "athleteComment": "",
+                "scoreType": "FOR_WEIGHT",
+                "likes": [],
+                "comments": []
+              },
+              "scoreCount": 9,
+              "unit": "IMPERIAL"
+            },
+            {
+              "workoutUid": "a06d5998-17db-509e-b691-61d10caecc0d",
+              "workoutPartUid": "a06d5998-17db-509e-b691-61d10caecc0d",
+              "title": "Dumbbell Single Arm Row",
+              "sets": 5,
+              "sortOrder": "DESC",
+              "workoutTitle": "Every 3:30 x 4-5 rounds",
+              "description": "Every 3:30 x 4-5 Rounds\t\t\t\n\t\t\t\na. 5 Dumbbell Bench Press \nbuild to 5 Rep Max over 4-5 sets \n\t\t\nb. 5/side Single Arm DB Row \nBuild to 5 rep max \n\t\t",
+              "tags": [],
+              "benchmarkTypes": [],
+              "scoreType": "FOR_WEIGHT",
+              "divisions": [],
+              "workoutType": "STRENGTH",
+              "draft": false,
+              "score": {
+                "id": 36570610,
+                "date": "11/20/2026",
+                "classType": "StrongFit",
+                "classTypeId": 33941,
+                "athleteUid": "e8984c1b-63b3-578c-b577-b891477220c8",
+                "athleteDisplayName": "[REDACTED_PERSONAL_DATA]",
+                "athleteImageUri": "[REDACTED_PERSONAL_DATA]",
+                "personalBest": false,
+                "workingMax": false,
+                "unit": "IMPERIAL",
+                "sets": [
+                  {
+                    "reps": 5,
+                    "weight": 45,
+                    "primaryScore": 5,
+                    "secondaryScore": 45,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 45,
+                    "primaryScore": 5,
+                    "secondaryScore": 45,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 50,
+                    "primaryScore": 5,
+                    "secondaryScore": 50,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 55,
+                    "primaryScore": 5,
+                    "secondaryScore": 55,
+                    "completed": true
+                  },
+                  {
+                    "reps": 5,
+                    "weight": 60,
+                    "primaryScore": 5,
+                    "secondaryScore": 60,
+                    "completed": true
+                  }
+                ],
+                "primaryScore": 5,
+                "secondaryScore": 60,
+                "athleteComment": "",
+                "scoreType": "FOR_WEIGHT",
+                "likes": [],
+                "comments": []
+              },
+              "scoreCount": 9,
+              "unit": "IMPERIAL"
+            },
+            {
+              "workoutUid": "a88013fc-7196-5437-bdf5-23efafa348ed",
+              "workoutPartUid": "a88013fc-7196-5437-bdf5-23efafa348ed",
+              "title": "Core Accessories ",
+              "sets": 3,
+              "sortOrder": "DESC",
+              "workoutTitle": "2-3 sets",
+              "description": "2-3 sets\t\n\t\t\n1/2 kneeling Hip Flexor Liftoff x 5 Reps - :03 hold at top on each rep\t\t\t\nWide Stance Anti-Rotation Chop w/ band x 8 reps per side\t\t\t",
+              "tags": [],
+              "benchmarkTypes": [],
+              "scoreType": "FOR_COMPLETION",
+              "divisions": [
+                "Rx",
+                "Scaled"
+              ],
+              "workoutType": "METCON",
+              "draft": false,
+              "score": {
+                "id": 36570612,
+                "division": "Rx",
+                "date": "11/20/2026",
+                "classType": "StrongFit",
+                "classTypeId": 33941,
+                "athleteUid": "e8984c1b-63b3-578c-b577-b891477220c8",
+                "athleteDisplayName": "[REDACTED_PERSONAL_DATA]",
+                "athleteImageUri": "[REDACTED_PERSONAL_DATA]",
+                "personalBest": false,
+                "workingMax": false,
+                "unit": "IMPERIAL",
+                "sets": [
+                  {
+                    "reps": 0,
+                    "weight": 0,
+                    "primaryScore": 0,
+                    "secondaryScore": 0,
+                    "completed": true
+                  }
+                ],
+                "athleteComment": "",
+                "scoreType": "FOR_COMPLETION",
+                "likes": [],
+                "comments": []
+              },
+              "scoreCount": 5
+            }
+          ],
+          "title": "StrongFit - 11/20/2026",
+          "workoutState": "PUBLISHED",
+          "classTypeDto": {
+            "id": 33941,
+            "name": "StrongFit",
+            "uid": "ce8d6395-c996-5bf2-801b-580184708c96",
+            "athletes": [],
+            "sortOrder": 0,
+            "visibility": "PUBLIC",
+            "enforceSignup": false,
+            "static": false,
+            "screensEnabled": true,
+            "progressiveProgram": false,
+            "personalTraining": false,
+            "programmableEntityType": "WORKOUT_PROGRAM",
+            "coachesUserUid": ""
+          },
+          "publishingDate": "2026-11-20 00:00:00.0",
+          "publishedOn": "2026-11-20 14:39:25.0",
+          "imageUrl": "https://storage.googleapis.com/boxscore_workout_media/b9ba4ecf-9345-5966-acfd-532ea01231be.jpg?GoogleAccessId=member@example.invalid&Expires=1795278438&Signature=u0Bk8N7P0aDyTgvoqlg0poBKKuSb2VQnxOZ0Q%2FRd6FVinoskViXWjVQRebBPlFHerDZAJs4N5RJQuCmgURV7omc3b%2BtNtDiqo43e%2FRWKhttA70TOSzC3PJ805tLpUUPbPNZWPevF9Y2%2BPuHXmQ20FaOweGnXZFwlN3%2BNFw9zj2DA%2Bqz6NaXNflhFDm%2Fw%2FpzNNFH2eAUwdcFt0n2gtuDJFqZcusC8kZ7yZXP85KjZHHxjK%2BMxdNQd7q08im53IAKYnZgJkbXRVsPmcXtCeM0L7X1FsfMFQivInXmxKM4YKyzYO1PeHbS1p9RMMNMz2wUW%2BLi6or0d89emabYIBHxVIg%3D%3D",
+          "likes": [],
+          "updateDate": "2026-11-20T14:50:51.000Z"
+        }
+      }
+    }
+  ]
+}

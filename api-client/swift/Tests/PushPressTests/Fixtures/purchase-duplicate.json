@@ -1,0 +1,7 @@
+{
+  "tag": "SubscriptionPurchaseRequiresDuplicateConfirm",
+  "message": "You already have Current Clients Only 10 pack on your account.",
+  "planUuid": "plan_existing_clients_10pack",
+  "subscriptionUuid": "sub_old_10pack",
+  "planName": "Current Clients Only 10 pack"
+}

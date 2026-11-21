@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetUpcomingReservations response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "reservations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "__typename": {
+                "type": "string"
+              },
+              "calendarItem": {
+                "type": "object",
+                "properties": {
+                  "__typename": {
+                    "type": "string"
+                  },
+                  "assistantCoach": {
+                    "type": "null",
+                    "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                  },
+                  "calendarItemType": {
+                    "type": "object",
+                    "properties": {
+                      "__typename": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": true,
+                    "x-observed-always-present": [
+                      "__typename",
+                      "name"
+                    ]
+                  },
+                  "location": {
+                    "type": "null",
+                    "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                  },
+                  "mainCoach": {
+                    "type": "object",
+                    "properties": {
+                      "__typename": {
+                        "type": "string"
+                      },
+                      "firstName": {
+                        "type": "string"
+                      },
+                      "lastName": {
+                        "type": "string"
+                      },
+                      "primaryImage": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": true,
+                    "x-observed-always-present": [
+                      "__typename",
+                      "firstName",
+                      "lastName",
+                      "primaryImage"
+                    ]
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "__typename",
+                  "assistantCoach",
+                  "calendarItemType",
+                  "location",
+                  "mainCoach"
+                ]
+              },
+              "calendarItemId": {
+                "type": "integer"
+              },
+              "calendarItemUuid": {
+                "type": "string"
+              },
+              "clientId": {
+                "type": "integer"
+              },
+              "clientUserUuid": {
+                "type": "null",
+                "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+              },
+              "clientUuid": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "isActive": {
+                "type": "boolean"
+              },
+              "isCancelled": {
+                "type": "boolean"
+              },
+              "lateCancel": {
+                "type": "boolean"
+              },
+              "orderId": {
+                "type": "integer"
+              },
+              "rawEndTime": {
+                "type": "string"
+              },
+              "rawStartTime": {
+                "type": "string"
+              },
+              "rawStatus": {
+                "type": "string"
+              },
+              "registrationTimestamp": {
+                "type": "integer"
+              },
+              "reservationTitle": {
+                "type": "string"
+              },
+              "subscription": {
+                "type": "string"
+              },
+              "user": {
+                "type": "string"
+              },
+              "userId": {
+                "type": "integer"
+              },
+              "uuid": {
+                "type": "string"
+              },
+              "waitlistUntilTimestamp": {
+                "type": "integer"
+              },
+              "waitlisted": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "__typename",
+              "calendarItem",
+              "calendarItemId",
+              "calendarItemUuid",
+              "clientId",
+              "clientUserUuid",
+              "clientUuid",
+              "id",
+              "isActive",
+              "isCancelled",
+              "lateCancel",
+              "orderId",
+              "rawEndTime",
+              "rawStartTime",
+              "rawStatus",
+              "registrationTimestamp",
+              "reservationTitle",
+              "subscription",
+              "user",
+              "userId",
+              "uuid",
+              "waitlistUntilTimestamp",
+              "waitlisted"
+            ]
+          }
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "reservations"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetAttendanceStats response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "getAttendanceStats": {
+          "type": "object",
+          "properties": {
+            "__typename": {
+              "type": "string"
+            },
+            "allTime": {
+              "type": "integer"
+            },
+            "month": {
+              "type": "integer"
+            },
+            "week": {
+              "type": "integer"
+            },
+            "year": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__typename",
+            "allTime",
+            "month",
+            "week",
+            "year"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "getAttendanceStats"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

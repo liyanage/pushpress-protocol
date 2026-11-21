@@ -1,0 +1,867 @@
+{
+  "operation": "graphql-GetPreorders",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "e32b3aa4-bdf4-4d9e-ac23-1de215eb931e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.735112-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "d1b88de9-6050-4d18-903d-7038abb70882",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.853135-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "70c68e0f-c1d8-4c15-9a9b-574e7c457988",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.936896-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e6d65528-2534-4d29-9214-7185643c45f8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.946623-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "ff2dc061-a650-4b11-8fce-f29f228b752c",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:49.320075-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "b73688b1-a30f-4c51-8940-2ac523b5844e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:49.520208-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4d66e3bd-dfff-4043-91b7-2a19a3bc1c4e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.616438-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "82a77b04-a8b7-4fd3-ba5c-5529aa52daa5",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.851260-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a16e5cf5-d03a-498b-9d19-ceea201a18c7",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:13.489323-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "260461c7-cbac-405f-8f44-2acd806989e2",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:13.724287-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "86c8fa9e-73e3-4a5c-9243-278559fadbe1",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:20.468925-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "47f4c1ff-92d5-4d56-a21d-7cff80219a0f",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.738209-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e80d875d-96e4-43c5-9012-facbb16de914",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:07.970595-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "cebc55a7-c336-4836-9460-e1a72ccd1e65",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:09.232633-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "04579794-aa60-4b73-9398-394373aaef2a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:09.426919-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "55a48af6-27c8-4d5a-8997-592162038b8e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:52.011886-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "de95ccfe-282e-4849-8bdc-0803b59eefe5",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:52.201781-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4471913c-2fcd-4571-984a-fe51b61d710f",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.572535-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "fc1df0cb-2e21-42c1-bc08-94f23489e6e8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.838470-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "21ef615a-e688-4cf6-87b4-9c22d3774654",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.457560-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "613127a4-5252-4998-8e2c-7121fd64d9e8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.727417-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member"
+          },
+          "query": "query GetPreorders($userUuid: String) {\n  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {\n    uuid\n    name\n    startTimestamp\n    endTimestamp\n    productImage\n    purchased\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "preorders": [],
+            "__typename": "Query"
+          }
+        }
+      }
+    }
+  ]
+}

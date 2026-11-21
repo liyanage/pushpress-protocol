@@ -1,0 +1,111 @@
+{
+  "operation": "web-get-landing-api-public-config",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "09fad068-2c1a-447c-90f9-a09a9b12589c",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:40:25.977065-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "*/*"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": null
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e7e28ec5-c3ab-482c-85a5-9826d98fd84f",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:40:34.164086-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "*/*"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": null
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "0f9189d4-bd59-4463-8769-64a9fa93203b",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:41:13.895598-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "*/*"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": null
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "b86b2686-99f3-4c12-95ae-6cfe4c5c77df",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:21.900252-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "*/*"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": null
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "79ceb200-b203-489c-b044-49bf6424d90c",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:35.976415-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "*/*"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": null
+      }
+    }
+  ]
+}

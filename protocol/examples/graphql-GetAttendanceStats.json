@@ -1,0 +1,486 @@
+{
+  "operation": "graphql-GetAttendanceStats",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "e911dc2a-ddeb-4e5e-9ee2-d47bb6b00174",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.737028-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "168a63d9-3259-4ffc-baf9-bd11ddbc6ffb",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.803826-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "eb8fa2d1-51f4-41ef-a72a-60f16d3d4eee",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.011170-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a867951e-9f24-4522-aad3-d0efafedc4c4",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:12.967668-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "f2249124-bb10-47fd-bc13-6e3d2a16d46e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:20.394664-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8774baec-cf3d-4361-9b72-983b127afef4",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.175229-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a9b02394-ae19-4ade-9d58-bed8f0e6df12",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.717746-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "3d9464d9-9b56-4d41-bfc9-c76aeae13b0b",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.584188-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "dbed3608-d732-4ad5-b0cc-7af3a53553a8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.042520-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "e4f9ca53-0ce8-48ed-8666-27e432e236fc",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.470532-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "userUuid": "usr_member",
+            "clientUuid": "client_example"
+          },
+          "query": "query GetAttendanceStats($userUuid: String!, $clientUuid: String!) {\n  getAttendanceStats(getAttendanceStatsInput: {clientUuid: $clientUuid, userUuid: $userUuid}) {\n    week\n    month\n    year\n    allTime\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "getAttendanceStats": {
+              "week": 3,
+              "month": 7,
+              "year": 110,
+              "allTime": 182,
+              "__typename": "AttendanceStats"
+            },
+            "__typename": "Query"
+          }
+        }
+      }
+    }
+  ]
+}

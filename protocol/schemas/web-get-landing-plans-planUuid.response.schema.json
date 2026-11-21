@@ -1,0 +1,546 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "web-get-landing-plans-planUuid response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "nextData": {
+      "type": "object",
+      "properties": {
+        "buildId": {
+          "type": "string"
+        },
+        "gssp": {
+          "type": "boolean"
+        },
+        "isExperimentalCompile": {
+          "type": "boolean"
+        },
+        "isFallback": {
+          "type": "boolean"
+        },
+        "page": {
+          "type": "string"
+        },
+        "props": {
+          "type": "object",
+          "properties": {
+            "__N_SSP": {
+              "type": "boolean"
+            },
+            "pageProps": {
+              "type": "object",
+              "properties": {
+                "appleStoreLink": {
+                  "type": "string"
+                },
+                "client": {
+                  "type": "object",
+                  "properties": {
+                    "active": {
+                      "type": "boolean"
+                    },
+                    "company": {
+                      "type": "string"
+                    },
+                    "country": {
+                      "type": "integer"
+                    },
+                    "countryIso2": {
+                      "type": "string"
+                    },
+                    "currencyIso": {
+                      "type": "string"
+                    },
+                    "logoUrl": {
+                      "type": "string"
+                    },
+                    "stripeUserId": {
+                      "type": "string"
+                    },
+                    "subdomain": {
+                      "type": "string"
+                    },
+                    "timezone": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "uuid": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "active",
+                    "company",
+                    "country",
+                    "countryIso2",
+                    "currencyIso",
+                    "logoUrl",
+                    "stripeUserId",
+                    "subdomain",
+                    "timezone",
+                    "title",
+                    "uuid"
+                  ]
+                },
+                "cookiesFallback": {
+                  "type": "object",
+                  "properties": {
+                    "PUBLIC_TOKEN": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "PUBLIC_TOKEN"
+                  ]
+                },
+                "facebookMarketingId": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "favicon": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "googleAnalyticsId": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "googleStoreLink": {
+                  "type": "string"
+                },
+                "ip": {
+                  "type": "string"
+                },
+                "jwtParam": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "landingPagesType": {
+                  "type": "string"
+                },
+                "plan": {
+                  "type": "object",
+                  "properties": {
+                    "active": {
+                      "type": "boolean"
+                    },
+                    "additionalInfo": {
+                      "type": "string"
+                    },
+                    "allowCheckins": {
+                      "type": "boolean"
+                    },
+                    "allowClassBooking": {
+                      "type": "boolean"
+                    },
+                    "allowCustomizableStartDate": {
+                      "type": "boolean"
+                    },
+                    "allowOpenGymCheckins": {
+                      "type": "boolean"
+                    },
+                    "amount": {
+                      "type": "integer"
+                    },
+                    "amountRecurring": {
+                      "type": "integer"
+                    },
+                    "appointmentCredits": {
+                      "type": "array",
+                      "items": {
+                        "$comment": "No values observed; element type is unknown."
+                      }
+                    },
+                    "calendarItemTypes": {
+                      "type": "array",
+                      "items": {
+                        "$comment": "No values observed; element type is unknown."
+                      }
+                    },
+                    "checkinRestrictedCalendarTypes": {
+                      "type": "array",
+                      "items": {
+                        "$comment": "No values observed; element type is unknown."
+                      }
+                    },
+                    "clientStatus": {
+                      "type": "string"
+                    },
+                    "clientUuid": {
+                      "type": "string"
+                    },
+                    "confirmationMessage": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "entitlements": {
+                      "type": "array",
+                      "items": {
+                        "$comment": "No values observed; element type is unknown."
+                      }
+                    },
+                    "expiration": {
+                      "type": "integer"
+                    },
+                    "expirationType": {
+                      "type": "string"
+                    },
+                    "fixedBillingDayOfMonth": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "freeTrial": {
+                      "type": "integer"
+                    },
+                    "freeTrialApplies": {
+                      "type": "boolean"
+                    },
+                    "freeTrialEndDate": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "guestCheckoutEnabled": {
+                      "type": "boolean"
+                    },
+                    "hasCalendarItemTypeRestriction": {
+                      "type": "boolean"
+                    },
+                    "hasFixedBillingDayOfMonth": {
+                      "type": "boolean"
+                    },
+                    "interval": {
+                      "type": "integer"
+                    },
+                    "intervalType": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "isGymToGymPlan": {
+                      "type": "boolean"
+                    },
+                    "landingPageRedirectTo": {
+                      "type": "string"
+                    },
+                    "limitCheckins": {
+                      "type": "boolean"
+                    },
+                    "limitCheckinsQuantity": {
+                      "type": "integer"
+                    },
+                    "limitCheckinsType": {
+                      "type": "string"
+                    },
+                    "limitQuantity": {
+                      "type": "boolean"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "occurrences": {
+                      "type": "integer"
+                    },
+                    "perPersonLimit": {
+                      "type": "boolean"
+                    },
+                    "perPersonLimitNum": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "planCalendarItemTypeRestriction": {
+                      "type": "integer"
+                    },
+                    "planCategory": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "uuid": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "name",
+                        "uuid"
+                      ]
+                    },
+                    "planIs24HourAccess": {
+                      "type": "boolean"
+                    },
+                    "planUuid": {
+                      "type": "string"
+                    },
+                    "prices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "amount": {
+                            "type": "integer"
+                          },
+                          "expiration": {
+                            "type": "integer"
+                          },
+                          "expirationType": {
+                            "type": "string"
+                          },
+                          "fixedBillingDayOfMonth": {
+                            "type": "null",
+                            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                          },
+                          "interval": {
+                            "type": "integer"
+                          },
+                          "occurrences": {
+                            "type": "integer"
+                          },
+                          "planPriceUuid": {
+                            "type": "string"
+                          },
+                          "recursForever": {
+                            "type": "boolean"
+                          },
+                          "setupFee": {
+                            "type": "integer"
+                          }
+                        },
+                        "additionalProperties": true,
+                        "x-observed-always-present": [
+                          "amount",
+                          "expiration",
+                          "expirationType",
+                          "fixedBillingDayOfMonth",
+                          "interval",
+                          "occurrences",
+                          "planPriceUuid",
+                          "recursForever",
+                          "setupFee"
+                        ]
+                      }
+                    },
+                    "priorityBooking": {
+                      "type": "boolean"
+                    },
+                    "priorityBookingMinutes": {
+                      "type": "integer"
+                    },
+                    "publishToPublic": {
+                      "type": "boolean"
+                    },
+                    "quantityAvailable": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "recursForever": {
+                      "type": "boolean"
+                    },
+                    "sessionsPerPeriod": {
+                      "type": "string"
+                    },
+                    "sessionsPeriod": {
+                      "type": "string"
+                    },
+                    "setupFee": {
+                      "type": "integer"
+                    },
+                    "showKioskMode": {
+                      "type": "boolean"
+                    },
+                    "showOnLandingPages": {
+                      "type": "boolean"
+                    },
+                    "showOnMemberPortal": {
+                      "type": "boolean"
+                    },
+                    "taxRate": {
+                      "type": "null",
+                      "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                    },
+                    "type": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "active",
+                    "additionalInfo",
+                    "allowCheckins",
+                    "allowClassBooking",
+                    "allowCustomizableStartDate",
+                    "allowOpenGymCheckins",
+                    "amount",
+                    "amountRecurring",
+                    "appointmentCredits",
+                    "calendarItemTypes",
+                    "checkinRestrictedCalendarTypes",
+                    "clientStatus",
+                    "clientUuid",
+                    "confirmationMessage",
+                    "description",
+                    "entitlements",
+                    "expiration",
+                    "expirationType",
+                    "fixedBillingDayOfMonth",
+                    "freeTrial",
+                    "freeTrialApplies",
+                    "freeTrialEndDate",
+                    "guestCheckoutEnabled",
+                    "hasCalendarItemTypeRestriction",
+                    "hasFixedBillingDayOfMonth",
+                    "interval",
+                    "intervalType",
+                    "isGymToGymPlan",
+                    "landingPageRedirectTo",
+                    "limitCheckins",
+                    "limitCheckinsQuantity",
+                    "limitCheckinsType",
+                    "limitQuantity",
+                    "name",
+                    "occurrences",
+                    "perPersonLimit",
+                    "perPersonLimitNum",
+                    "planCalendarItemTypeRestriction",
+                    "planCategory",
+                    "planIs24HourAccess",
+                    "planUuid",
+                    "prices",
+                    "priorityBooking",
+                    "priorityBookingMinutes",
+                    "publishToPublic",
+                    "quantityAvailable",
+                    "recursForever",
+                    "sessionsPerPeriod",
+                    "sessionsPeriod",
+                    "setupFee",
+                    "showKioskMode",
+                    "showOnLandingPages",
+                    "showOnMemberPortal",
+                    "taxRate",
+                    "type"
+                  ]
+                },
+                "planDiscount": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "publicToken": {
+                  "type": "string"
+                },
+                "readOnly": {
+                  "type": "boolean"
+                },
+                "referredFromStaffKiosk": {
+                  "type": "boolean"
+                },
+                "resolvedUrl": {
+                  "type": "string"
+                },
+                "sessionId": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                },
+                "ssoEnabled": {
+                  "type": "boolean"
+                },
+                "subdomain": {
+                  "type": "string"
+                },
+                "themePrimaryColor": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "today": {
+                  "type": "integer"
+                },
+                "user": {
+                  "type": "null",
+                  "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "appleStoreLink",
+                "client",
+                "cookiesFallback",
+                "facebookMarketingId",
+                "favicon",
+                "googleAnalyticsId",
+                "googleStoreLink",
+                "ip",
+                "jwtParam",
+                "landingPagesType",
+                "plan",
+                "planDiscount",
+                "publicToken",
+                "readOnly",
+                "referredFromStaffKiosk",
+                "resolvedUrl",
+                "sessionId",
+                "source",
+                "ssoEnabled",
+                "subdomain",
+                "themePrimaryColor",
+                "title",
+                "today",
+                "user"
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__N_SSP",
+            "pageProps"
+          ]
+        },
+        "query": {
+          "type": "object",
+          "properties": {
+            "planId": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "planId"
+          ]
+        },
+        "scriptLoader": {
+          "type": "array",
+          "items": {
+            "$comment": "No values observed; element type is unknown."
+          }
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "buildId",
+        "gssp",
+        "isExperimentalCompile",
+        "isFallback",
+        "page",
+        "props",
+        "query",
+        "scriptLoader"
+      ]
+    },
+    "redirectLocation": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": []
+}

@@ -1,0 +1,25 @@
+{
+  "errors": [
+    {
+      "message": "You are out of sessions for this class.",
+      "locations": [
+        {
+          "line": 2,
+          "column": 3
+        }
+      ],
+      "path": [
+        "createReservation"
+      ],
+      "extensions": {
+        "code": "BAD_REQUEST",
+        "originalError": {
+          "message": "You are out of sessions for this class.",
+          "error": "Bad Request",
+          "statusCode": 400
+        }
+      }
+    }
+  ],
+  "data": null
+}

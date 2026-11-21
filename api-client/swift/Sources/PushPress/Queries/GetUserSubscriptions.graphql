@@ -1,0 +1,121 @@
+query GetUserSubscriptions($userUuid: ID!) {
+  paginatedResponse: getUserSubscriptions(getUserSubscriptionsInput: {userUuid: $userUuid}) {
+    subscriptions: userSubscriptions {
+      active
+      amount
+      chargeInterval
+      currentPeriodUsage {
+        available
+        checkins
+        lateCancels
+        limit
+        noShows
+        period
+        periodEnd
+        periodStart
+        reservations
+        waitlists
+        __typename
+      }
+      discount {
+        active
+        amount
+        category
+        discountType {
+          discountType
+          __typename
+        }
+        duration
+        isCalendarDiscount
+        isPlanDiscount
+        isProductDiscount
+        name
+        overCost
+        __typename
+      }
+      endDate
+      intervalType
+      isCheckinWindowTiedToBillingWindow
+      lastCharge
+      nextCharge
+      paidUntil
+      pauseDate
+      plan {
+        active
+        activeSubscriptionsCount
+        additionalInfo
+        allowCheckins
+        allowOpenGymCheckins
+        amount
+        calendarItemTypes
+        category {
+          active
+          name
+          __typename
+        }
+        confirmationMessage
+        createTimestamp
+        description
+        entitlements {
+          creditExpiry
+          entitlementType
+          entitlementUuid
+          interval
+          quantity
+          refEntitlement {
+            ... on AppointmentType {
+              name
+              uuid
+              __typename
+            }
+            __typename
+          }
+          __typename
+        }
+        expiration
+        expirationType
+        hasCalendarItemTypeRestriction
+        hasEntitlements
+        interval
+        intervalType
+        isCheckinWindowTiedToBillingWindow
+        isMembership
+        isPublic
+        isTrial
+        landingPageRedirectTo
+        limitCheckins
+        limitCheckinsType
+        limitQuantity
+        name
+        numberSessions
+        occurrences
+        planCategoryId
+        planTypeId
+        quantityAvailable
+        recurring
+        redirectBookingTo
+        redirectUrl
+        sessionsPerPeriod
+        sessionsPeriod
+        setupFee
+        showInKioskMode
+        tax {
+          name
+          rate
+          __typename
+        }
+        type
+        uuid
+        __typename
+      }
+      resumeDate
+      startDate
+      status
+      totalOccurrences
+      uuid
+      __typename
+    }
+    __typename
+  }
+  __typename
+}

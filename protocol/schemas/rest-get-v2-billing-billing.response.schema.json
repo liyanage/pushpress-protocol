@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-billing-billing response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "accountType": {
+            "type": "string"
+          },
+          "apiAuthNumber": {
+            "type": "string"
+          },
+          "apiCustomerReference": {
+            "type": "string"
+          },
+          "apiPaymentReference": {
+            "type": "string"
+          },
+          "billingBrand": {
+            "type": "string"
+          },
+          "billingCountry": {
+            "type": "integer"
+          },
+          "billingExpMonth": {
+            "type": "string"
+          },
+          "billingExpYear": {
+            "type": "string"
+          },
+          "billingFirstName": {
+            "type": "string"
+          },
+          "billingLastFour": {
+            "type": "string"
+          },
+          "billingLastName": {
+            "type": "string"
+          },
+          "billingType": {
+            "type": "string"
+          },
+          "clientUuid": {
+            "type": "string"
+          },
+          "customerId": {
+            "type": "integer"
+          },
+          "dateCreated": {
+            "type": "integer"
+          },
+          "dateUpdated": {
+            "type": "integer"
+          },
+          "fingerprint": {
+            "type": "string"
+          },
+          "gatewayId": {
+            "type": "integer"
+          },
+          "id": {
+            "type": "integer"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "isDeleted": {
+            "type": "boolean"
+          },
+          "isPrimary": {
+            "type": "boolean"
+          },
+          "isVerified": {
+            "type": "boolean"
+          },
+          "meta": {
+            "type": "string"
+          },
+          "onPlatformAccount": {
+            "type": "boolean"
+          },
+          "parentCustomerBillingId": {
+            "type": "integer"
+          },
+          "plaidAccessToken": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "userUuid": {
+            "type": "string"
+          },
+          "uuid": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "accountType",
+          "apiAuthNumber",
+          "apiCustomerReference",
+          "apiPaymentReference",
+          "billingBrand",
+          "billingCountry",
+          "billingExpMonth",
+          "billingExpYear",
+          "billingFirstName",
+          "billingLastFour",
+          "billingLastName",
+          "billingType",
+          "clientUuid",
+          "customerId",
+          "dateCreated",
+          "dateUpdated",
+          "fingerprint",
+          "gatewayId",
+          "id",
+          "isActive",
+          "isDeleted",
+          "isPrimary",
+          "isVerified",
+          "meta",
+          "onPlatformAccount",
+          "parentCustomerBillingId",
+          "plaidAccessToken",
+          "userUuid",
+          "uuid"
+        ]
+      }
+    },
+    "hasMore": {
+      "type": "boolean"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    "page": {
+      "type": "integer"
+    },
+    "total": {
+      "type": "integer"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data",
+    "hasMore",
+    "limit",
+    "page",
+    "total"
+  ]
+}

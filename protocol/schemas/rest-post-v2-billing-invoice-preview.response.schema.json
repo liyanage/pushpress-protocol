@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-post-v2-billing-invoice-preview response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string"
+        },
+        "fees": {
+          "type": "array",
+          "items": {
+            "$comment": "No values observed; element type is unknown."
+          }
+        },
+        "subtotal": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "totalLessTxFeesAndTaxes": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "currency",
+        "fees",
+        "subtotal",
+        "total",
+        "totalLessTxFeesAndTaxes"
+      ]
+    },
+    "status": {
+      "type": "integer"
+    },
+    "success": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data",
+    "status",
+    "success"
+  ]
+}

@@ -1,0 +1,8 @@
+mutation Login($input: LoginInput!) {
+  login(loginInput: $input) {
+    accessToken
+    refreshToken
+    clientUserUuid
+    __typename
+  }
+}

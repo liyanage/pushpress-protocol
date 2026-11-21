@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetLoggedInProfile response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "getLoggedInProfile": {
+          "type": "object",
+          "properties": {
+            "__typename": {
+              "type": "string"
+            },
+            "birthday": {
+              "type": "string"
+            },
+            "clientUserUuid": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            },
+            "firstName": {
+              "type": "string"
+            },
+            "isLead": {
+              "type": "boolean"
+            },
+            "isMember": {
+              "type": "boolean"
+            },
+            "lastName": {
+              "type": "string"
+            },
+            "parentUserId": {
+              "type": "integer"
+            },
+            "userUuid": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__typename",
+            "birthday",
+            "clientUserUuid",
+            "email",
+            "firstName",
+            "isLead",
+            "isMember",
+            "lastName",
+            "parentUserId",
+            "userUuid"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "getLoggedInProfile"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

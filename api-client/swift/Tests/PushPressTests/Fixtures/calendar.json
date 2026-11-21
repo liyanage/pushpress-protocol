@@ -1,0 +1,171 @@
+{
+  "data": {
+    "data": [
+      {
+        "uuid": "cal_example_1420507c",
+        "assistantCoachUuid": null,
+        "accessRestriction": "open",
+        "start": 1795280400,
+        "end": 1795284000,
+        "isAllDay": 0,
+        "coachUuid": "usr_example_839daf11",
+        "clientUuid": "client_example",
+        "title": "Olympic Weightlifting",
+        "type": "Class",
+        "classTypeName": "StrongFit",
+        "calendarItemTypeUuid": "calitemtype_example_dca0ae9f",
+        "locationUuid": null,
+        "locationName": null,
+        "series": "tmp-fde7c687-4a6f-5777-bd3b-6d716c22eea7:2026-11-21",
+        "startDateTime": "2026-11-21T09:00:00.000Z",
+        "endDateTime": "2026-11-21T10:00:00.000Z",
+        "price": "0.00",
+        "attendanceCap": 6,
+        "registrationStartOffset": -10080,
+        "registrationEndOffset": 0,
+        "registrations": [
+          {
+            "uuid": "reg_example_fdf3bb06",
+            "userUuid": "usr_example_81ef1c55",
+            "isActive": 1
+          }
+        ],
+        "coach": {
+          "userUuid": "usr_example_839daf11",
+          "firstName": "[REDACTED_PERSONAL_DATA]",
+          "lastName": "[REDACTED_PERSONAL_DATA]",
+          "gender": "F",
+          "primaryImage": null
+        },
+        "assistantCoach": null,
+        "spotsAvailable": 5
+      },
+      {
+        "uuid": "cal_example_9ce95ca7",
+        "assistantCoachUuid": null,
+        "accessRestriction": "open",
+        "start": 1795284000,
+        "end": 1795287600,
+        "isAllDay": 0,
+        "coachUuid": null,
+        "clientUuid": "client_example",
+        "title": "Open Gym",
+        "type": "Class",
+        "classTypeName": "Open Gym",
+        "calendarItemTypeUuid": "calitemtype_example_d2286193",
+        "locationUuid": null,
+        "locationName": null,
+        "series": "tmp-021cb021-a618-5d5a-945c-2f31989e5f28:2026-11-21",
+        "startDateTime": "2026-11-21T10:00:00.000Z",
+        "endDateTime": "2026-11-21T11:00:00.000Z",
+        "price": "0.00",
+        "attendanceCap": 4,
+        "registrationStartOffset": 0,
+        "registrationEndOffset": 0,
+        "registrations": [],
+        "coach": null,
+        "assistantCoach": null,
+        "spotsAvailable": 4
+      },
+      {
+        "uuid": "cal_example_d2a1dba5",
+        "assistantCoachUuid": null,
+        "accessRestriction": "open",
+        "start": 1795284900,
+        "end": 1795290300,
+        "isAllDay": 0,
+        "coachUuid": "45be89c948ebadf5ce03df987ba8bd2a",
+        "clientUuid": "client_example",
+        "title": "HYROX (90 Min)",
+        "type": "Class",
+        "classTypeName": "HYROX",
+        "calendarItemTypeUuid": "calitemtype_example_7712e36d",
+        "locationUuid": null,
+        "locationName": null,
+        "series": "tmp-3e2c2c80-27e9-5336-a7df-0425eb35c9c0:2026-11-21",
+        "startDateTime": "2026-11-21T10:15:00.000Z",
+        "endDateTime": "2026-11-21T11:45:00.000Z",
+        "price": "0.00",
+        "attendanceCap": 8,
+        "registrationStartOffset": -10080,
+        "registrationEndOffset": 0,
+        "registrations": [
+          {
+            "uuid": "reg_example_a3bdcb5c",
+            "userUuid": "usr_example_201d19d2",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_3b9b49ab",
+            "userUuid": "usr_example_f85625fe",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_fad0c74b",
+            "userUuid": "usr_example_31ee6e62",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_d298f1f4",
+            "userUuid": "usr_example_60dfe878",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_41475495",
+            "userUuid": "usr_example_ee5d03a9",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_2e10410e",
+            "userUuid": "usr_example_ecf15aa3",
+            "isActive": 1
+          },
+          {
+            "uuid": "reg_example_1782317a",
+            "userUuid": "usr_example_2e210a56",
+            "isActive": 1
+          }
+        ],
+        "coach": {
+          "userUuid": "45be89c948ebadf5ce03df987ba8bd2a",
+          "firstName": "[REDACTED_PERSONAL_DATA]",
+          "lastName": "[REDACTED_PERSONAL_DATA]",
+          "gender": "M",
+          "primaryImage": null
+        },
+        "assistantCoach": null,
+        "spotsAvailable": 1
+      },
+      {
+        "uuid": "cal_example_6f5501da",
+        "assistantCoachUuid": null,
+        "accessRestriction": "open",
+        "start": 1795287600,
+        "end": 1795291200,
+        "isAllDay": 0,
+        "coachUuid": null,
+        "clientUuid": "client_example",
+        "title": "Open Gym",
+        "type": "Class",
+        "classTypeName": "Open Gym",
+        "calendarItemTypeUuid": "calitemtype_example_d2286193",
+        "locationUuid": null,
+        "locationName": null,
+        "series": "tmp-605f8f13-e935-5a74-b938-ba47510674e1:2026-11-21",
+        "startDateTime": "2026-11-21T11:00:00.000Z",
+        "endDateTime": "2026-11-21T12:00:00.000Z",
+        "price": "0.00",
+        "attendanceCap": 4,
+        "registrationStartOffset": -10080,
+        "registrationEndOffset": 0,
+        "registrations": [],
+        "coach": null,
+        "assistantCoach": null,
+        "spotsAvailable": 4
+      }
+    ],
+    "hasMore": false,
+    "page": 1,
+    "limit": 200
+  }
+}

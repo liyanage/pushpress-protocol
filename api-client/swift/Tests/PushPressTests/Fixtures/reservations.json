@@ -1,0 +1,85 @@
+{
+  "data": {
+    "reservations": [
+      {
+        "id": 154494541,
+        "uuid": "reg_example_533577a4",
+        "reservationTitle": "StrongFit",
+        "calendarItemId": 91148305,
+        "calendarItemUuid": "cal_example_f8f0fc7a",
+        "isActive": true,
+        "isCancelled": false,
+        "user": "usr_member",
+        "subscription": "sub_old_10pack",
+        "clientUuid": "client_example",
+        "userId": 2536938,
+        "clientId": 15574,
+        "lateCancel": false,
+        "waitlisted": false,
+        "waitlistUntilTimestamp": 0,
+        "registrationTimestamp": 1795020453,
+        "orderId": 0,
+        "clientUserUuid": null,
+        "rawStartTime": "2026-11-25T07:30:00.000Z",
+        "rawEndTime": "2026-11-25T08:30:00.000Z",
+        "rawStatus": "reserved",
+        "calendarItem": {
+          "calendarItemType": {
+            "name": "StrongFit",
+            "__typename": "CalendarItemType"
+          },
+          "location": null,
+          "mainCoach": {
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "primaryImage": "",
+            "__typename": "Profile"
+          },
+          "assistantCoach": null,
+          "__typename": "CalendarItem"
+        },
+        "__typename": "Registration"
+      },
+      {
+        "id": 154868950,
+        "uuid": "reg_successful_booking",
+        "reservationTitle": "StrongFit",
+        "calendarItemId": 101614854,
+        "calendarItemUuid": "cal-strongfit-example",
+        "isActive": true,
+        "isCancelled": false,
+        "user": "usr_member",
+        "subscription": "sub_new_10pack",
+        "clientUuid": "client_example",
+        "userId": 2536938,
+        "clientId": 15574,
+        "lateCancel": false,
+        "waitlisted": false,
+        "waitlistUntilTimestamp": 0,
+        "registrationTimestamp": 1795275835,
+        "orderId": 0,
+        "clientUserUuid": null,
+        "rawStartTime": "2026-11-27T09:30:00.000Z",
+        "rawEndTime": "2026-11-27T10:30:00.000Z",
+        "rawStatus": "reserved",
+        "calendarItem": {
+          "calendarItemType": {
+            "name": "StrongFit",
+            "__typename": "CalendarItemType"
+          },
+          "location": null,
+          "mainCoach": {
+            "firstName": "[REDACTED_PERSONAL_DATA]",
+            "lastName": "[REDACTED_PERSONAL_DATA]",
+            "primaryImage": "",
+            "__typename": "Profile"
+          },
+          "assistantCoach": null,
+          "__typename": "CalendarItem"
+        },
+        "__typename": "Registration"
+      }
+    ],
+    "__typename": "Query"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "operation": "web-get-landing-plans-planUuid",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "9459cf53-660c-424b-82ee-4deda81d63d3",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:21.237486-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        "pathParameters": {
+          "planUuid": "plan_inactive_single_dropin"
+        },
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 307,
+        "body": {
+          "redirectLocation": "/landing/plans"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "777b6a82-ea1c-4a38-a916-153428d6ddc4",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:35.636416-08:00",
+        "authRole": "none"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        "pathParameters": {
+          "planUuid": "plan_existing_clients_10pack"
+        },
+        "query": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "nextData": {
+            "props": {
+              "pageProps": {
+                "client": {
+                  "uuid": "client_example",
+                  "company": "Example Gym",
+                  "currencyIso": "USD",
+                  "logoUrl": "",
+                  "timezone": "America/Los_Angeles",
+                  "countryIso2": "US",
+                  "title": null,
+                  "country": 840,
+                  "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+                  "active": true,
+                  "subdomain": "strongfriends"
+                },
+                "ssoEnabled": false,
+                "user": null,
+                "landingPagesType": "plan",
+                "resolvedUrl": "/plans/plan_existing_clients_10pack",
+                "ip": "[REDACTED_PERSONAL_DATA]",
+                "today": 1795246955000,
+                "themePrimaryColor": "#0093FF",
+                "cookiesFallback": {
+                  "PUBLIC_TOKEN": "[REDACTED_CREDENTIAL]"
+                },
+                "subdomain": "strongfriends",
+                "source": null,
+                "appleStoreLink": "https://apps.apple.com/us/app/pushpress-member-portal/id1309909578",
+                "googleStoreLink": "https://play.google.com/store/apps/details?id=com.pushpress.memberportal",
+                "jwtParam": null,
+                "publicToken": "[REDACTED_CREDENTIAL]",
+                "facebookMarketingId": null,
+                "googleAnalyticsId": null,
+                "title": "Join Example Gym - Current Clients Only 10 pack | PushPress",
+                "favicon": null,
+                "plan": {
+                  "planUuid": "plan_existing_clients_10pack",
+                  "active": true,
+                  "clientUuid": "client_example",
+                  "type": "session-pack",
+                  "name": "Current Clients Only 10 pack",
+                  "clientStatus": "member",
+                  "description": "10 pack punchcard intended for current training clients only.",
+                  "additionalInfo": "",
+                  "publishToPublic": true,
+                  "showOnMemberPortal": false,
+                  "showKioskMode": true,
+                  "showOnLandingPages": false,
+                  "confirmationMessage": "",
+                  "allowClassBooking": true,
+                  "landingPageRedirectTo": "reservation",
+                  "amount": 520,
+                  "amountRecurring": 520,
+                  "interval": 0,
+                  "intervalType": null,
+                  "recursForever": false,
+                  "occurrences": 1,
+                  "setupFee": 0,
+                  "expiration": 6,
+                  "expirationType": "month",
+                  "prices": [
+                    {
+                      "amount": 520,
+                      "setupFee": 0,
+                      "planPriceUuid": "planprc_10pack",
+                      "interval": 0,
+                      "recursForever": false,
+                      "occurrences": 1,
+                      "expiration": 6,
+                      "expirationType": "month",
+                      "fixedBillingDayOfMonth": null
+                    }
+                  ],
+                  "entitlements": [],
+                  "allowCheckins": true,
+                  "allowOpenGymCheckins": true,
+                  "limitCheckins": true,
+                  "limitCheckinsQuantity": 10,
+                  "limitCheckinsType": "billing-period",
+                  "sessionsPeriod": "billing-period",
+                  "sessionsPerPeriod": "10",
+                  "planIs24HourAccess": false,
+                  "priorityBooking": false,
+                  "priorityBookingMinutes": 0,
+                  "perPersonLimit": false,
+                  "perPersonLimitNum": null,
+                  "limitQuantity": false,
+                  "quantityAvailable": null,
+                  "hasFixedBillingDayOfMonth": false,
+                  "fixedBillingDayOfMonth": null,
+                  "allowCustomizableStartDate": true,
+                  "guestCheckoutEnabled": false,
+                  "isGymToGymPlan": false,
+                  "freeTrial": 0,
+                  "freeTrialApplies": false,
+                  "freeTrialEndDate": null,
+                  "planCategory": {
+                    "name": "Members",
+                    "uuid": "plcat_example_21628bb4"
+                  },
+                  "taxRate": null,
+                  "appointmentCredits": [],
+                  "planCalendarItemTypeRestriction": 0,
+                  "checkinRestrictedCalendarTypes": [],
+                  "hasCalendarItemTypeRestriction": false,
+                  "calendarItemTypes": []
+                },
+                "planDiscount": null,
+                "sessionId": "[REDACTED_PERSONAL_DATA]",
+                "referredFromStaffKiosk": false,
+                "readOnly": false
+              },
+              "__N_SSP": true
+            },
+            "page": "/plans/[planId]/[[...options]]",
+            "query": {
+              "planId": "plan_existing_clients_10pack"
+            },
+            "buildId": "c1NiaMgf3B6JS_98_-aNY",
+            "isFallback": false,
+            "isExperimentalCompile": false,
+            "gssp": true,
+            "scriptLoader": []
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-CreateReservation response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        {
+          "type": "object",
+          "properties": {
+            "__typename": {
+              "type": "string"
+            },
+            "createReservation": {
+              "type": "object",
+              "properties": {
+                "__typename": {
+                  "type": "string"
+                },
+                "uuid": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "__typename",
+                "uuid"
+              ]
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__typename",
+            "createReservation"
+          ]
+        }
+      ]
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "extensions": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "originalError": {
+                "type": "object",
+                "properties": {
+                  "error": {
+                    "type": "string"
+                  },
+                  "message": {
+                    "type": "string"
+                  },
+                  "statusCode": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "error",
+                  "message",
+                  "statusCode"
+                ]
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "code",
+              "originalError"
+            ]
+          },
+          "locations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "column": {
+                  "type": "integer"
+                },
+                "line": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "column",
+                "line"
+              ]
+            }
+          },
+          "message": {
+            "type": "string"
+          },
+          "path": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "extensions",
+          "locations",
+          "message",
+          "path"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

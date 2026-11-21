@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetUserSubscriptions response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "paginatedResponse": {
+          "type": "object",
+          "properties": {
+            "__typename": {
+              "type": "string"
+            },
+            "subscriptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "__typename": {
+                    "type": "string"
+                  },
+                  "active": {
+                    "type": "boolean"
+                  },
+                  "amount": {
+                    "type": "integer"
+                  },
+                  "chargeInterval": {
+                    "type": "integer"
+                  },
+                  "currentPeriodUsage": {
+                    "type": "object",
+                    "properties": {
+                      "__typename": {
+                        "type": "string"
+                      },
+                      "available": {
+                        "type": "integer"
+                      },
+                      "checkins": {
+                        "type": "integer"
+                      },
+                      "lateCancels": {
+                        "type": "integer"
+                      },
+                      "limit": {
+                        "type": "integer"
+                      },
+                      "noShows": {
+                        "type": "integer"
+                      },
+                      "period": {
+                        "type": "string"
+                      },
+                      "periodEnd": {
+                        "type": "string"
+                      },
+                      "periodStart": {
+                        "type": "string"
+                      },
+                      "reservations": {
+                        "type": "integer"
+                      },
+                      "waitlists": {
+                        "type": "integer"
+                      }
+                    },
+                    "additionalProperties": true,
+                    "x-observed-always-present": [
+                      "__typename",
+                      "available",
+                      "checkins",
+                      "lateCancels",
+                      "limit",
+                      "noShows",
+                      "period",
+                      "periodEnd",
+                      "periodStart",
+                      "reservations",
+                      "waitlists"
+                    ]
+                  },
+                  "discount": {
+                    "type": "null",
+                    "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                  },
+                  "endDate": {
+                    "type": "string"
+                  },
+                  "intervalType": {
+                    "type": "string"
+                  },
+                  "isCheckinWindowTiedToBillingWindow": {
+                    "type": "boolean"
+                  },
+                  "lastCharge": {
+                    "type": "string"
+                  },
+                  "nextCharge": {
+                    "type": "string"
+                  },
+                  "paidUntil": {
+                    "type": "string"
+                  },
+                  "pauseDate": {
+                    "type": "string"
+                  },
+                  "plan": {
+                    "type": "object",
+                    "properties": {
+                      "__typename": {
+                        "type": "string"
+                      },
+                      "active": {
+                        "type": "boolean"
+                      },
+                      "activeSubscriptionsCount": {
+                        "type": "integer"
+                      },
+                      "additionalInfo": {
+                        "anyOf": [
+                          {
+                            "type": "null",
+                            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "allowCheckins": {
+                        "type": "boolean"
+                      },
+                      "allowOpenGymCheckins": {
+                        "type": "boolean"
+                      },
+                      "amount": {
+                        "type": "integer"
+                      },
+                      "calendarItemTypes": {
+                        "type": "array",
+                        "items": {
+                          "$comment": "No values observed; element type is unknown."
+                        }
+                      },
+                      "category": {
+                        "type": "object",
+                        "properties": {
+                          "__typename": {
+                            "type": "string"
+                          },
+                          "active": {
+                            "type": "boolean"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        },
+                        "additionalProperties": true,
+                        "x-observed-always-present": [
+                          "__typename",
+                          "active",
+                          "name"
+                        ]
+                      },
+                      "confirmationMessage": {
+                        "anyOf": [
+                          {
+                            "type": "null",
+                            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "createTimestamp": {
+                        "type": "integer"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "entitlements": {
+                        "type": "null",
+                        "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                      },
+                      "expiration": {
+                        "type": "integer"
+                      },
+                      "expirationType": {
+                        "type": "string"
+                      },
+                      "hasCalendarItemTypeRestriction": {
+                        "type": "boolean"
+                      },
+                      "hasEntitlements": {
+                        "type": "boolean"
+                      },
+                      "interval": {
+                        "type": "integer"
+                      },
+                      "intervalType": {
+                        "type": "string"
+                      },
+                      "isCheckinWindowTiedToBillingWindow": {
+                        "type": "boolean"
+                      },
+                      "isMembership": {
+                        "type": "boolean"
+                      },
+                      "isPublic": {
+                        "type": "boolean"
+                      },
+                      "isTrial": {
+                        "type": "boolean"
+                      },
+                      "landingPageRedirectTo": {
+                        "type": "string"
+                      },
+                      "limitCheckins": {
+                        "type": "integer"
+                      },
+                      "limitCheckinsType": {
+                        "type": "string"
+                      },
+                      "limitQuantity": {
+                        "type": "boolean"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "numberSessions": {
+                        "type": "string"
+                      },
+                      "occurrences": {
+                        "type": "integer"
+                      },
+                      "planCategoryId": {
+                        "type": "integer"
+                      },
+                      "planTypeId": {
+                        "type": "integer"
+                      },
+                      "quantityAvailable": {
+                        "type": "integer"
+                      },
+                      "recurring": {
+                        "type": "string"
+                      },
+                      "redirectBookingTo": {
+                        "anyOf": [
+                          {
+                            "type": "null",
+                            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "redirectUrl": {
+                        "type": "string"
+                      },
+                      "sessionsPerPeriod": {
+                        "type": "string"
+                      },
+                      "sessionsPeriod": {
+                        "type": "string"
+                      },
+                      "setupFee": {
+                        "type": "integer"
+                      },
+                      "showInKioskMode": {
+                        "type": "boolean"
+                      },
+                      "tax": {
+                        "type": "null",
+                        "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "uuid": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": true,
+                    "x-observed-always-present": [
+                      "__typename",
+                      "active",
+                      "activeSubscriptionsCount",
+                      "additionalInfo",
+                      "allowCheckins",
+                      "allowOpenGymCheckins",
+                      "amount",
+                      "calendarItemTypes",
+                      "category",
+                      "confirmationMessage",
+                      "createTimestamp",
+                      "description",
+                      "entitlements",
+                      "expiration",
+                      "expirationType",
+                      "hasCalendarItemTypeRestriction",
+                      "hasEntitlements",
+                      "interval",
+                      "intervalType",
+                      "isCheckinWindowTiedToBillingWindow",
+                      "isMembership",
+                      "isPublic",
+                      "isTrial",
+                      "landingPageRedirectTo",
+                      "limitCheckins",
+                      "limitCheckinsType",
+                      "limitQuantity",
+                      "name",
+                      "numberSessions",
+                      "occurrences",
+                      "planCategoryId",
+                      "planTypeId",
+                      "quantityAvailable",
+                      "recurring",
+                      "redirectBookingTo",
+                      "redirectUrl",
+                      "sessionsPerPeriod",
+                      "sessionsPeriod",
+                      "setupFee",
+                      "showInKioskMode",
+                      "tax",
+                      "type",
+                      "uuid"
+                    ]
+                  },
+                  "resumeDate": {
+                    "type": "string"
+                  },
+                  "startDate": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "totalOccurrences": {
+                    "type": "integer"
+                  },
+                  "uuid": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "__typename",
+                  "active",
+                  "amount",
+                  "chargeInterval",
+                  "currentPeriodUsage",
+                  "discount",
+                  "endDate",
+                  "intervalType",
+                  "isCheckinWindowTiedToBillingWindow",
+                  "lastCharge",
+                  "nextCharge",
+                  "paidUntil",
+                  "pauseDate",
+                  "plan",
+                  "resumeDate",
+                  "startDate",
+                  "status",
+                  "totalOccurrences",
+                  "uuid"
+                ]
+              }
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__typename",
+            "subscriptions"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "paginatedResponse"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

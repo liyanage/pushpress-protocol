@@ -1,0 +1,88 @@
+{
+  "operation": "train-get-workout-classType-date-v1",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "d998dd25-35e6-49ee-a30f-cf11e0bb354b",
+        "viewerPort": 8085,
+        "time": "2026-11-21T07:57:17.471706-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "app-version": "3.46.0",
+          "branded-app": "0",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "userUid": [
+            "usr_member"
+          ],
+          "clientUid": [
+            "client_example"
+          ],
+          "date": [
+            "2026-11-20"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": [
+          {
+            "id": 136091,
+            "name": "Buff Friends",
+            "uid": "99f45b84-5e86-57e9-9072-890db29a1816",
+            "athletes": [],
+            "sortOrder": 0,
+            "visibility": "PUBLIC",
+            "enforceSignup": false,
+            "static": false,
+            "screensEnabled": true,
+            "progressiveProgram": false,
+            "personalTraining": false,
+            "programmableEntityType": "WORKOUT_PROGRAM"
+          },
+          {
+            "id": 94687,
+            "name": "HYROX",
+            "uid": "3cf4ca67-dd4c-50cb-a139-48de5a5d033e",
+            "athletes": [],
+            "sortOrder": 0,
+            "visibility": "PUBLIC",
+            "enforceSignup": false,
+            "static": false,
+            "screensEnabled": true,
+            "progressiveProgram": false,
+            "personalTraining": false,
+            "programmableEntityType": "WORKOUT_PROGRAM"
+          },
+          {
+            "id": 33941,
+            "name": "StrongFit",
+            "uid": "ce8d6395-c996-5bf2-801b-580184708c96",
+            "athletes": [],
+            "sortOrder": 0,
+            "visibility": "PUBLIC",
+            "enforceSignup": false,
+            "static": false,
+            "screensEnabled": true,
+            "progressiveProgram": false,
+            "personalTraining": false,
+            "programmableEntityType": "WORKOUT_PROGRAM",
+            "coachesUserUid": ""
+          }
+        ]
+      }
+    }
+  ]
+}

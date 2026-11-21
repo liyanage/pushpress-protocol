@@ -1,0 +1,2190 @@
+{
+  "operation": "rest-get-v2-client-client-clientUuid",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "93803e7b-42c3-4f69-87c0-ed0f45d8ea1a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:42.806355-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "c4abb229-88e9-4ccd-bdaf-f2e451bd7ef2",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.264720-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8b7a3a48-b4b8-49fc-8c41-ccd1d415a95e",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.266228-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "279ab144-de53-49de-a9cc-6b48cf6164ee",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:43.504375-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "4885a3f9-c2b4-40f7-a62b-c48ce4fcaa47",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:38:44.729794-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "9caaa5a1-f23f-4df7-a1fa-aa62b1e07086",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.773638-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "68b7af14-8fa0-4a20-a476-c1be523d1f77",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.790248-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "65f99018-c495-489f-b89d-fec2ef3e0d80",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:48.806613-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "68de6f6d-4efa-4e79-907c-5ddde6a2cb0c",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.004980-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "bbc807cc-c7bc-4314-a26c-686594c7b7d0",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:42:11.019260-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "7732abac-097d-4336-82e2-f5ed7f4c9138",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:12.950082-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "6cb80876-8a5c-4649-888e-b014925c086c",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:12.956455-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "dc948826-c37d-4c53-b6fd-3edb8100de0d",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:14.909255-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8785af73-c34e-4db4-bc6e-3c5e0c6a52d7",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.095356-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a6776ed2-6696-4d7c-b224-0501446661af",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.173070-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "d8758161-0821-4d42-958d-c36777f6d463",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:44:29.177677-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8108697b-2d58-42c8-afb6-aa4f036ecff8",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.588458-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "88351b1b-b8c3-4df6-a096-80d29bc353df",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.589647-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "b34716be-4a61-4785-a76f-ca32f61de5ce",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:51:08.713698-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "1883ef4d-ee1c-40d3-a021-3670f690b63c",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.579930-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "d3c32f11-62c0-4792-8228-fc6301d7bb25",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.591509-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "7cd0a258-dc97-4127-8dbd-ee774ea5b159",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:54:51.593515-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "8783f98b-b327-408d-b4e8-942c7c3fc015",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:08.969090-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "7b075d62-ba58-43db-9006-a77f0f1f3a40",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.021266-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "32546db6-91d0-4ef0-95cd-9988b9db2093",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:09.054140-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "554ce887-3347-4389-a222-aeac725e0102",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:16.654853-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "a00f1def-9bd1-4ad0-aa21-cb0e2c9a2d82",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.278314-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "cc586e06-2dc3-498a-b3c3-94067f1e06be",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:57:17.443421-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {
+          "clientUuid": "client_example"
+        },
+        "query": {},
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "_eventEmitter": {
+            "_events": {},
+            "_newListener": false,
+            "_removeListener": false,
+            "verboseMemoryLeak": false,
+            "_conf": {
+              "wildcard": true
+            },
+            "wildcard": true,
+            "listenerTree": {}
+          },
+          "id": 15574,
+          "uuid": "client_example",
+          "active": 1,
+          "bankConnected": 1,
+          "company": "Example Gym",
+          "email": "[REDACTED_PERSONAL_DATA]",
+          "currencyIso": "USD",
+          "gymType": "Personal Training",
+          "businessLicense": null,
+          "joinTimestamp": 1706617331,
+          "phone": "[REDACTED_PERSONAL_DATA]",
+          "addressLine1": "",
+          "addressLine2": "",
+          "subdomain": "strongfriends",
+          "city": "",
+          "url": "strongfriendsgym.com",
+          "state": "",
+          "country": 840,
+          "countryIso2": "US",
+          "countryIso3": "USA",
+          "countryName": "United States",
+          "postalCode": "",
+          "latitude": "[REDACTED_PERSONAL_DATA]",
+          "longitude": "[REDACTED_PERSONAL_DATA]",
+          "timezone": "America/Los_Angeles",
+          "gmtOffset": "UM5",
+          "timezoneOffset": -25200,
+          "defaultGatewayId": 7237,
+          "stripeUserId": "[REDACTED_PERSONAL_DATA]",
+          "salesTrackingId": "member@example.invalid",
+          "isMassEmailEnabled": 1,
+          "planType": "PRO",
+          "spaceId": "",
+          "externalUuid": "external_2bbab47d-cd7e-11ef-bbce-0afff4fd0813",
+          "clientSubtypeUuid": "client_example_d8c41570"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+query GetClass($classId: String!) {
+  getClass: getCalendarItem(getCalendarItemInput: {uuid: $classId}) {
+    uuid
+    title
+    price
+    description
+    attendanceCap
+    spotsAvailable
+    isAllDay
+    registrationStartOffsetInMins: registrationStartOffset
+    registrationEndOffsetInMins: registrationEndOffset
+    registrationLateCancelOffset
+    rawStartTime: startDatetime
+    rawEndTime: endDatetime
+    location {
+      name
+      link
+      __typename
+    }
+    mainCoach {
+      ...CoachProfile
+      __typename
+    }
+    assistantCoach {
+      ...CoachProfile
+      __typename
+    }
+    registrations: attendees {
+      name: customerName
+      image: primaryImage
+      registrationTimestamp
+      waitlistPriority
+      uuid
+      status
+      userUuid
+      __typename
+    }
+    type: calendarItemType {
+      uuid
+      name
+      __typename
+    }
+    __typename
+  }
+  __typename
+}
+
+fragment CoachProfile on Profile {
+  userUuid
+  firstName
+  lastName
+  gender
+  primaryImage
+  __typename
+}

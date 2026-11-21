@@ -1,0 +1,9 @@
+{
+  "data": {
+    "createReservation": {
+      "uuid": "reg_successful_booking",
+      "__typename": "Registration"
+    },
+    "__typename": "Mutation"
+  }
+}

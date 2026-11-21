@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-AppointmentHistory response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "__typename": {
+                "type": "string"
+              },
+              "eventStatus": {
+                "type": "string"
+              },
+              "rawEndTime": {
+                "type": "string"
+              },
+              "rawStartTime": {
+                "type": "string"
+              },
+              "staff": {
+                "type": "object",
+                "properties": {
+                  "__typename": {
+                    "type": "string"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "primaryImage": {
+                    "type": "string"
+                  },
+                  "uuid": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "__typename",
+                  "firstName",
+                  "lastName",
+                  "primaryImage",
+                  "uuid"
+                ]
+              },
+              "type": {
+                "type": "object",
+                "properties": {
+                  "__typename": {
+                    "type": "string"
+                  },
+                  "availability": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "__typename": {
+                          "type": "string"
+                        },
+                        "dayOfTheWeek": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "__typename",
+                        "dayOfTheWeek"
+                      ]
+                    }
+                  },
+                  "duration": {
+                    "type": "integer"
+                  },
+                  "lateCancel": {
+                    "type": "integer"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "uuid": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "__typename",
+                  "availability",
+                  "duration",
+                  "lateCancel",
+                  "name",
+                  "uuid"
+                ]
+              },
+              "uuid": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "__typename",
+              "eventStatus",
+              "rawEndTime",
+              "rawStartTime",
+              "staff",
+              "type",
+              "uuid"
+            ]
+          }
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "history"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

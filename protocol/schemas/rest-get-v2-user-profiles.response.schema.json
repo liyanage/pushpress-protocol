@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-user-profiles response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "activatedAt": {
+            "type": "string"
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "address1": {
+            "type": "string"
+          },
+          "address2": {
+            "type": "string"
+          },
+          "allowSms": {
+            "type": "boolean"
+          },
+          "archived": {
+            "type": "boolean"
+          },
+          "assignedToUserId": {
+            "type": "integer"
+          },
+          "birthday": {
+            "type": "string"
+          },
+          "blockedAt": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "city": {
+            "type": "string"
+          },
+          "clientUserId": {
+            "type": "integer"
+          },
+          "clientUuid": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "collectPayment": {
+            "type": "integer"
+          },
+          "consentIp": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "cpAccess": {
+            "type": "boolean"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "deleted": {
+            "type": "boolean"
+          },
+          "display": {
+            "type": "string"
+          },
+          "dob": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "emergencyName": {
+            "type": "string"
+          },
+          "emergencyPhone": {
+            "type": "string"
+          },
+          "emergencyRelationship": {
+            "type": "string"
+          },
+          "excludeFromRiskReport": {
+            "type": "boolean"
+          },
+          "externalId": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "externalProfileUrl": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "firstCheckinTimestamp": {
+            "type": "integer"
+          },
+          "firstName": {
+            "type": "string"
+          },
+          "gender": {
+            "type": "string"
+          },
+          "guardianEmail": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "guardianName": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "guardianPhone": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "isAdmin": {
+            "type": "boolean"
+          },
+          "isLead": {
+            "type": "boolean"
+          },
+          "isMember": {
+            "type": "boolean"
+          },
+          "isStaff": {
+            "type": "boolean"
+          },
+          "joinedAt": {
+            "type": "string"
+          },
+          "lastCheckedInAt": {
+            "type": "string"
+          },
+          "lastName": {
+            "type": "string"
+          },
+          "leadCreatedTimestamp": {
+            "type": "string"
+          },
+          "leadType": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "marketingConsent": {
+            "type": "string"
+          },
+          "memberSince": {
+            "type": "string"
+          },
+          "membershipPaused": {
+            "type": "integer"
+          },
+          "membershipRole": {
+            "type": "string"
+          },
+          "membershipStatus": {
+            "type": "string"
+          },
+          "nickname": {
+            "type": "string"
+          },
+          "objective": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "parentUserId": {
+            "type": "integer"
+          },
+          "paused": {
+            "type": "boolean"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "postalCode": {
+            "type": "string"
+          },
+          "primaryImage": {
+            "type": "string"
+          },
+          "privacyConsent": {
+            "type": "string"
+          },
+          "referredById": {
+            "type": "integer"
+          },
+          "referredByOther": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "referredByUserId": {
+            "type": "integer"
+          },
+          "role": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "userId": {
+            "type": "integer"
+          },
+          "userUuid": {
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          },
+          "uuid": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "activatedAt",
+          "active",
+          "address1",
+          "address2",
+          "allowSms",
+          "archived",
+          "assignedToUserId",
+          "birthday",
+          "blockedAt",
+          "city",
+          "clientUserId",
+          "clientUuid",
+          "code",
+          "collectPayment",
+          "consentIp",
+          "country",
+          "cpAccess",
+          "createdAt",
+          "deleted",
+          "display",
+          "dob",
+          "email",
+          "emergencyName",
+          "emergencyPhone",
+          "emergencyRelationship",
+          "excludeFromRiskReport",
+          "externalId",
+          "externalProfileUrl",
+          "firstCheckinTimestamp",
+          "firstName",
+          "gender",
+          "guardianEmail",
+          "guardianName",
+          "guardianPhone",
+          "isAdmin",
+          "isLead",
+          "isMember",
+          "isStaff",
+          "joinedAt",
+          "lastCheckedInAt",
+          "lastName",
+          "leadCreatedTimestamp",
+          "leadType",
+          "marketingConsent",
+          "memberSince",
+          "membershipPaused",
+          "membershipRole",
+          "membershipStatus",
+          "nickname",
+          "objective",
+          "parentUserId",
+          "paused",
+          "phone",
+          "postalCode",
+          "primaryImage",
+          "privacyConsent",
+          "referredById",
+          "referredByOther",
+          "referredByUserId",
+          "role",
+          "state",
+          "status",
+          "updatedAt",
+          "userId",
+          "userUuid",
+          "username",
+          "uuid"
+        ]
+      }
+    },
+    "hasMore": {
+      "type": "boolean"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    "page": {
+      "type": "integer"
+    },
+    "total": {
+      "type": "integer"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data",
+    "hasMore",
+    "limit",
+    "page",
+    "total"
+  ]
+}

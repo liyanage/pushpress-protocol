@@ -1,0 +1,12 @@
+query GetPreorders($userUuid: String) {
+  preorders: getPreorders(getPreordersInput: {userUuid: $userUuid}) {
+    uuid
+    name
+    startTimestamp
+    endTimestamp
+    productImage
+    purchased
+    __typename
+  }
+  __typename
+}

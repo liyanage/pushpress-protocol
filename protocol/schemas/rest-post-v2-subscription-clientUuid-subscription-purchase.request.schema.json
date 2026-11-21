@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-post-v2-subscription-clientUuid-subscription-purchase request envelope",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "body": {
+      "type": "object",
+      "properties": {
+        "acknowledgeDuplicatePlan": {
+          "type": "boolean"
+        },
+        "billing": {
+          "type": "string"
+        },
+        "calendarItemId": {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        "discount": {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        "onSession": {
+          "type": "boolean"
+        },
+        "planPriceUuid": {
+          "type": "string"
+        },
+        "planUuid": {
+          "type": "string"
+        },
+        "subscriptionStart": {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        "userUuid": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "acknowledgeDuplicatePlan",
+        "billing",
+        "calendarItemId",
+        "discount",
+        "onSession",
+        "planPriceUuid",
+        "planUuid",
+        "subscriptionStart",
+        "userUuid"
+      ]
+    },
+    "pathParameters": {
+      "type": "object",
+      "properties": {
+        "clientUuid": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "clientUuid"
+      ]
+    },
+    "query": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": true,
+      "x-observed-always-present": []
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "body",
+    "pathParameters",
+    "query"
+  ]
+}

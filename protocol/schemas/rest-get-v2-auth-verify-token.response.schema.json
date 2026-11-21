@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-auth-verify-token response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "isValid": {
+      "type": "boolean"
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "auth_time": {
+          "type": "integer"
+        },
+        "clientUuid": {
+          "type": "string"
+        },
+        "defaultLevel": {
+          "type": "string"
+        },
+        "exp": {
+          "type": "integer"
+        },
+        "iat": {
+          "type": "integer"
+        },
+        "originClientUuid": {
+          "type": "string"
+        },
+        "permissions": {
+          "type": "object",
+          "properties": {
+            "clients": {
+              "type": "object",
+              "properties": {
+                "client_9b03f87d585340": {
+                  "type": "object",
+                  "properties": {
+                    "roles": {
+                      "type": "object",
+                      "properties": {
+                        "role_privileges": {
+                          "type": "object",
+                          "properties": {
+                            "appliedBy": {
+                              "type": "string"
+                            },
+                            "appliedOn": {
+                              "type": "integer"
+                            },
+                            "id": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "privileges": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "additionalProperties": true,
+                          "x-observed-always-present": [
+                            "appliedBy",
+                            "appliedOn",
+                            "id",
+                            "name",
+                            "privileges"
+                          ]
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "role_privileges"
+                      ]
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "roles"
+                  ]
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "client_9b03f87d585340"
+              ]
+            },
+            "load": {
+              "type": "boolean"
+            },
+            "user": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "clients",
+            "load",
+            "user"
+          ]
+        },
+        "requestingAgent": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "sub": {
+          "type": "string"
+        },
+        "ver": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "auth_time",
+        "clientUuid",
+        "defaultLevel",
+        "exp",
+        "iat",
+        "originClientUuid",
+        "permissions",
+        "requestingAgent",
+        "role",
+        "sub",
+        "ver"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "isValid",
+    "payload"
+  ]
+}

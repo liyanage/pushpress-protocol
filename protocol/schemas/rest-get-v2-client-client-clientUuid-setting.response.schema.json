@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-client-client-clientUuid-setting response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "app_setting": {
+            "type": "integer"
+          },
+          "client_id": {
+            "type": "integer"
+          },
+          "create_timestamp": {
+            "type": "integer"
+          },
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "update_timestamp": {
+            "type": "integer"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "app_setting",
+          "client_id",
+          "create_timestamp",
+          "id",
+          "name",
+          "type",
+          "update_timestamp",
+          "value"
+        ]
+      }
+    },
+    "hasMore": {
+      "type": "boolean"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    "page": {
+      "type": "integer"
+    },
+    "total": {
+      "type": "integer"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data",
+    "hasMore",
+    "limit",
+    "page",
+    "total"
+  ]
+}

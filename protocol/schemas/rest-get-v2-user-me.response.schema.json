@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-user-me response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "activateTimestamp": {
+          "type": "integer"
+        },
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "birthday": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "clientUserUuid": {
+          "type": "string"
+        },
+        "clientUuid": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "emergencyName": {
+          "type": "string"
+        },
+        "emergencyPhone": {
+          "type": "string"
+        },
+        "emergencyRelationship": {
+          "type": "string"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "linkedAccounts": {
+          "type": "array",
+          "items": {
+            "$comment": "No values observed; element type is unknown."
+          }
+        },
+        "membershipStatus": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "display": {
+              "type": "string"
+            },
+            "paused": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "code",
+            "display",
+            "paused"
+          ]
+        },
+        "parentUserId": {
+          "type": "null",
+          "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+        },
+        "phone": {
+          "type": "string"
+        },
+        "postalCode": {
+          "type": "string"
+        },
+        "primaryImage": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "subscriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "active": {
+                "type": "boolean"
+              },
+              "currentPeriodUsage": {
+                "type": "object",
+                "properties": {
+                  "available": {
+                    "type": "integer"
+                  },
+                  "checkins": {
+                    "type": "integer"
+                  },
+                  "lateCancels": {
+                    "type": "integer"
+                  },
+                  "limit": {
+                    "type": "integer"
+                  },
+                  "noShows": {
+                    "type": "integer"
+                  },
+                  "period": {
+                    "type": "string"
+                  },
+                  "periodEnd": {
+                    "type": "string"
+                  },
+                  "periodStart": {
+                    "type": "string"
+                  },
+                  "reservations": {
+                    "type": "integer"
+                  },
+                  "waitlists": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "available",
+                  "checkins",
+                  "lateCancels",
+                  "limit",
+                  "noShows",
+                  "period",
+                  "periodEnd",
+                  "periodStart",
+                  "reservations",
+                  "waitlists"
+                ]
+              },
+              "endDate": {
+                "type": "string"
+              },
+              "plan": {
+                "type": "string"
+              },
+              "planEntitlements": {
+                "type": "array",
+                "items": {
+                  "$comment": "No values observed; element type is unknown."
+                }
+              },
+              "planObject": {
+                "type": "object",
+                "properties": {
+                  "allowCheckins": {
+                    "type": "boolean"
+                  },
+                  "interval": {
+                    "type": "integer"
+                  },
+                  "intervalType": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "planCalendarItemTypes": {
+                    "type": "array",
+                    "items": {
+                      "$comment": "No values observed; element type is unknown."
+                    }
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "uuid": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "allowCheckins",
+                  "interval",
+                  "intervalType",
+                  "name",
+                  "planCalendarItemTypes",
+                  "type",
+                  "uuid"
+                ]
+              },
+              "startDate": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "subscriptionUuid": {
+                "type": "string"
+              },
+              "totalOccurrences": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "active",
+              "currentPeriodUsage",
+              "endDate",
+              "plan",
+              "planEntitlements",
+              "planObject",
+              "startDate",
+              "status",
+              "subscriptionUuid",
+              "totalOccurrences"
+            ]
+          }
+        },
+        "userUuid": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "activateTimestamp",
+        "address1",
+        "address2",
+        "birthday",
+        "city",
+        "clientUserUuid",
+        "clientUuid",
+        "country",
+        "email",
+        "emergencyName",
+        "emergencyPhone",
+        "emergencyRelationship",
+        "firstName",
+        "gender",
+        "lastName",
+        "linkedAccounts",
+        "membershipStatus",
+        "parentUserId",
+        "phone",
+        "postalCode",
+        "primaryImage",
+        "state",
+        "subscriptions",
+        "userUuid",
+        "username"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

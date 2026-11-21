@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graphql-GetClass response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "__typename": {
+          "type": "string"
+        },
+        "getClass": {
+          "type": "object",
+          "properties": {
+            "__typename": {
+              "type": "string"
+            },
+            "assistantCoach": {
+              "type": "null",
+              "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+            },
+            "attendanceCap": {
+              "type": "integer"
+            },
+            "description": {
+              "type": "string"
+            },
+            "isAllDay": {
+              "type": "boolean"
+            },
+            "location": {
+              "type": "null",
+              "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+            },
+            "mainCoach": {
+              "type": "object",
+              "properties": {
+                "__typename": {
+                  "type": "string"
+                },
+                "firstName": {
+                  "type": "string"
+                },
+                "gender": {
+                  "type": "string"
+                },
+                "lastName": {
+                  "type": "string"
+                },
+                "primaryImage": {
+                  "type": "string"
+                },
+                "userUuid": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "__typename",
+                "firstName",
+                "gender",
+                "lastName",
+                "primaryImage",
+                "userUuid"
+              ]
+            },
+            "price": {
+              "type": "integer"
+            },
+            "rawEndTime": {
+              "type": "string"
+            },
+            "rawStartTime": {
+              "type": "string"
+            },
+            "registrationEndOffsetInMins": {
+              "type": "integer"
+            },
+            "registrationLateCancelOffset": {
+              "type": "integer"
+            },
+            "registrationStartOffsetInMins": {
+              "type": "integer"
+            },
+            "registrations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "__typename": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null",
+                        "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                      }
+                    ]
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "registrationTimestamp": {
+                    "type": "integer"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "userUuid": {
+                    "type": "string"
+                  },
+                  "uuid": {
+                    "type": "string"
+                  },
+                  "waitlistPriority": {
+                    "type": "null",
+                    "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "__typename",
+                  "image",
+                  "name",
+                  "registrationTimestamp",
+                  "status",
+                  "userUuid",
+                  "uuid",
+                  "waitlistPriority"
+                ]
+              }
+            },
+            "spotsAvailable": {
+              "type": "integer"
+            },
+            "title": {
+              "type": "string"
+            },
+            "type": {
+              "type": "object",
+              "properties": {
+                "__typename": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "uuid": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true,
+              "x-observed-always-present": [
+                "__typename",
+                "name",
+                "uuid"
+              ]
+            },
+            "uuid": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true,
+          "x-observed-always-present": [
+            "__typename",
+            "assistantCoach",
+            "attendanceCap",
+            "description",
+            "isAllDay",
+            "location",
+            "mainCoach",
+            "price",
+            "rawEndTime",
+            "rawStartTime",
+            "registrationEndOffsetInMins",
+            "registrationLateCancelOffset",
+            "registrationStartOffsetInMins",
+            "registrations",
+            "spotsAvailable",
+            "title",
+            "type",
+            "uuid"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "x-observed-always-present": [
+        "__typename",
+        "getClass"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "data"
+  ]
+}

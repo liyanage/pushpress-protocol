@@ -1,0 +1,14 @@
+query GetClassFilters {
+  filters: getClassFilters {
+    types {
+      name: type_name
+      __typename
+    }
+    locations {
+      name
+      __typename
+    }
+    __typename
+  }
+  __typename
+}

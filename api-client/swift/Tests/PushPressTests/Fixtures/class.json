@@ -1,0 +1,77 @@
+{
+  "data": {
+    "getClass": {
+      "uuid": "cal-strongfit-example",
+      "title": "StrongFit",
+      "price": 0,
+      "description": "",
+      "attendanceCap": 6,
+      "spotsAvailable": 2,
+      "isAllDay": false,
+      "registrationStartOffsetInMins": -10080,
+      "registrationEndOffsetInMins": 0,
+      "registrationLateCancelOffset": -720,
+      "rawStartTime": "2026-11-27T09:30:00.000Z",
+      "rawEndTime": "2026-11-27T10:30:00.000Z",
+      "location": null,
+      "mainCoach": {
+        "userUuid": "usr_example_71f8ddcd",
+        "firstName": "[REDACTED_PERSONAL_DATA]",
+        "lastName": "[REDACTED_PERSONAL_DATA]",
+        "gender": "",
+        "primaryImage": "",
+        "__typename": "Profile"
+      },
+      "assistantCoach": null,
+      "registrations": [
+        {
+          "name": "[REDACTED_NAME]",
+          "image": "[REDACTED_PERSONAL_DATA]",
+          "registrationTimestamp": 1795204253,
+          "waitlistPriority": null,
+          "uuid": "reg_example_b51918a3",
+          "status": "reserved",
+          "userUuid": "usr_example_89bf51b3",
+          "__typename": "RegistrationByCalendarUuid"
+        },
+        {
+          "name": "[REDACTED_NAME]",
+          "image": null,
+          "registrationTimestamp": 1795208533,
+          "waitlistPriority": null,
+          "uuid": "reg_example_c6d039ab",
+          "status": "reserved",
+          "userUuid": "usr_example_46454dcc",
+          "__typename": "RegistrationByCalendarUuid"
+        },
+        {
+          "name": "[REDACTED_NAME]",
+          "image": "[REDACTED_PERSONAL_DATA]",
+          "registrationTimestamp": 1795210318,
+          "waitlistPriority": null,
+          "uuid": "reg_example_1b2c1abe",
+          "status": "reserved",
+          "userUuid": "usr_example_60dfe878",
+          "__typename": "RegistrationByCalendarUuid"
+        },
+        {
+          "name": "[REDACTED_NAME]",
+          "image": "[REDACTED_PERSONAL_DATA]",
+          "registrationTimestamp": 1795225242,
+          "waitlistPriority": null,
+          "uuid": "reg_example_46e80b97",
+          "status": "reserved",
+          "userUuid": "usr_example_06608885",
+          "__typename": "RegistrationByCalendarUuid"
+        }
+      ],
+      "type": {
+        "uuid": "calitemtype_example_dca0ae9f",
+        "name": "StrongFit",
+        "__typename": "CalendarItemType"
+      },
+      "__typename": "ClassItem"
+    },
+    "__typename": "Query"
+  }
+}

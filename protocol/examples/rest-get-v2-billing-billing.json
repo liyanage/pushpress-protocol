@@ -1,0 +1,71 @@
+{
+  "operation": "rest-get-v2-billing-billing",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "c5aed95b-2a7f-48d0-8be1-344448a51aa1",
+        "viewerPort": 8081,
+        "time": "2026-11-21T07:42:53.198962-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "accept": "application/json",
+          "origin": "https://example-gym.pushpress.com",
+          "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Mobile/15E148 Safari/604.1",
+          "authorization": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {
+          "user_uuid": [
+            "usr_member"
+          ]
+        },
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "page": 1,
+          "limit": 100,
+          "hasMore": false,
+          "total": 1,
+          "data": [
+            {
+              "uuid": "bil_example_e0bf9523",
+              "billingBrand": "Mastercard",
+              "billingLastFour": "[REDACTED_PERSONAL_DATA]",
+              "billingType": "C",
+              "onPlatformAccount": true,
+              "isActive": true,
+              "isDeleted": false,
+              "isPrimary": true,
+              "isVerified": true,
+              "userUuid": "usr_member",
+              "id": 2302753,
+              "fingerprint": "[REDACTED_PERSONAL_DATA]",
+              "meta": "{\"app\":\"PushPress\",\"env\":\"pushpress\",\"src\":\"API/v2\"}",
+              "apiCustomerReference": "[REDACTED_PERSONAL_DATA]",
+              "apiPaymentReference": "[REDACTED_PERSONAL_DATA]",
+              "apiAuthNumber": "",
+              "billingCountry": 0,
+              "gatewayId": 7237,
+              "customerId": 2536938,
+              "billingFirstName": "",
+              "billingLastName": "",
+              "clientUuid": "client_example",
+              "accountType": "credit",
+              "parentCustomerBillingId": 0,
+              "plaidAccessToken": null,
+              "billingExpMonth": "[REDACTED_PERSONAL_DATA]",
+              "billingExpYear": "[REDACTED_PERSONAL_DATA]",
+              "dateCreated": 1714081422,
+              "dateUpdated": 1714081422
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

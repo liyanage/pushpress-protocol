@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "status": 200,
+  "data": {
+    "subtotal": 520,
+    "total": 520,
+    "fees": [],
+    "totalLessTxFeesAndTaxes": 520,
+    "currency": "USD"
+  }
+}

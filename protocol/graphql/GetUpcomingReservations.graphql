@@ -1,0 +1,51 @@
+query GetUpcomingReservations {
+  reservations: getUpcomingReservations {
+    id
+    uuid
+    reservationTitle
+    calendarItemId
+    calendarItemUuid
+    isActive
+    isCancelled
+    user
+    subscription
+    clientUuid
+    userId
+    clientId
+    lateCancel
+    waitlisted
+    waitlistUntilTimestamp
+    registrationTimestamp
+    orderId
+    clientUserUuid
+    rawStartTime: reservationStart
+    rawEndTime: reservationEnd
+    rawStatus: status
+    calendarItem {
+      calendarItemType {
+        name
+        __typename
+      }
+      location {
+        name
+        link
+        __typename
+      }
+      mainCoach {
+        firstName
+        lastName
+        primaryImage
+        __typename
+      }
+      assistantCoach {
+        firstName
+        lastName
+        primaryImage
+        __typename
+      }
+      __typename
+    }
+    __typename
+  }
+  __typename
+}

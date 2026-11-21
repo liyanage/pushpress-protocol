@@ -1,0 +1,821 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rest-get-v2-social-feed-feedActivity response body",
+  "$comment": "Observed shapes only, not the complete server contract. No required fields or closed enums are inferred from presence alone. Additional properties are accepted. Empty arrays and null-only fields remain unknown.",
+  "type": "object",
+  "properties": {
+    "activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "actor": {
+            "type": "object",
+            "properties": {
+              "created_at": {
+                "type": "string"
+              },
+              "data": {
+                "type": "object",
+                "properties": {
+                  "avatar": {
+                    "type": "string"
+                  },
+                  "commentCount": {
+                    "type": "integer"
+                  },
+                  "gymId": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "notification": {
+                    "type": "object",
+                    "properties": {
+                      "comment": {
+                        "type": "boolean"
+                      },
+                      "enable": {
+                        "type": "boolean"
+                      },
+                      "mentions": {
+                        "type": "boolean"
+                      },
+                      "reactions": {
+                        "type": "boolean"
+                      },
+                      "staffPost": {
+                        "type": "boolean"
+                      },
+                      "workout": {
+                        "type": "boolean"
+                      }
+                    },
+                    "additionalProperties": true,
+                    "x-observed-always-present": [
+                      "comment",
+                      "enable",
+                      "mentions",
+                      "reactions",
+                      "staffPost",
+                      "workout"
+                    ]
+                  },
+                  "postCount": {
+                    "type": "integer"
+                  },
+                  "reactionCount": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "avatar",
+                  "commentCount",
+                  "gymId",
+                  "name",
+                  "notification",
+                  "postCount",
+                  "reactionCount"
+                ]
+              },
+              "id": {
+                "type": "string"
+              },
+              "updated_at": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "created_at",
+              "data",
+              "id",
+              "updated_at"
+            ]
+          },
+          "foreign_id": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "latest_reactions": {
+            "type": "object",
+            "properties": {
+              "comment": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "activity_id": {
+                      "type": "string"
+                    },
+                    "children_counts": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "data": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "data"
+                      ]
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "latest_children": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "parent": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "object",
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "data": {
+                          "type": "object",
+                          "properties": {
+                            "avatar": {
+                              "type": "string"
+                            },
+                            "commentCount": {
+                              "type": "integer"
+                            },
+                            "gymId": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "notification": {
+                              "type": "object",
+                              "properties": {
+                                "comment": {
+                                  "type": "boolean"
+                                },
+                                "enable": {
+                                  "type": "boolean"
+                                },
+                                "mentions": {
+                                  "type": "boolean"
+                                },
+                                "reactions": {
+                                  "type": "boolean"
+                                },
+                                "staffPost": {
+                                  "type": "boolean"
+                                },
+                                "workout": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": true,
+                              "x-observed-always-present": [
+                                "comment",
+                                "enable",
+                                "mentions",
+                                "reactions",
+                                "staffPost",
+                                "workout"
+                              ]
+                            },
+                            "postCount": {
+                              "type": "integer"
+                            },
+                            "reactionCount": {
+                              "type": "integer"
+                            }
+                          },
+                          "additionalProperties": true,
+                          "x-observed-always-present": [
+                            "avatar",
+                            "commentCount",
+                            "gymId",
+                            "name",
+                            "notification",
+                            "reactionCount"
+                          ]
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "created_at",
+                        "data",
+                        "id",
+                        "updated_at"
+                      ]
+                    },
+                    "user_id": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "activity_id",
+                    "children_counts",
+                    "created_at",
+                    "data",
+                    "id",
+                    "kind",
+                    "latest_children",
+                    "parent",
+                    "updated_at",
+                    "user",
+                    "user_id"
+                  ]
+                }
+              },
+              "emoji": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "activity_id": {
+                      "type": "string"
+                    },
+                    "children_counts": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "data": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "data"
+                      ]
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "latest_children": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "parent": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "object",
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "data": {
+                          "type": "object",
+                          "properties": {
+                            "avatar": {
+                              "type": "string"
+                            },
+                            "commentCount": {
+                              "type": "integer"
+                            },
+                            "gymId": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "notification": {
+                              "type": "object",
+                              "properties": {
+                                "comment": {
+                                  "type": "boolean"
+                                },
+                                "enable": {
+                                  "type": "boolean"
+                                },
+                                "mentions": {
+                                  "type": "boolean"
+                                },
+                                "reactions": {
+                                  "type": "boolean"
+                                },
+                                "staffPost": {
+                                  "type": "boolean"
+                                },
+                                "workout": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": true,
+                              "x-observed-always-present": [
+                                "comment",
+                                "enable",
+                                "mentions",
+                                "reactions",
+                                "staffPost",
+                                "workout"
+                              ]
+                            },
+                            "reactionCount": {
+                              "type": "integer"
+                            }
+                          },
+                          "additionalProperties": true,
+                          "x-observed-always-present": [
+                            "avatar",
+                            "commentCount",
+                            "gymId",
+                            "name",
+                            "notification",
+                            "reactionCount"
+                          ]
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "created_at",
+                        "data",
+                        "id",
+                        "updated_at"
+                      ]
+                    },
+                    "user_id": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "activity_id",
+                    "children_counts",
+                    "created_at",
+                    "data",
+                    "id",
+                    "kind",
+                    "latest_children",
+                    "parent",
+                    "updated_at",
+                    "user",
+                    "user_id"
+                  ]
+                }
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": []
+          },
+          "latest_reactions_extra": {
+            "type": "object",
+            "properties": {
+              "comment": {
+                "type": "object",
+                "properties": {
+                  "next": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "next"
+                ]
+              },
+              "emoji": {
+                "type": "object",
+                "properties": {
+                  "next": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true,
+                "x-observed-always-present": [
+                  "next"
+                ]
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": []
+          },
+          "media": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "object": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "null",
+            "$comment": "Only null was observed; the non-null type and contract nullability are unknown."
+          },
+          "own_reactions": {
+            "type": "object",
+            "properties": {
+              "comment": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "activity_id": {
+                      "type": "string"
+                    },
+                    "children_counts": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "data": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "data"
+                      ]
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "latest_children": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "parent": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "object",
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "data": {
+                          "type": "object",
+                          "properties": {
+                            "avatar": {
+                              "type": "string"
+                            },
+                            "commentCount": {
+                              "type": "integer"
+                            },
+                            "gymId": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "notification": {
+                              "type": "object",
+                              "properties": {
+                                "comment": {
+                                  "type": "boolean"
+                                },
+                                "enable": {
+                                  "type": "boolean"
+                                },
+                                "mentions": {
+                                  "type": "boolean"
+                                },
+                                "reactions": {
+                                  "type": "boolean"
+                                },
+                                "staffPost": {
+                                  "type": "boolean"
+                                },
+                                "workout": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": true,
+                              "x-observed-always-present": [
+                                "comment",
+                                "enable",
+                                "mentions",
+                                "reactions",
+                                "staffPost",
+                                "workout"
+                              ]
+                            },
+                            "postCount": {
+                              "type": "integer"
+                            },
+                            "reactionCount": {
+                              "type": "integer"
+                            }
+                          },
+                          "additionalProperties": true,
+                          "x-observed-always-present": [
+                            "avatar",
+                            "commentCount",
+                            "gymId",
+                            "name",
+                            "notification",
+                            "reactionCount"
+                          ]
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "created_at",
+                        "data",
+                        "id",
+                        "updated_at"
+                      ]
+                    },
+                    "user_id": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "activity_id",
+                    "children_counts",
+                    "created_at",
+                    "data",
+                    "id",
+                    "kind",
+                    "latest_children",
+                    "parent",
+                    "updated_at",
+                    "user",
+                    "user_id"
+                  ]
+                }
+              },
+              "emoji": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "activity_id": {
+                      "type": "string"
+                    },
+                    "children_counts": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "data": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "data"
+                      ]
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "latest_children": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": true,
+                      "x-observed-always-present": []
+                    },
+                    "parent": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    },
+                    "user": {
+                      "type": "object",
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "data": {
+                          "type": "object",
+                          "properties": {
+                            "avatar": {
+                              "type": "string"
+                            },
+                            "commentCount": {
+                              "type": "integer"
+                            },
+                            "gymId": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "notification": {
+                              "type": "object",
+                              "properties": {
+                                "comment": {
+                                  "type": "boolean"
+                                },
+                                "enable": {
+                                  "type": "boolean"
+                                },
+                                "mentions": {
+                                  "type": "boolean"
+                                },
+                                "reactions": {
+                                  "type": "boolean"
+                                },
+                                "staffPost": {
+                                  "type": "boolean"
+                                },
+                                "workout": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": true,
+                              "x-observed-always-present": [
+                                "comment",
+                                "enable",
+                                "mentions",
+                                "reactions",
+                                "staffPost",
+                                "workout"
+                              ]
+                            },
+                            "reactionCount": {
+                              "type": "integer"
+                            }
+                          },
+                          "additionalProperties": true,
+                          "x-observed-always-present": [
+                            "avatar",
+                            "commentCount",
+                            "gymId",
+                            "name",
+                            "notification",
+                            "reactionCount"
+                          ]
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true,
+                      "x-observed-always-present": [
+                        "created_at",
+                        "data",
+                        "id",
+                        "updated_at"
+                      ]
+                    },
+                    "user_id": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true,
+                  "x-observed-always-present": [
+                    "activity_id",
+                    "children_counts",
+                    "created_at",
+                    "data",
+                    "id",
+                    "kind",
+                    "latest_children",
+                    "parent",
+                    "updated_at",
+                    "user",
+                    "user_id"
+                  ]
+                }
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": []
+          },
+          "reaction_counts": {
+            "type": "object",
+            "properties": {
+              "comment": {
+                "type": "integer"
+              },
+              "emoji": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": true,
+            "x-observed-always-present": [
+              "comment",
+              "emoji"
+            ]
+          },
+          "target": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          },
+          "verb": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "x-observed-always-present": [
+          "actor",
+          "foreign_id",
+          "id",
+          "latest_reactions",
+          "latest_reactions_extra",
+          "message",
+          "object",
+          "origin",
+          "own_reactions",
+          "reaction_counts",
+          "target",
+          "time",
+          "verb"
+        ]
+      }
+    },
+    "limit": {
+      "type": "string"
+    },
+    "offset": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true,
+  "x-observed-always-present": [
+    "activities",
+    "limit",
+    "offset"
+  ]
+}

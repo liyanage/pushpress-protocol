@@ -1,0 +1,38 @@
+query AppointmentHistory($userUuid: String!) {
+  history: getUserAppointmentHistory(getUserAppointmentHistoryInput: {userUuid: $userUuid}) {
+    uuid
+    rawStartTime: startTime
+    rawEndTime: endTime
+    eventStatus
+    staff {
+      ...AppointmentTypeStaffFragment
+      __typename
+    }
+    type: appointmentType {
+      ...AppointmentTypeFragment
+      __typename
+    }
+    __typename
+  }
+  __typename
+}
+
+fragment AppointmentTypeStaffFragment on User {
+  uuid
+  firstName
+  lastName
+  primaryImage
+  __typename
+}
+
+fragment AppointmentTypeFragment on AppointmentType {
+  uuid
+  name
+  duration
+  lateCancel
+  availability {
+    dayOfTheWeek
+    __typename
+  }
+  __typename
+}

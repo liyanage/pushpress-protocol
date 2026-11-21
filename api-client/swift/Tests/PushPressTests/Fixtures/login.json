@@ -1,0 +1,10 @@
+{
+  "data": {
+    "login": {
+      "accessToken": "test-member-token",
+      "refreshToken": "test-refresh-token",
+      "clientUserUuid": "client_user_member",
+      "__typename": "AuthSuccess"
+    }
+  }
+}

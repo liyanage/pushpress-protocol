@@ -1,0 +1,116 @@
+{
+  "operation": "graphql-CreateReservation",
+  "redaction": "Identifiers are stable synthetic substitutes. Credentials and personal data are redacted. Never replay captured writes blindly.",
+  "samples": [
+    {
+      "evidence": {
+        "flowId": "e5e59a4b-dd9a-4f6c-acb3-13e0555ee734",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:39:57.635276-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "clientUserUuid": "client_user_member",
+            "calendarItemUuid": "cal-strongfit-example",
+            "subscriptionUuid": "sub_old_10pack",
+            "source": "member_app_ios"
+          },
+          "query": "mutation CreateReservation($clientUserUuid: String!, $calendarItemUuid: String!, $subscriptionUuid: String!, $source: String) {\n  createReservation(createReservationInput: {clientUserUuid: $clientUserUuid, calendarItemUuid: $calendarItemUuid, subscriptionUuid: $subscriptionUuid, source: $source}) {\n    uuid\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "errors": [
+            {
+              "message": "You are out of sessions for this class.",
+              "locations": [
+                {
+                  "line": 2,
+                  "column": 3
+                }
+              ],
+              "path": [
+                "createReservation"
+              ],
+              "extensions": {
+                "code": "BAD_REQUEST",
+                "originalError": {
+                  "message": "You are out of sessions for this class.",
+                  "error": "Bad Request",
+                  "statusCode": 400
+                }
+              }
+            }
+          ],
+          "data": null
+        }
+      }
+    },
+    {
+      "evidence": {
+        "flowId": "db44a568-6230-40dd-a770-db9b518c9e8a",
+        "viewerPort": 8083,
+        "time": "2026-11-21T07:43:54.990031-08:00",
+        "authRole": "member"
+      },
+      "request": {
+        "headers": {
+          "user-agent": "Dart/3.13 (dart:io)",
+          "bundle-id": "com.pushpress.memberPortal",
+          "os": "ios",
+          "content-type": "application/json",
+          "branded-app": "0",
+          "app": "Members",
+          "os-version": "Version 27.3 (Build 24C47)",
+          "accept": "*/*",
+          "app-version": "3.46.0",
+          "authorization": "[REDACTED_CREDENTIAL]",
+          "token-display": "[REDACTED_CREDENTIAL]"
+        },
+        "pathParameters": {},
+        "query": {},
+        "body": {
+          "operationName": null,
+          "variables": {
+            "clientUserUuid": "client_user_member",
+            "calendarItemUuid": "cal-strongfit-example",
+            "subscriptionUuid": "sub_new_10pack",
+            "source": "member_app_ios"
+          },
+          "query": "mutation CreateReservation($clientUserUuid: String!, $calendarItemUuid: String!, $subscriptionUuid: String!, $source: String) {\n  createReservation(createReservationInput: {clientUserUuid: $clientUserUuid, calendarItemUuid: $calendarItemUuid, subscriptionUuid: $subscriptionUuid, source: $source}) {\n    uuid\n    __typename\n  }\n  __typename\n}"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "createReservation": {
+              "uuid": "reg_successful_booking",
+              "__typename": "Registration"
+            },
+            "__typename": "Mutation"
+          }
+        }
+      }
+    }
+  ]
+}

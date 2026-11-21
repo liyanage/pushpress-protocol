@@ -1,0 +1,8 @@
+{
+  "data": {
+    "getLoggedInProfile": {
+      "userUuid": "usr_member",
+      "__typename": "Profile"
+    }
+  }
+}
