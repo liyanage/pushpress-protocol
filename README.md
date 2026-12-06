@@ -7,7 +7,7 @@ This project contains a protocol specification describing observed member API an
 | [protocol/](protocol/README.md) | Reverse-engineered specification, operation catalog, schemas, redacted examples, GraphQL documents, exchange timeline, evidence notes, and validation tools |
 | [api-client/swift/](api-client/swift/CLIENT.md) | Swift package, CLI, usage guide, and offline tests |
 
-Start with the [protocol specification](protocol/PROTOCOL.md) or the [Swift client guide](api-client/swift/CLIENT.md).
+Start with the [protocol specification](protocol/PROTOCOL.md), the [OpenAPI description](protocol/openapi.yaml) and its [coverage/validation guide](protocol/OPENAPI.md), or the [Swift client guide](api-client/swift/CLIENT.md).
 
 To validate the protocol artifacts from the project root (requires Python 3 and `jsonschema`):
 

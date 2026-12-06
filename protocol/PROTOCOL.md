@@ -684,6 +684,8 @@ The specification can support software for the demonstrated workflows, with thes
 
 ## 16. Artifact conventions and validation
 
+[openapi.yaml](openapi.yaml) provides an unofficial, partial OpenAPI 3.1.1 view with references to the existing JSON Schemas. It represents the shared GraphQL endpoint once and links known operations, including the separately evidenced cancellation mutation. See [OPENAPI.md](OPENAPI.md) for evidence labels, transport adaptations, limitations and offline validation. It does not replace the capture catalog or claim a complete GraphQL schema.
+
 `catalog.json` is the machine-readable index. Each operation contains host, method, route template, GraphQL name/kind when applicable, counts, observed statuses/auth roles, query parameter names, query document paths, schema paths, example path, and evidence flow IDs/timestamps.
 
 Each example file has `samples[]` entries containing `evidence`, `request`, and `response`. `request.query` uses arrays of strings even for single-valued parameters. `request.pathParameters` holds substituted route variables. `request.body` is null when absent. Selected headers are retained; credentials and personal fields are redacted. `response.body` is the decoded JSON or the documented HTML-hydration normalization. The samples are not minimal requests and do not imply that all headers are required.

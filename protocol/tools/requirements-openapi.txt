@@ -1,0 +1,4 @@
+# Direct dependencies tested with Python 3.9; used only for offline documentation tooling.
+PyYAML==6.0.3
+jsonschema==4.25.1
+openapi-spec-validator==0.7.2

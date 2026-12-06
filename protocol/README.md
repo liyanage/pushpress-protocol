@@ -7,6 +7,8 @@ Start with [PROTOCOL.md](PROTOCOL.md). It explains authentication, identifiers, 
 
 | Artifact | Purpose |
 |---|---|
+| [openapi.yaml](openapi.yaml) | OpenAPI 3.1.1 view of observed HTTP routes, reusing existing JSON Schemas |
+| [OPENAPI.md](OPENAPI.md) | OpenAPI coverage, evidence labels, generation and offline validation |
 | [PROTOCOL.md](PROTOCOL.md) | Protocol behavior, workflows, endpoint semantics, and implementation guidance |
 | [CANCELLATION.md](CANCELLATION.md) | Vendor member-app cancellation contract, safety limits, and authorized live verification |
 | [CATALOG.md](CATALOG.md) | Complete index of the 35 captured operation groups, with exact GraphQL documents and links to schemas/examples |
@@ -27,3 +29,5 @@ Validation requires Python 3 and `jsonschema`. From this `protocol` directory:
 ```sh
 python3 tools/validate_assets.py
 ```
+
+For the OpenAPI view, install the pinned tooling in a virtual environment and follow [OPENAPI.md](OPENAPI.md). Its validator also runs the existing capture checks. Generating or validating documentation never calls PushPress.
