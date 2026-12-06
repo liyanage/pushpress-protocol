@@ -87,6 +87,17 @@ struct PushPressCLI {
             try output(plan, json: args.json, text: "\(plan.name) (\(plan.planUuid))\n" + plan.prices.map { "\($0.planPriceUuid)  \($0.amount) + setup \($0.setupFee)" }.joined(separator: "\n"))
         case "purchase-10":
             try await purchase(args, client: client, session: session)
+        case "cancel":
+            let reservationID = try args.require("reservation")
+            let classID = try args.require("class")
+            if args.has("confirm") {
+                let result = try await client.cancelReservation(reservationID: reservationID, classID: classID)
+                try output(result, json: args.json, text: "Cancellation independently verified for reservation: \(result.reservationID)")
+            } else {
+                let preview = try await client.prepareCancellation(reservationID: reservationID, classID: classID)
+                try output(preview, json: args.json,
+                           text: "\(preview.title) — \(preview.classStart.formatted(.iso8601)) (\(preview.gymTimezone))\nLate-cancel window begins: \(preview.lateCancellationBegins.formatted(.iso8601))\nOutside the late-cancel window. Preview only; add --confirm to cancel this exact reservation.")
+            }
         case "book":
             let classID = try args.require("class")
             let subscriptionID = try args.require("subscription")
@@ -169,15 +180,19 @@ struct PushPressCLI {
                  [--confirm --max-total <amount> --currency <code>] [--acknowledge-duplicate]
     book         --class <calendar-item-uuid> --subscription <subscription-uuid> [--confirm]
 
+    cancel       --reservation <reservation-uuid> --class <calendar-item-uuid> [--confirm]
+
     All commands accept --profile <name> (default: default), --json, and --help.
-    purchase-10 and book are previews unless --confirm is supplied.
+    purchase-10, book and cancel are previews unless --confirm is supplied.
     plan-save stores a label locally, scoped to gym and profile; it never logs in or calls the network.
     Labels are case-sensitive. Saving the same label replaces it within that gym/profile.
     Config: ~/Library/Application Support/PushPressCLI/plans.json (or PUSHPRESS_CONFIG_DIR/plans.json).
     Plan selection is always explicit; no built-in offer or account fallback exists.
     Passwords are read without echo, from stdin with --password-stdin, or from PUSHPRESS_PASSWORD.
     Tokens are stored in macOS Keychain; passwords and tokens are not printed.
-    No automatic retries of purchases/bookings; token refresh and new-card setup are not implemented.
+    cancel requires a matching owned confirmed reservation and a verified early-cancellation window.
+    Late cancellation, waitlist removal and unknown cancellation policies are not supported.
+    No automatic retries of purchases/bookings/cancellations; token refresh and new-card setup are not implemented.
     Exit codes: 0 success/preview, 1 error, 3 duplicate-plan confirmation required.
     """
 }

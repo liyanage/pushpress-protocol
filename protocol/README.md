@@ -1,6 +1,6 @@
 # PushPress member protocol
 
-An implementation-oriented specification of member API and purchase website exchanges observed on November 21, 2026.
+An implementation-oriented specification of member API and purchase website exchanges observed on November 21, 2026, with a separately evidenced cancellation supplement from December 6, 2026.
 
 
 Start with [PROTOCOL.md](PROTOCOL.md). It explains authentication, identifiers, schedule queries, reservations, membership accounting, purchasing, Workouts, and failure handling. The exact captured GraphQL documents and observed field structures are separate so an implementation can consume them directly.
@@ -8,6 +8,7 @@ Start with [PROTOCOL.md](PROTOCOL.md). It explains authentication, identifiers, 
 | Artifact | Purpose |
 |---|---|
 | [PROTOCOL.md](PROTOCOL.md) | Protocol behavior, workflows, endpoint semantics, and implementation guidance |
+| [CANCELLATION.md](CANCELLATION.md) | Vendor member-app cancellation contract, safety limits, and authorized live verification |
 | [CATALOG.md](CATALOG.md) | Complete index of the 35 captured operation groups, with exact GraphQL documents and links to schemas/examples |
 | [VIDEO_TIMELINE.md](VIDEO_TIMELINE.md) | API exchange chronology, timestamps, and flow IDs |
 | [catalog.json](catalog.json) | Machine-readable operations, routes, evidence, and artifact locations |

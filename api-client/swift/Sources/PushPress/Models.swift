@@ -109,6 +109,31 @@ public struct Reservation: Codable, Sendable {
     public let reservationTitle: String?
     public let rawStartTime: String?
     public let rawStatus: String?
+    public let isActive: Bool?
+    public let isCancelled: Bool?
+    public let waitlisted: Bool?
+    public let lateCancel: Bool?
+    public let user: String?
+    public let clientUuid: String?
+    public let clientUserUuid: String?
+    public let subscription: String?
+}
+
+public struct CancellationPreview: Encodable, Sendable {
+    public let reservationID: String
+    public let classID: String
+    public let title: String
+    public let gymTimezone: String
+    public let classStart: Date
+    public let lateCancellationBegins: Date
+    public let subscriptionID: String?
+}
+
+public struct CancellationResult: Encodable, Sendable {
+    public let reservationID: String
+    public let classID: String
+    /// The mutation acknowledged this ID and a separate reservation read found it cancelled or absent.
+    public let status: String
 }
 
 public struct BillingMethod: Codable, Sendable {

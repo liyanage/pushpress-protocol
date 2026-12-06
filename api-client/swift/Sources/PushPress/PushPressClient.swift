@@ -11,6 +11,7 @@ public actor PushPressClient {
     private var generation = 0
     private var quotes: [UUID: PurchaseQuote] = [:]
     private var bookingsInFlight: Set<String> = []
+    private var cancellationAttempts: Set<String> = []
 
     public init(gymURL: URL, session: Session? = nil,
                 transport: any HTTPTransport = URLSessionTransport()) throws {
@@ -119,6 +120,67 @@ public actor PushPressClient {
             "subscriptionUuid": subscriptionID, "source": "member_app_ios",
         ], token: session.accessToken, mutation: true)
         return result.createReservation
+    }
+
+    /// Read-only: verifies ownership, exact class, state and the gym's early-cancellation window.
+    public func prepareCancellation(reservationID: String, classID: String) async throws -> CancellationPreview {
+        try Self.validateID(reservationID)
+        try Self.validateID(classID)
+        let session = try requireSession()
+        let before = generation
+        let reservations = try await upcomingReservations()
+        let matches = reservations.filter { $0.uuid == reservationID }
+        guard matches.count == 1, let reservation = matches.first,
+              reservation.calendarItemUuid == classID,
+              reservation.user == session.userUUID, reservation.clientUuid == session.clientUUID,
+              reservation.clientUserUuid == nil || reservation.clientUserUuid == session.clientUserUUID,
+              reservation.rawStatus == "reserved", reservation.isActive == true,
+              reservation.isCancelled == false, reservation.waitlisted == false,
+              reservation.lateCancel == false else {
+            throw PushPressError.invalidInput("The exact active, confirmed reservation for this member and class could not be verified. Nothing was cancelled.")
+        }
+        let details = try await classDetails(id: classID, session: session)
+        guard details.uuid == classID, details.rawStartTime == reservation.rawStartTime else {
+            throw PushPressError.invalidResponse("reservation and class occurrence disagree")
+        }
+        let gym: Gym = try await get("/v2/client/client/\(session.clientUUID)", token: session.accessToken)
+        guard gym.uuid == session.clientUUID else { throw PushPressError.invalidResponse("gym identity mismatch") }
+        let times = try CancellationPolicy.times(rawStart: details.rawStartTime, timezone: gym.timezone,
+                                                offsetMinutes: details.registrationLateCancelOffset)
+        try CancellationPolicy.requireEarly(cutoff: times.cutoff, now: Date())
+        guard generation == before else { throw PushPressError.sessionChanged }
+        return CancellationPreview(reservationID: reservationID, classID: classID, title: details.title,
+                                   gymTimezone: gym.timezone, classStart: times.start,
+                                   lateCancellationBegins: times.cutoff, subscriptionID: reservation.subscription)
+    }
+
+    /// Revalidates all preview checks. Supports early cancellation only; never retries a mutation.
+    public func cancelReservation(reservationID: String, classID: String) async throws -> CancellationResult {
+        guard cancellationAttempts.insert(reservationID).inserted else {
+            throw PushPressError.invalidInput("Cancellation was already attempted by this client. Reconcile reservations; do not blindly retry.")
+        }
+        let before = generation
+        let preview = try await prepareCancellation(reservationID: reservationID, classID: classID)
+        let session = try requireSession()
+        guard generation == before else { throw PushPressError.sessionChanged }
+        try CancellationPolicy.requireEarly(cutoff: preview.lateCancellationBegins, now: Date())
+        let result: CancelReservationData = try await graphQL("CancelReservation", variables: [
+            "reservationId": reservationID,
+        ], token: session.accessToken, mutation: true)
+        guard result.cancelReservation.uuid == reservationID else {
+            throw PushPressError.mutationOutcomeUnknown("CancelReservation")
+        }
+        // Acknowledgment alone is insufficient: reconcile independently, without repeating the write.
+        do {
+            guard generation == before else { throw PushPressError.sessionChanged }
+            let remaining = try await upcomingReservations().filter { $0.uuid == reservationID }
+            guard generation == before else { throw PushPressError.sessionChanged }
+            guard remaining.isEmpty || (remaining.count == 1 && remaining[0].isCancelled == true &&
+                                        remaining[0].isActive == false && remaining[0].calendarItemUuid == classID) else {
+                throw PushPressError.mutationOutcomeUnknown("CancelReservation")
+            }
+        } catch { throw PushPressError.mutationOutcomeUnknown("CancelReservation") }
+        return CancellationResult(reservationID: reservationID, classID: classID, status: "cancelled")
     }
 
     public func billingMethods() async throws -> [BillingMethod] {
@@ -374,3 +436,8 @@ private struct NextData: Decodable {
     let props: Props
 }
 private struct PageProps: Decodable, Sendable { let client: Gym; let publicToken: String?; let plan: PurchasePlan? }
+
+private struct CancelReservationData: Decodable, Sendable {
+    struct Receipt: Decodable, Sendable { let uuid: String }
+    let cancelReservation: Receipt
+}

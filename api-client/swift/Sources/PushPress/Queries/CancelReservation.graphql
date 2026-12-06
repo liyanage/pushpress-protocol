@@ -1,0 +1,7 @@
+mutation CancelReservation($reservationId: String!) {
+  cancelReservation(cancelReservationInput: {reservationId: $reservationId}) {
+    uuid
+    __typename
+  }
+  __typename
+}

@@ -1,8 +1,8 @@
 # Swift library and CLI
 
-This package implements the captured login, membership credits, schedule, class details, existing-client ten-class purchase, and booking workflows. It uses Foundation and Security with no external package dependencies. The CLI runs on macOS 13 or later; building requires Swift 6 or later.
+This package implements the captured login, membership credits, schedule, class details, existing-client ten-class purchase, booking, and guarded early reservation cancellation workflows. It uses Foundation and Security with no external package dependencies. The CLI runs on macOS 13 or later; building requires Swift 6 or later.
 
-The implementation is based on the November 21, 2026 captures. Offline tests use captured, redacted response shapes and synthetic credentials and plan IDs. CLI configuration tests use temporary directories and profiles; they make no Keychain changes or network calls. On November 21, 2026, the CLI successfully completed live email/password login, Keychain session persistence, remaining-credit queries, three days of schedule queries, and class-detail queries. No purchase or booking was made to validate it; those write paths remain tested only against offline fixtures.
+The implementation is based on the November 21, 2026 captures. Offline tests use captured, redacted response shapes and synthetic credentials and plan IDs. CLI configuration tests use temporary directories and profiles; they make no Keychain changes or network calls. On November 21, 2026, the CLI successfully completed live email/password login, Keychain session persistence, remaining-credit queries, three days of schedule queries, and class-detail queries. No purchase or booking was made during that initial validation. On December 6, 2026, the rebuilt release CLI also completed one authorized early cancellation after 35 offline test functions passed: the selected reservation disappeared, another confirmed reservation remained, and one pass credit was restored. See the [separate protocol verification report](../../protocol/CANCELLATION.md#authorized-live-verification--december-6-2026) for evidence and limits.
 
 ## Build and test
 
@@ -111,15 +111,33 @@ The last command previews the class and pass. To create the reservation:
 
 Before booking, the library reloads class capacity and subscriptions, and checks that the chosen pass belongs to the user, is active, and has available credits. The server still decides registration-window, plan-eligibility, and capacity rules. A spot can disappear between reading availability and booking. HTTP 200 with GraphQL `errors` is treated as a failure, including the captured “out of sessions” response.
 
-Raw class times are retained as strings. Captured timestamps with a `Z` suffix corresponded to gym-local wall times; treating those strings as ordinary UTC dates would shift the displayed class. The CLI labels them as raw times and does not perform timezone conversion.
+Schedule and class-detail output retains raw class times as strings. Cancellation alone interprets the documented wall-time format using the authenticated gym timezone. Captured timestamps with a `Z` suffix corresponded to gym-local wall times; treating those strings as ordinary UTC dates would shift the displayed class. The CLI labels them as raw times and does not perform timezone conversion.
 
 During live validation, the schedule and class-detail availability counts agreed for three upcoming classes. They differed for one class that had already ended: the schedule reported four available places out of six, while class details reported six. The cause is unresolved. Do not use past-class availability to infer historical attendance.
+
+### Cancel an exact reservation
+
+```sh
+.build/release/pushpress reservations --profile live-test
+.build/release/pushpress cancel --profile live-test --reservation RESERVATION_ID --class CLASS_ID
+# Only after reviewing the preview and authorizing this exact cancellation:
+.build/release/pushpress cancel --profile live-test --reservation RESERVATION_ID --class CLASS_ID --confirm
+.build/release/pushpress credits --profile live-test
+```
+
+Both IDs are required; the CLI never selects by title, ordinal, or nearest time. Without `--confirm`, it only reads. The library verifies the exact reservation belongs to the current member and gym, matches the class occurrence, and is active, confirmed, not waitlisted, and not cancelled. It fetches the current class policy and authenticated gym timezone. Supported Core `...:ss.000Z` values are gym wall times, not UTC instants. Preview dates are encoded as actual UTC instants with the gym timezone alongside them.
+
+Only early cancellation is supported. Unknown timezone/format, ambiguous DST times, positive or beyond-seven-day offsets, missing state, and the late window (including a 30-second safety margin) are rejected. There is no late-cancel override. This checks the documented late-cancellation policy; the server remains authoritative and the mutation has no atomic policy/fee guard. If separate terms indicate a penalty, do not confirm.
+
+`--confirm` re-fetches and validates all checks immediately before the one mutation. A matching UUID acknowledgment and an independent upcoming-reservations read showing the reservation cancelled or absent are both required for success. A failed readback or uncertain write reports an unknown outcome; reconcile by reading and never blindly repeat. Each library client permits at most one cancellation attempt per reservation, including uncertain outcomes. This does not coordinate different processes.
+
+The authenticated member mutation is evidenced by the deployed vendor web app, separately from the original traffic capture; see [CANCELLATION.md](../../protocol/CANCELLATION.md) for provenance and limits. This cancels class reservations, not subscriptions or memberships.
 
 ### Automation and errors
 
 All commands accept `--json`; successful data goes to stdout and errors go to stderr as `{"error":"..."}`. Exit codes are 0 for success or a preview, 1 for an error, and 3 for duplicate-plan confirmation required. `--help` works on each command.
 
-There are no application-level automatic retries of bookings or purchases. A network failure, HTTP 5xx, or undecodable write response produces `mutationOutcomeUnknown`. A purchase quote is consumed even in that case. Reconcile with `credits` or `reservations` before deciding to attempt another write. These reads help reconcile outcomes; they do not provide an idempotency guarantee. There was no captured idempotency key or cancellation/refund workflow.
+There are no application-level automatic retries of bookings, purchases, or cancellations. A network failure, HTTP 5xx, or undecodable write response produces `mutationOutcomeUnknown`. A purchase quote is consumed even in that case. Reconcile with `credits` or `reservations` before deciding to attempt another write. These reads help reconcile outcomes; they do not provide an idempotency guarantee. No idempotency key was captured. Refunds and membership cancellation remain unsupported.
 
 ## Library usage
 
@@ -203,11 +221,15 @@ The library is an actor. Its read and write methods use `async throws`. Unlike t
 | `prepareTenClassPassPurchase(planID:billingID:priceID:)` | Noncharging `PurchaseQuote` |
 | `purchase(_:authorization:)` | Purchased subscription or duplicate-confirmation result |
 | `book(classID:subscriptionID:)` | Created reservation |
+| `prepareCancellation(reservationID:classID:)` | Read-only validated early-cancellation preview |
+| `cancelReservation(reservationID:classID:)` | One cancellation, followed by independent reservation reconciliation |
 
 `HTTPTransport` is injectable for tests or an application-specific network layer. The bundled transport uses an ephemeral `URLSession`, avoids cookie persistence, and sets request/resource timeouts. Tests use an in-memory transport exclusively and make no network calls or Keychain changes.
 
 ## Scope
 
-This client covers the workflows above. It does not implement Workouts, token refresh, password reset, new-card entry, 3-D Secure, cancellation, refunds, or waitlisting. The broader captured protocol remains documented in [PROTOCOL.md](../../protocol/PROTOCOL.md). Response types intentionally retain fields needed for this client; the JSON schemas and redacted examples describe additional observed fields.
+This client covers the workflows above. It does not implement Workouts, token refresh, password reset, new-card entry, 3-D Secure, late cancellation, membership cancellation, refunds, or waitlisting. The broader captured protocol remains documented in [PROTOCOL.md](../../protocol/PROTOCOL.md). Response types intentionally retain fields needed for this client; the JSON schemas and redacted examples describe additional observed fields.
 
 Test fixtures originate from selected files in the project’s `../../protocol/examples/` directory, with bootstrap HTML reconstructed around the captured `__NEXT_DATA__` object and synthetic login tokens. The tests also construct changed totals, pagination, transport failures, and malformed responses to exercise cases beyond the successful capture.
+
+Cancellation tests use synthetic reservations and credentials, an in-memory transport, timezone/cutoff boundaries, unsafe selections, server rejections, uncertain responses and independent reconciliation. They never access Keychain or make network requests.

@@ -24,6 +24,7 @@ struct Arguments {
             "reservations": ([], []), "plan": (["plan", "plan-label"], []),
             "plan-save": (["gym", "label", "plan"], []),
             "purchase-10": (["plan", "plan-label", "price", "billing", "max-total", "currency"], ["confirm", "acknowledge-duplicate"]),
+            "cancel": (["reservation", "class"], ["confirm"]),
             "book": (["class", "subscription"], ["confirm"]),
         ]
         guard let definition = definitions[command] else { throw CLIError("Unknown command: \(command). Use pushpress help.") }
@@ -47,6 +48,14 @@ struct Arguments {
             index += 1
         }
         if !has("help") {
+            if command == "cancel" {
+                for name in ["reservation", "class"] {
+                    let id = try require(name)
+                    guard id.range(of: #"^[A-Za-z0-9_.-]+$"#, options: .regularExpression) != nil else {
+                        throw CLIError("--\(name) must be an exact identifier.")
+                    }
+                }
+            }
             if command == "plan" || command == "purchase-10" {
                 guard !(value("plan") != nil && value("plan-label") != nil) else {
                     throw CLIError("Use either --plan or --plan-label, not both.")
